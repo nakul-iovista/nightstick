@@ -1,0 +1,117 @@
+{
+  "type": "footer",
+  "name": "t:sections.footer-group.name",
+  "sections": {
+    "footer-promotions": {
+      "type": "footer-promotions",
+      "blocks": {
+        "footer-promotions-0": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.<\/p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        },
+        "footer-promotions-1": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.<\/p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        },
+        "footer-promotions-2": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.<\/p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "footer-promotions-0",
+        "footer-promotions-1",
+        "footer-promotions-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "hide_homepage": false
+      }
+    },
+    "footer": {
+      "type": "ywm-super-footer",
+      "blocks": {
+        "super_block_m6xhKP": {
+          "type": "super_block",
+          "settings": {
+            "heading": "",
+            "subtext": "",
+            "other_info": "<p><strong>Phone<\/strong>: <a href=\"tel:+14693269400\">469-326-9400<\/a><br\/><strong>Toll Free<\/strong>: <a href=\"tel:+18002332155\">800-233-2155<\/a><\/p>",
+            "image": "shopify:\/\/shop_images\/Nightstick-Logo-Main.png",
+            "image_width": 300,
+            "block_alignment": "start",
+            "show_social": false,
+            "enable_follow_on_shop": false,
+            "newsletter_enable": false,
+            "newsletter_heading": "",
+            "container_width": 38
+          }
+        },
+        "menu_FFHQkX": {
+          "type": "menu",
+          "settings": {
+            "show_footer_title": true,
+            "menu": "footer-1",
+            "container_width": 25
+          }
+        },
+        "super_block_3hNgH9": {
+          "type": "super_block",
+          "settings": {
+            "heading": "Follow Us",
+            "subtext": "",
+            "other_info": "",
+            "image_width": 50,
+            "block_alignment": "start",
+            "show_social": true,
+            "enable_follow_on_shop": false,
+            "newsletter_enable": false,
+            "newsletter_heading": "Subscribe to our emails",
+            "container_width": 37
+          }
+        }
+      },
+      "block_order": [
+        "super_block_m6xhKP",
+        "menu_FFHQkX",
+        "super_block_3hNgH9"
+      ],
+      "custom_css": [],
+      "settings": {
+        "show_locale_selector": false,
+        "show_currency_selector": false,
+        "show_currency_flags": false,
+        "show_payment_icons": false,
+        "show_copyright": true,
+        "copyright_text": "| Managed by <a href=\"https:\/\/www.yellowwebmonkey.com\" rel=\"nofollow\" target=\"_blank\" style=\"font-weight:600;\">YellowWebMonkey<\/a>",
+        "policy_links": "<a href=\"\/policies\/privacy-policy\">Privacy Policy<\/a> | <a href=\"\/policies\/terms-of-service\">Terms of Service<\/a> | <a href=\"\/pages\/ccpa-opt-out\">Don't sell my info<\/a> | <a href=\"\/pages\/accessibility\">Accessibility<\/a> | <a href=\"\/pages\/sitemap\">Sitemap<\/a>",
+        "disclaimer": ""
+      }
+    }
+  },
+  "order": [
+    "footer-promotions",
+    "footer"
+  ]
+}

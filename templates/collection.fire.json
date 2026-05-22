@@ -1,0 +1,234 @@
+{
+  "sections": {
+    "collection-header": {
+      "type": "collection-header",
+      "disabled": true,
+      "settings": {
+        "enable": true,
+        "header_image": "{{ collection.metafields.custom.new_hero.value }}",
+        "parallax": false,
+        "parallax_direction": "top",
+        "additional_info": "",
+        "enable_description": false,
+        "enable_lightfinder": true,
+        "enable_lightfinder_suggest": false,
+        "collection_image_enable": true
+      }
+    },
+    "ywm_slideshow_lightfinder_KmCW9F": {
+      "type": "ywm-slideshow-lightfinder",
+      "blocks": {
+        "image_rFjmeg": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Trusted by\nFirefighters\nWorldwide",
+            "title_size": 80,
+            "heading_h1": false,
+            "content_right": true,
+            "subheading": "NFPA-compliant Fire Safety & Rescue lighting solutions including ATEX, IECEx, INMETRO, Class I, Div 1, and Class I, Div 2 certified safe.",
+            "link": "https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY_FIREMAP-WEB.pdf?v=1715191315",
+            "link_text": "Fire Safety & Rescue Catalog",
+            "link_2": "https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY_FIREMAP-WEB.pdf?v=1715191315",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/Website_Collection_Fire_352e08a3-345c-4031-9103-117418658555.jpg",
+            "image_mobile": "shopify:\/\/shop_images\/fire-mobile-sq.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 20
+          }
+        }
+      },
+      "block_order": [
+        "image_rFjmeg"
+      ],
+      "custom_css": [],
+      "name": "YWM Slideshow Lightfinder",
+      "settings": {
+        "section_height": "550px",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "minimal",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false,
+        "lightfinder": false,
+        "finder_h1": "{{ collection.title }}"
+      }
+    },
+    "background_image_text_xq3EPr": {
+      "type": "background-image-text",
+      "disabled": true,
+      "settings": {
+        "subtitle": "bnmmg",
+        "title": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "image": "{{ collection.metafields.custom.new_hero.value }}",
+        "layout": "left",
+        "height": 450,
+        "framed": false,
+        "parallax": false,
+        "parallax_direction": "top",
+        "lazyload_images": false
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "disabled": true,
+          "settings": {}
+        },
+        "product_grid_KkfaaR": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 5,
+            "rows_per_page": 7,
+            "mobile_flush_grid": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "product_grid_KkfaaR"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "sidebar",
+        "enable_price_filter": true,
+        "min_price": 0,
+        "max_price": 1000,
+        "enable_size_filter": true,
+        "enable_material_filter": true,
+        "enable_color_swatches": true,
+        "enable_swatch_labels": false,
+        "enable_sort": false,
+        "enable_metafields_filter": true,
+        "min_val": 0,
+        "max_val": 2500
+      }
+    },
+    "advanced_content_6bEeFT": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_93bJpe": {
+          "type": "liquid",
+          "settings": {
+            "code": "{% if collection.handle contains 'rifle' or collection.handle contains 'gun' or collection.handle contains 'weapon' %}\n      <div class=\"academy-logo\">\n        <a href=\"https:\/\/defense-technology.policeoneacademy.com\" title=\"Defense Technology Training Academy\">\n          <img src=\"{{ 'DT-logo.png'  | asset_img_url: '300x' }}\" alt=\"Defense Technology Training Academy\" align=\"right\" \/><\/a>\n      <\/div>  \n    {% endif %}",
+            "width": "100%",
+            "alignment": "center"
+          }
+        },
+        "liquid_wz7MUg": {
+          "type": "liquid",
+          "settings": {
+            "code": "{% if collection.metafields.collection.elfsight_video %}\n  <\/div>\n  \t\t\t<hr class=\"hr--small\"><div class=\"video-widget page-width\">{{  collection.metafields.collection.elfsight_video }}<\/div>\n\t{% endif %}",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_93bJpe",
+        "liquid_wz7MUg"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": false,
+        "lazyload_images": false
+      }
+    },
+    "ywm_collection_rQ6JM4": {
+      "type": "ywm-collection",
+      "blocks": {
+        "light_finder_zVhfcN": {
+          "type": "light_finder",
+          "disabled": true,
+          "settings": {}
+        },
+        "product_grid_La7mK6": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": false,
+            "per_row": 4,
+            "rows_per_page": 7,
+            "mobile_flush_grid": false
+          }
+        },
+        "collection_description_ML9YxR": {
+          "type": "collection_description",
+          "disabled": true,
+          "settings": {
+            "code": "<h2>Custom content<\/h2><p>Use this advanced section to build your own layouts or to add custom HTML, Liquid, or scripts.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "light_finder_zVhfcN",
+        "product_grid_La7mK6",
+        "collection_description_ML9YxR"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "svg {height: 18px; width: 18px; margin: 0 3px -3px 0;}",
+        ".division-catalog a {color: #1e99d5; padding-top: 5px;}",
+        ".rte {padding-top: 10px;}"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": false,
+        "filter_style": "sidebar",
+        "enable_color_swatches": false,
+        "enable_swatch_labels": false,
+        "enable_sort": false,
+        "enable_metafields_filter": true,
+        "min_val": 0,
+        "max_val": 1000
+      }
+    },
+    "172920364661b539e6": {
+      "type": "apps",
+      "blocks": {
+        "boost_ai_search_discovery_filter_product_list_ssr_9kiXhR": {
+          "type": "shopify:\/\/apps\/boost-ai-search-filter\/blocks\/filter-product-list-ssr\/7fc998ae-a150-4367-bab8-505d8a4503f7",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "boost_ai_search_discovery_filter_product_list_ssr_9kiXhR"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "space_around": false
+      }
+    },
+    "ywm_handgun_insert_BaGWNx": {
+      "type": "ywm-handgun-insert",
+      "settings": {
+        "hidden": true,
+        "show_heading": true,
+        "top_content": "",
+        "view_all": true,
+        "product_link": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "collection-header",
+    "ywm_slideshow_lightfinder_KmCW9F",
+    "background_image_text_xq3EPr",
+    "main-collection",
+    "advanced_content_6bEeFT",
+    "ywm_collection_rQ6JM4",
+    "172920364661b539e6",
+    "ywm_handgun_insert_BaGWNx"
+  ]
+}

@@ -1,0 +1,83 @@
+<div class="section-sidebar highlight">
+      {%- if section.settings.enable_sidebar_title -%}
+        <div class="section-header">
+          <h3 class="section-header__title">{{ section.settings.sidebar_title }}</h3>
+        </div>
+      {%- endif -%}
+
+      {%- if section.settings.enable_sidebar_desc -%}
+        <div class="rte text-spacing">
+          {{ section.settings.sidebar_desc }}
+        </div>
+      {%- endif -%}
+
+      {%- if section.blocks.size > 0 -%}
+			<ul>
+               {%- for block in section.blocks -%}
+              <li {{ block.shopify_attributes }}><strong>{{ block.settings.label }}</strong>: {{ block.settings.text }} 
+                  </li>
+              {% endfor %}
+          </ul>
+  			{% if section.settings.contact_image != blank %}<div class="center text-center" style="margin-top:2rem;"><img src="{{ section.settings.contact_image | img_url: '150x120' }}" alt="{{ shop.name }} Contact Image" /></div>{% endif %}
+
+      {%- endif -%}
+</div>
+
+{% schema %}
+ {
+	"name": "YWM Sidebar Contact",
+	"settings": [{
+			"type": "checkbox",
+			"id": "enable_sidebar_title",
+			"label": "Show sidebar title"
+		},
+		{
+			"type": "text",
+			"id": "sidebar_title",
+			"label": "Sidebar title"
+		},
+		{
+			"type": "checkbox",
+			"id": "enable_sidebar_desc",
+			"label": "Show sidebar description"
+		},
+		{
+			"type": "text",
+			"id": "sidebar_desc",
+			"label": "Sidebar Description"
+		},
+        {
+          "type": "image_picker",
+          "id": "contact_image",
+          "label": "Image",
+          "info": "Sidebar Image"
+        }
+	],
+	"blocks": [
+      {
+		"type": "Method",
+		"name": "Contact Label",
+		"settings": [{
+				"type": "text",
+				"id": "label",
+				"label": "Contact Label",
+				"default": "Phone"
+			},
+			{
+				"type": "html",
+				"id": "text",
+				"label": "Text",
+				"default": "<p>Use this to put contact info for that method.</p>"
+			}
+		]
+	}
+  ],
+   "presets": [
+      {
+      "name": "YWM Sidebar Contact",
+      "category": "Text",
+      "blocks": []
+      }
+]
+}
+{% endschema %}

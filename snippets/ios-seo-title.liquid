@@ -1,0 +1,55 @@
+{% assign home_title = 'Nightstick Professional Lighting Products — Quality Lights' %}
+{%- assign all_products_title = 'Professional Lighting Products' -%}
+{%- assign search_title = 'Find the perfect lighting solution to fit your needs.' -%}
+{%- assign short_shop = 'Nightstick' -%}
+{%- assign short_words = 'Quality Lights' -%}
+{%- assign max_length = 250 -%}
+
+{%- capture seo_title -%}
+{%- if request.page_type == 'search' and search.terms != blank -%}
+    Search for {{ search.terms | split: ' AND ' | last | split: 'product_type:' | last | upcase }} within the {{ all_products_title}}
+{%- elsif request.page_type == 'search' and search.terms == blank -%}
+    {{- search_title -}}
+{%- elsif request.path contains 'apps' -%}
+  {{- shop.name -}} {{- request.path | replace: '-',' ' | remove: '/apps/' | replace: '/' | capitalize -}}
+{%- elsif request.page_type == 'index' -%}{{ home_title }}
+{%- elsif request.path contains 'collections/all' and template != 'list-collections' -%}{{ all_products_title }}
+{%- elsif  template == 'list-collections' -%}{{ page_title }}
+{%- elsif request.page_type == 'collection' -%}{{ page_title }}
+{%- comment -%}{%- elsif request.path contains 'collection' -%}{{ collection.title }} - {{ page_title }}{%- endcomment -%}
+{%- elsif request.page_type contains 'policy' -%}{{ request.path | remove: "/policies/" | replace: "-", " " | capitalize }}
+{%- elsif request.path contains 'account' -%}{{ page_title }}
+{%- elsif request.page_type == 'product' -%}{{ page_title }}
+{%- elsif request.page_type == 'page' -%}{{ page_title }}
+{%- elsif request.page_type == 'cart' -%}Shopping Cart
+{%- elsif request.page_type == 'article' -%}{{ page_title -}}
+{%- elsif request.page_type == 'blog' -%}{{ blog.title }}
+{%- elsif request.page_type == 'metaobject' -%}{{ page_title }}
+{%- endif -%}
+{%- if current_page != 1 -%} — Page {{ current_page }}{%- endif -%}
+{%- if template == 'password' -%}
+{{ shop.name }}
+{%- else -%}
+{%- if current_tags -%} — tagged "{{ current_tags | join: ', ' }}"{%- endif -%}
+{%- endif -%}
+{%- endcapture -%}
+
+{%- assign title_shop_room = max_length | minus: seo_title.size | minus: shop.name.size -%}
+{%- assign title_words_room = max_length | minus: seo_title.size | minus: short_words.size -%}
+{%- unless seo_title contains shop.name or seo_title contains short_shop -%}{%- assign title_needs_shop = true -%}{%- endunless -%}
+
+
+{%- if seo_title.size > max_length -%}
+{%- assign seo_title = seo_title | truncate: max_length -%}
+
+{%- elsif title_shop_room > 0 and title_needs_shop -%}
+{%- unless seo_title contains shop.name or seo_title contains short_shop -%}
+  {%- assign seo_title = seo_title -%}    
+{%- endunless -%}
+{%- elsif title_words_room > 0 -%}
+{%- assign seo_title = seo_title -%}
+
+{%- endif -%}
+
+
+<title>{{- seo_title | lstrip -}}</title>

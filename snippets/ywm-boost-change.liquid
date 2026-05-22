@@ -1,0 +1,143 @@
+{% case grid_part %}
+   {% when 'loop' %}
+        {% for product in collection.products %}{% if product.metafields.specs.max_lumens %}
+          <script>document.addEventListener('DOMContentLoaded', function() {setTimeout(function() {                 
+                    const lumensDiv = document.querySelector('.lumens-{{ product.id }}');
+                     if(lumensDiv){lumensDiv.style.visibility = 'visible'; const lumens = '{{ product.metafields.specs.max_lumens }} Lumens';lumensDiv.textContent = lumens;}
+                   }, 450);});</script>{% endif %}
+              {% if 1 == 1 %}
+                <script> 
+                  var checkbox{{ product.id }} = document.querySelector('.ldt-cp-grid-{{ product.id }}');
+                    if (checkbox{{ product.id }}) {
+                      checkbox{{ product.id }}.addEventListener('change', function() {if (this.checked) {console.log('Checkbox {{ product.title }}');return false;}});
+                    }
+                  </script>
+              {% endif %}
+          {% endfor %}
+{% comment %}
+  {% when 'collection' %}
+        <script>
+          console.log('--- ywm-boost-change: collection ---');
+        document.addEventListener('DOMContentLoaded', function() {
+ 
+          setTimeout(function() {
+            const url = 'https://nightstick.myshopify.com/products/twm-30-t.json';
+              fetch(url)
+                .then(response => response.json())
+                .then(product => {
+                  console.log('The tags for this product are ' + product.tags);
+                })
+                .catch(error => {
+                  console.error('Error fetching product data:', error);
+                });
+   
+           const productItem = document.querySelectorAll('.boost-sd__product-item');
+
+            productItem.forEach(productElement => {      
+               //console.log('{{ product.title}}');
+              const handleDiv = productElement.querySelector('.handle');
+              const handle = handleDiv.textContent;
+              const productID = productElement.id;
+                //console.log(handle);
+               // console.log(productID);
+              //var getWished = localStorage.getItem("product_id");
+              var currentProduct = JSON.parse(productID);
+                 // console.log(currentProduct);
+               
+
+              
+              const all = 'all_products.' + handle;
+              {% assign myProduct = all_products.some-handle %}
+                   
+              const lumensDiv = productElement.querySelector('.lumens');
+                    if(lumensDiv){
+                      const lumens = '{{ product.metafields.specs.max_lumens }} Lumens';
+                      //console.log('found lumens');
+                      //lumensDiv.textContent = lumens;
+                    }
+              
+            });
+            }, 250); // 3000 milliseconds = 3 seconds
+        });
+          
+        </script>
+
+  
+  {% when 'product' %}  
+<script>
+  console.log('----- ywm-boost-change: product----- ');
+
+        document.addEventListener('DOMContentLoaded', function() {
+        
+          setTimeout(function() {
+        
+          const productItem = document.querySelector('#{{ product.id }}');
+        
+            //get product data using json
+            productItem.forEach(productElement => {      
+               // console.log('HERE');
+              const lumensDiv = productElement.querySelector('.lumens');
+                    if(lumensDiv){
+                      const lumens = '{{ product.metafields.specs.max_lumens }} Lumens';
+                      console.log('found lumens');
+                      lumensDiv.textContent = lumens;
+                    }
+              
+            });
+            }, 250); // 3000 milliseconds = 3 seconds
+        });
+
+</script>
+
+
+{% when 'other' %}
+      <script>
+                console.log('ywm-boost-change: other');
+              document.addEventListener('DOMContentLoaded', function() {
+                setTimeout(function() {
+                const productTitles = document.querySelectorAll('.boost-sd__product-title');
+              
+                  productTitles.forEach(titleElement => {
+                    const originalText = titleElement.textContent;
+                    const splitText = originalText.split(':'); 
+                          //console.log(originalText);
+              
+                    // SPLIT TITLE AND SKU
+                    if (splitText.length >= 2) { 
+                        const newTitle = splitText[1].trim(); 
+                       titleElement.textContent = newTitle;
+                        titleElement.style.display = 'block'; 
+                                  console.log('Title: ' + newTitle);
+                      
+                        const sku = splitText[0].trim();        
+                          console.log('SKU: ' + sku );     
+                        const newDiv = document.createElement('div');
+                       newDiv.classList.add('sku'); 
+                       newDiv.textContent = sku;
+                       titleElement.parentNode.insertBefore(newDiv, titleElement);
+                    }
+                  });
+              
+                const productItem = document.querySelectorAll('.boost-sd__product-item');
+              
+              
+                  //get product data using json
+                  productItem.forEach(productElement => {      
+                     // console.log('HERE');
+                    const lumensDiv = productElement.querySelector('.lumens');
+                          if(lumensDiv){
+                            const lumens = '2000 Lumens';
+                            console.log('found lumens');
+                            lumensDiv.textContent = lumens;
+                          }
+                    
+                  });
+              
+              
+                  
+                  }, 250); // 3000 milliseconds = 3 seconds
+                });
+    </script>
+{% endcomment %}
+  
+{% endcase %}

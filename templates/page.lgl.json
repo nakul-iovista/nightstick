@@ -1,0 +1,346 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show-title": true,
+        "show-content": true
+      }
+    },
+    "slideshow_atqFWY": {
+      "type": "slideshow",
+      "blocks": {
+        "image_3yxHxG": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Long Gun Weapon Lights",
+            "title_size": 75,
+            "heading_h1": true,
+            "subheading": "Complete weapon light solutions for home defense and duty rifles\/carbines",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify:\/\/shop_images\/lgl_seriesbanner-1667397701164.webp",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_3yxHxG"
+      ],
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false
+      }
+    },
+    "rich_text_Kqpx3L": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_GDrERG": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Rich text"
+          }
+        },
+        "text_eiirWf": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Nightstick's LGL-Series of long gun light kits are a complete weapon light solution for your rifle or carbine. Featuring two integrated mounting lugs and both standard and 45º offset Picatinny mounts, the lights can be mounted on any available rail section. Including in the kits are a push-button tail cap switch as well as a 6\" RPS with rail mount and a wire management clamp to avoid snags. The LGL's utilize super-bright LEDs rated up to 1500 lumens.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GDrERG",
+        "text_eiirWf"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_columns_4nTUM6": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_RmwR8J": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/led-1667399447143_1.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Precision Engineered Reflectors",
+            "text": "<p>Combined with some of the highest output LEDs available, creates a tight, bright white beam with defined center spotlight and soft secondary halo. LGL-Series weapon lights are extensively recoil tested for dependable operation and are backed by a Limited Lifetime Warranty.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_LJHRLN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/lglrps-1667398743505.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Tail Cap and RPS Switches Included",
+            "text": "<p>Dual switch options provide support hand light and laser activation options from either thumb or fingers without adjusting grip. RPS cable can secured with included NS-WM1 wire management clamp for peace of mind from snag hazards.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_7bpT36": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/mlok-1667398211399_1.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Optional M-LOK and KeyMod Offset Mounts",
+            "text": "<p>Nightstick also offers accessory mounts that skip the need for a 1913 Picatinny rail and direct-mount to M-LOK or KeyMod rails. These mounts can also position the light at a 45-degree offset to any side of the rail for your ideal setup.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_RmwR8J",
+        "text_block_LJHRLN",
+        "text_block_7bpT36"
+      ],
+      "custom_css": [
+        ".btn {background-color: #009ddb; color: #ffffff;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_fnYbPR": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_rBMqmH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/1500x1500_LGL-170_83a16884-7033-4153-9acf-654a2f609451.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "LGL-170",
+            "text": "<p>RECHARGEABLE FULL-SIZE LONG GUN LIGHT KIT<br\/>1500L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-LGL-170A2-Rechargeable-Long-Gun-Complete\/dp\/B0CDQGDF3F\/ref=sr_1_2_sspa?dib=eyJ2IjoiMSJ9.6_27SfETeptmj0e9pRbDEQ.aI7hyfQb1p5Z9QaWwqWOfdADEaw1sDzld9lIgzjQGWg&dib_tag=se&keywords=lgl-170&qid=1729537451&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1"
+          }
+        },
+        "text_block_fynyiF": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/LGL-160.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "LGL-160",
+            "text": "<p>FULL-SIZE LONG GUN LIGHT KIT<br\/>1100L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-LGL-160-Full-Light-Black\/dp\/B08XNM2L7S?maas=maas_adg_2256E4D7AAEE565EFBFDB5B32579C265_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_TGBAk6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/lgl-150_8972bbfc-af61-4b17-9159-01ddbcb519a4.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "LGL-150",
+            "text": "<p>COMPACT LONG GUN LIGHT KIT<br\/>450L<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-LGL-150-Compact-Light-Black\/dp\/B08XNPMT6V?maas=maas_adg_AFDF4794628AF7FAD283CEEDD91DC698_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_rBMqmH",
+        "text_block_fynyiF",
+        "text_block_TGBAk6"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "Long Gun Light Kits (2 Mounts\/2 Switches)",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "rich_text_YJyrTT": {
+      "type": "rich-text",
+      "blocks": {
+        "text_tF9CCr": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<h3>COMPACT LIGHTS (1 CR123)<\/h3>"
+          }
+        },
+        "heading_z9iRe8": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "TWM-SERIES"
+          }
+        }
+      },
+      "block_order": [
+        "text_tF9CCr",
+        "heading_z9iRe8"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".index-section {margin: 0;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_columns_GwxUC4": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_QQnQzL": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TWM-854XL_only.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TWM-854XL",
+            "text": "<p>WML W\/RPS<br\/>850L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Xtreme-Lumens-Tactical-Weapon-Mounted-Light\/dp\/B07B5GK9S2?maas=maas_adg_47E40E6FD89259ACD832B06A62CF853D_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_7p6wLT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TWM-852XL_only.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TWM-852XL",
+            "text": "<p>WML W\/SINGLE PUSH BUTTON<br\/>850L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TWM-852XL-Lumens-Tactical-Weapon-Mounted\/dp\/B07B5BMS61?maas=maas_adg_5D4E197820C3917665B19F572DAF15BB_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_dD4zAh": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/lcg_1.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "LCG-550XL",
+            "text": "<p>COMPACT WML W\/DUAL BUTTONS<br\/>550L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/dp\/B089VNFVX9?maas=maas_adg_2E557EA48401E436D4346B3F89AB2F0C_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_QQnQzL",
+        "text_block_7p6wLT",
+        "text_block_dD4zAh"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "Compact Weapon Lights",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_8U7Rm8": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_ga3DVi": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/lgl-ml1.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "LGL-ML1",
+            "text": "<p>M-LOK OFFSET MOUNT FOR LGL-SERIES<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-LGL-ML1-Offset-M-LOK-Lights\/dp\/B08XNNZHDC?maas=maas_adg_9DB4E4B340128F5ACD96712A94F4D7B8_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_BzQxTW": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/lgl-km1.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "LGL-KM1",
+            "text": "<p>KEYMOD OFFSET MOUNT FOR LGL-SERIES<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/dp\/B0B7KQZN23?maas=maas_adg_7F8A6A877F95C92CE73B97F6B9E72E4B_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_nTnPJR": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/18650-kit.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "18650-KIT",
+            "text": "<p>DUAL 18650 LI-ION BATTERY CHARGING KIT<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/lightingsupply.com\/products\/bayco-18650-kit1?variant=46651426013465&utm_source=google&utm_medium=organic&utm_campaign=Main%20National%20Feed&utm_content=Nightstick%20Dual%2018650%203400Ma%20Rechargeable%20Lithium-Ion%20Batteries%20With%20External%20Charger%20And%20Cable%20(18650-KIT1)&srsltid=AfmBOopAZyQxa2lo1W036cmbfecBgHdy4iVTDizqJhR7Op6seVg0HxIwgWc"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_ga3DVi",
+        "text_block_BzQxTW",
+        "text_block_nTnPJR"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "LGL-Series Accessories",
+        "align_text": "center",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_atqFWY",
+    "rich_text_Kqpx3L",
+    "text_columns_4nTUM6",
+    "text_columns_fnYbPR",
+    "rich_text_YJyrTT",
+    "text_columns_GwxUC4",
+    "text_columns_8U7Rm8"
+  ]
+}

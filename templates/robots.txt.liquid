@@ -1,0 +1,45 @@
+{% for group in robots.default_groups %}
+  {{- group.user_agent -}}
+
+  {% for rule in group.rules %}
+    {{- rule -}}
+  {% endfor %}
+
+  {%- if group.sitemap != blank -%}
+    {{ group.sitemap }}
+  {%- endif -%}
+{% endfor %}
+
+User-agent: *
+Disallow: */files/?*
+Disallow: */boost-pfs.js?*
+Disallow: */vendors?page=*
+Disallow: */vendors?page*
+Disallow: /sf_private_access_tokens
+Disallow: /recommendations/products
+Disallow: /*/recommendations/products
+ 
+User-agent: AhrefsBot
+Disallow: */files/?*
+Disallow: */boost-pfs.js?*
+Disallow: */vendors?page=*
+Disallow: */vendors?page*
+Disallow: /sf_private_access_tokens
+Disallow: /recommendations/products
+Disallow: /*/recommendations/products
+ 
+User-agent: adsbot-google
+Disallow: */files/?*
+Disallow: */boost-pfs.js?*
+Disallow: */vendors?page=*
+Disallow: */vendors?page*
+Disallow: /sf_private_access_tokens
+ 
+User-agent: AhrefsSiteAudit
+Disallow: */files/?*
+Disallow: */boost-pfs.js?*
+Disallow: */vendors?page=*
+Disallow: */vendors?page*
+Disallow: /sf_private_access_tokens
+Disallow: /recommendations/products
+Disallow: /*/recommendations/products

@@ -1,0 +1,42 @@
+{
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "custom_css": [
+        "a {color: #1e99d5;}",
+        "h1 {text-align: left; text-transform: unset;}",
+        "a.btn {color: #000;}",
+        "h3 {text-transform: unset;}"
+      ],
+      "settings": {
+        "subtitle": "",
+        "image_hero": false,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "social_sharing_blog": true
+      }
+    },
+    "blog-posts": {
+      "type": "blog-posts",
+      "disabled": true,
+      "settings": {
+        "title": "You may also like",
+        "blog": "",
+        "post_limit": 3,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "blog-posts"
+  ]
+}

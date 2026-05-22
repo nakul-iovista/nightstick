@@ -1,0 +1,264 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show-title": true,
+        "show-content": true
+      }
+    },
+    "slideshow_atqFWY": {
+      "type": "slideshow",
+      "blocks": {
+        "image_3yxHxG": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Subcompact Weapon Lights",
+            "title_size": 70,
+            "heading_h1": true,
+            "subheading": "Compact LEDs and daylight-visible green lasers for the most popular EDC options",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify:\/\/shop_images\/tsm_banner-1665497100924.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_3yxHxG"
+      ],
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false
+      }
+    },
+    "rich_text_Kqpx3L": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_GDrERG": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Rich text"
+          }
+        },
+        "text_eiirWf": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Nightstick's TSM-Series of subcompact lights feature 150-lumens of output for threat identification and confirmation in low light situations combined with a daylight-visible green laser (G models). Featuring dual ambidextrous switches and powered by integral li-ion rechargeable batteries and MagMate™ onboard charging, Nightstick has a lighting solution for your smallest defensive platform.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GDrERG",
+        "text_eiirWf"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_columns_4nTUM6": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_RmwR8J": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_greenlaser-1665503453875.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "Daylight-Visible Green Laser",
+            "text": "<p>Unique to the Nightstick product line, each \"G\" Model of the TSM features a green aiming laser for easy daytime visibility. The laser can be used independently or in combination with the 150-lumen light with defined center spotlight and soft secondary halo. The TSM reflector is designed to optimize the output of the LED for threat identification at self-defense distances. All TSM-Series weapon lights are recoil tested for consistent reliability.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_LJHRLN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/magmate-1665499130209.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "MagMate™ Li-ion Rechargeable",
+            "text": "<p>All eight TSM-Series subcompact weapon lights feature our integrated li-ion battery and easy MagMate™ on-board USB recharging. The charger head snaps into place with a positive click. The USB type-A end plugs into any USB port, or wall adapter and shows charge status (red while charging \/ green when fully charged).<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_7bpT36": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_switches-1665499040353.jpg",
+            "image_mask": "none",
+            "image_width": 360,
+            "title": "Dual Ambidextrous Switches",
+            "text": "<p>The TSM-Series switches are located on both sides of the light body, recessed to avoid accidental activation from holster contact. To provide confident activation by feel alone in defensive scenarios, switches are located above a small finger shelf to confirm finger position.<br\/><\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_RmwR8J",
+        "text_block_LJHRLN",
+        "text_block_7bpT36"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "text_columns_fnYbPR": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_rBMqmH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_11g-1665501949085.jpg",
+            "image_mask": "none",
+            "image_width": 400,
+            "title": "TWM-350",
+            "text": "<p>Glock 42\/43\/43X\/48<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TSM-11G-150-Lumen-Rechargeable-Tactical\/dp\/B08XNP2V6R?maas=maas_adg_5F80FEEDF52C8E51D8620FBCE766ED89_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_hVQBfn": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_12g-1665501949076.jpg",
+            "image_mask": "none",
+            "image_width": 400,
+            "title": "TSM-12G",
+            "text": "<p>Glock 26\/27\/33\/39<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TSM-12G-150-Lumen-Rechargeable-Tactical\/dp\/B08YJKZMXL?maas=maas_adg_F1E3FE092BD517353B3F4185EDE2FC2A_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_48mpYW": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_13g-1665501949063.jpg",
+            "image_mask": "none",
+            "image_width": 400,
+            "title": "TSM-13G",
+            "text": "<p>Sig Sauer P365\/365XL\/365 SAS<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TSM-13G-150-Lumen-Rechargeable-Tactical\/dp\/B08XNQ9YVG?maas=maas_adg_4B23701B5C5C377E3B835C10FABA0A40_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_CeB7mf": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_14g-1665501949050.jpg",
+            "image_mask": "none",
+            "image_width": 400,
+            "title": "TSM-14G",
+            "text": "<p>Glock 43X MOS\/48 MOS<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TSM-14G-150-Lumen-Rechargeable-Tactical\/dp\/B0973DNVTS?maas=maas_adg_1D98DD4A64C8D684BA9ECC411731FD5E_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_pTexHq": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_15g-1665501949035.jpg",
+            "image_mask": "none",
+            "image_width": 400,
+            "title": "TSM-15G",
+            "text": "<p>Smith & Wesson M&P Shield\/Shield Plus<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TSM-15G-150-Lumen-Rechargeable-Tactical\/dp\/B0973DRGMW?maas=maas_adg_014AF4D4E3FFFDCCAF818B29A1FE037B_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_qBzgKN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_16g-1665501949020.jpg",
+            "image_mask": "none",
+            "image_width": 400,
+            "title": "TSM-16G",
+            "text": "<p>Springfield Armory Hellcat<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-Subcompact-Weapon-Springfield-Hellcat\/dp\/B08XMXC1T4?maas=maas_adg_D6587A9EC72C403A1DF8210E5BBA926A_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_eUVakw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm11wl-1665503672383.jpg",
+            "image_mask": "none",
+            "image_width": 400,
+            "title": "TSM-11W",
+            "text": "<p>WHITE LIGHT ONLY | Glock 42\/43\/43X\/48<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-Weapon-Mounted-Light-Sub-Compact-Rechargeable\/dp\/B0BB3BMKFX?maas=maas_adg_A8B0291F4E3B3A53502F2BE02DCD0021_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_9iMWkH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tsm_13w-1665503672373.jpg",
+            "image_mask": "none",
+            "image_width": 400,
+            "title": "TSM-13W",
+            "text": "<p>WHITE LIGHT ONLY | Sig Sauer P365\/365XL\/365 SAS<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-Weapon-Mounted-Light-Sub-Compact-Rechargeable\/dp\/B0BB3CY2BB?maas=maas_adg_D381AB1D2EA9F32A9454A1F4E0F8842F_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_rBMqmH",
+        "text_block_hVQBfn",
+        "text_block_48mpYW",
+        "text_block_CeB7mf",
+        "text_block_pTexHq",
+        "text_block_qBzgKN",
+        "text_block_eUVakw",
+        "text_block_9iMWkH"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "TSM-SERIES",
+        "align_text": "center",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_atqFWY",
+    "rich_text_Kqpx3L",
+    "text_columns_4nTUM6",
+    "text_columns_fnYbPR"
+  ]
+}

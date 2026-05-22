@@ -1,0 +1,227 @@
+{
+  "sections": {
+    "background_image_text_aRchzT": {
+      "type": "background-image-text",
+      "disabled": true,
+      "settings": {
+        "subtitle": "",
+        "title": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "image": "{{ product.featured_image }}",
+        "layout": "left",
+        "height": 450,
+        "framed": false,
+        "parallax": false,
+        "parallax_direction": "top",
+        "lazyload_images": false
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "judge_me_reviews_preview_badge_8NcHLJ": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "is_tab": false,
+            "truncate": 60
+          }
+        },
+        "custom_tHCpYr": {
+          "type": "custom",
+          "settings": {
+            "code": "<a href=\"\/pages\/where-to-buy\" type=\"submit\" name=\"add\" id=\"AddToCart-ywm-product-template\" class=\"btn btn--full product-form__cart-submit btn--secondary-accent\">Find a Dealer<\/a>"
+          }
+        },
+        "custom_XNRFGJ": {
+          "type": "custom",
+          "settings": {
+            "code": "{% assign amazon_link = product.metafields.custom.amazon_link.value %}\n{% if amazon_link %}\n<div><a href=\"{{ product.metafields.custom.amazon_link }}\" target=\"_blank\" rel=\"noopener\"><img id=\"amz\" src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/buy-on-amazon-button-png-250px.png?v=1756483360\"><\/a><\/div>\n{% endif %}"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_preview_badge_8NcHLJ",
+        "separator",
+        "description",
+        "custom_tHCpYr",
+        "custom_XNRFGJ"
+      ],
+      "custom_css": [
+        ".product-single__sku {color: #1e99d5; font-size: 24px;}",
+        "hr {display: none;}",
+        ".rte a {color: #1e99d5; border-bottom: none !important;}",
+        "img#amz {display: block; margin-left: auto; margin-right: auto;}"
+      ],
+      "settings": {
+        "sku_enable": true,
+        "image_position": "left",
+        "image_size": "medium",
+        "product_zoom_enable": true,
+        "thumbnail_position": "beside",
+        "thumbnail_height": "flexible",
+        "thumbnail_arrows": true,
+        "mobile_layout": "partial",
+        "enable_video_looping": true,
+        "product_video_style": "muted"
+      }
+    },
+    "sub": {
+      "type": "product-full-width",
+      "blocks": {
+        "tab_9ceM4A": {
+          "type": "tab",
+          "settings": {
+            "title": "Features",
+            "content": "<p>{{ product.metafields.product.features.value }}<\/p>",
+            "page": ""
+          }
+        },
+        "tab_liquid_LWzEmg": {
+          "type": "tab_liquid",
+          "settings": {
+            "title": "Specifications",
+            "subtitle_1": "",
+            "code_block_1": "<ul class=\"product-specifications\">     \n        {% if product.metafields.specs.upc %}<li><strong>UPC<\/strong>: {{ product.metafields.specs.upc }}<\/li>{% endif %}\n        {% if product.metafields.specs.flashlight_lumens %}<li><strong>Flashlight Lumens<\/strong>: {{ product.metafields.specs.flashlight_lumens }}<\/li>{% endif %}\n      \t{% if product.metafields.specs.multi_function %}<li><strong>Multi-Function<\/strong>: {{ product.metafields.specs.multi_function }}<\/li>{% endif %}\n\n{% if  product.metafields.custom.turbo_lumens\n %}<li><strong>Turbo Lumens<\/strong>: {{ product.metafields.custom.turbo_lumens }}<\/li>{% endif %}\n\n        {% if product.metafields.specs.high_lumens %}<li><strong>High Lumens<\/strong>: {{ product.metafields.specs.high_lumens }}<\/li>{% endif %}\n        {% if product.metafields.specs.medium_lumens %}<li><strong>Medium Lumens<\/strong>: {{ product.metafields.specs.medium_lumens }}<\/li>{% endif %}\n        {% if product.metafields.specs.low_lumens %}<li><strong>Low Lumens<\/strong>: {{ product.metafields.specs.low_lumens }}<\/li>{% endif %}\n        {% if product.metafields.specs.floodlight_lumens %}<li><strong>Floodlight Lumens<\/strong>: {{ product.metafields.specs.floodlight_lumens }}<\/li>{% endif %}\n        {% if product.metafields.specs.flood_medium_lumens %}<li><strong>Flood Medium Lumens<\/strong>: {{ product.metafields.specs.flood_medium_lumens }}<\/li>{% endif %}\n \t\t{% if product.metafields.specs.flood_low_lumens %}<li><strong>Flood Low Lumens<\/strong>: {{ product.metafields.specs.flood_low_lumens }}<\/li>{% endif %}       \n        {% if product.metafields.specs.high_dl_lumens %}<li><strong>High DL Lumens<\/strong>: {{ product.metafields.specs.high_dl_lumens }}<\/li>{% endif %}\n \t\t{% if product.metafields.specs.low_dl_lumens %}<li><strong>Low DL Lumens<\/strong>: {{ product.metafields.specs.low_dl_lumens }}<\/li>{% endif %}          \n        {% if product.metafields.specs.high_beam_distance_m %}<li><strong>High Beam Distance (m)<\/strong>: {{ product.metafields.specs.high_beam_distance_m }}<\/li>{% endif %}\n \t\t{% if product.metafields.specs.medium_beam_distance_m %}<li><strong>Medium Beam Distance (m)<\/strong>: {{ product.metafields.specs.medium_beam_distance_m }}<\/li>{% endif %}       \n        {% if product.metafields.specs.low_beam_distance_m %}<li><strong>Low Beam Distance (m)<\/strong>: {{ product.metafields.specs.low_beam_distance_m }}<\/li>{% endif %}\n \t\t{% if product.metafields.specs.high_candela %}<li><strong>High Candela<\/strong>: {{ product.metafields.specs.high_candela }}<\/li>{% endif %}  \n        {% if product.metafields.specs.medium_candela %}<li><strong>Medium Candela<\/strong>: {{ product.metafields.specs.medium_candela }}<\/li>{% endif %}  \n        {% if product.metafields.specs.low_candela %}<li><strong>Low Candela<\/strong>: {{ product.metafields.specs.low_candela }}<\/li>{% endif %}  \n        {% if product.metafields.specs.drop_rating %}<li><strong>Drop Rating<\/strong>: {{ product.metafields.specs.drop_rating }}<\/li>{% endif %}  \n        {% if product.metafields.specs.water_rating %}<li><strong>Water Rating<\/strong>: {{ product.metafields.specs.water_rating }}<\/li>{% endif %} \n\n {% if  product.metafields.custom.turbo_runtime\n %}<li><strong>Turbo Runtime<\/strong>: {{ product.metafields.custom.turbo_runtime }}<\/li>{% endif %}\n\n        {% if product.metafields.specs.high_runtime_h %}<li><strong>High Runtime (h)<\/strong>: {{ product.metafields.specs.high_runtime_h | strip }}<\/li>{% endif %}\n        {% if product.metafields.specs.medium_runtime %}<li><strong>Medium Runtime (h)<\/strong>: {{ product.metafields.specs.medium_runtime }}<\/li>{% endif %}  \n        {% if product.metafields.specs.low_runtime %}<li><strong>Low Runtime (h)<\/strong>: {{ product.metafields.specs.low_runtime }}<\/li>{% endif %}  \n        {% if product.metafields.specs.high_flood_runtime %}<li><strong>High Flood Runtime (h)<\/strong>: {{ product.metafields.specs.high_flood_runtime }}<\/li>{% endif %}  \n        {% if product.metafields.specs.medium_flood_runtime %}<li><strong>Medium Flood Runtime (h)<\/strong>: {{ product.metafields.specs.medium_flood_runtime }}<\/li>{% endif %}  \n        {% if product.metafields.specs.low_flood_runtime %}<li><strong>Low Flood Runtime (h)<\/strong>: {{ product.metafields.specs.low_flood_runtime }}<\/li>{% endif %}          \n        {% if product.metafields.specs.colored_strobe_flood_runtime %}<li><strong>Colored Strobe Floodlight Runtime (h)<\/strong>: {{ product.metafields.specs.colored_strobe_flood_runtime }}<\/li>{% endif %}    \n        {% if product.metafields.specs.dual_light_runtime_h %}<li><strong>High Dual-Light Runtime (h)<\/strong>: {{ product.metafields.specs.dual_light_runtime_h }}<\/li>{% endif %}    \n        {% if product.metafields.specs.dual_light_runtime_l %}<li><strong>Low Dual-Light Runtime (h)<\/strong>: {{ product.metafields.specs.dual_light_runtime_l }}<\/li>{% endif %}    \n        {% if product.metafields.specs.strobe == 'Yes' %}<li><strong>Strobe<\/strong>: {{ product.metafields.specs.strobe }}<\/li>{% endif %}   \n        {% if product.metafields.specs.strobe_runtime %}<li><strong>Strobe Runtime (h)<\/strong>: {{ product.metafields.specs.strobe_runtime }}<\/li>{% endif %}   \n        {% if product.metafields.specs.laser_color %}<li><strong>Laser Color<\/strong>: {{ product.metafields.specs.laser_color }}<\/li>{% endif %}    \n        {% if product.metafields.specs.charge_time %}<li><strong>Charge Time (h)<\/strong>: {{ product.metafields.specs.charge_time }}<\/li>{% endif %}    \n        {% if product.metafields.specs.floodlight_color %}<li><strong>Floodlight Color<\/strong>: {{ product.metafields.specs.floodlight_color }}<\/li>{% endif %}    \n        {% if product.metafields.specs.type_of_floodlight %}<li><strong>Type of Floodlight<\/strong>: {{ product.metafields.specs.type_of_floodlight }}<\/li>{% endif %}    \n        {% if product.metafields.specs.switch_function %}<li><strong>Switch Function<\/strong>: {{ product.metafields.specs.switch_function }}<\/li>{% endif %}   \n        {% if product.metafields.specs.light_source %}<li><strong>Light Source<\/strong>: {{ product.metafields.specs.light_source }}<\/li>{% endif %}   \n        {% if product.metafields.specs.serialized %}<li><strong>Serialized<\/strong>: {{ product.metafields.specs.serialized }}<\/li>{% endif %}           \n        {% if product.metafields.specs.case_material %}<li><strong>Case Material<\/strong>: {{ product.metafields.specs.case_material }}<\/li>{% endif %}   \n        {% if product.metafields.specs.body_color %}<li><strong>Body Color<\/strong>: {{ product.metafields.specs.body_color }}<\/li>{% endif %}   \n        {% if product.metafields.filter.strap_mount %}<li><strong>Strap\/Mount<\/strong>: {{ product.metafields.filter.strap_mount }}<\/li>{% endif %}\n        {% if product.metafields.specs.cord_length %}<li><strong>Cord Length<\/strong>: {{ product.metafields.specs.cord_length }}<\/li>{% endif %}           \n        {% if product.metafields.specs.cord_gauge %}<li><strong>Cord Gauge<\/strong>: {{ product.metafields.specs.cord_gauge }}<\/li>{% endif %}  \n        {% if product.metafields.specs.cord_jacket %}<li><strong>Cord Jacket<\/strong>: {{ product.metafields.specs.cord_jacket }}<\/li>{% endif %}   \n        {% if product.metafields.specs.cord_color %}<li><strong>Cord Color<\/strong>: {{ product.metafields.specs.cord_color }}<\/li>{% endif %}           \n        {% if product.metafields.specs.quantity_of_batteries %}<li><strong>Quantity of Batteries<\/strong>: {{ product.metafields.specs.quantity_of_batteries }}<\/li>{% endif %}          \n        {% if product.metafields.specs.power_source %}<li><strong>Power Source<\/strong>: {{ product.metafields.specs.power_source }}<\/li>{% endif %}   \n        {% if product.metafields.specs.backup_power_source %}<li><strong>Backup Power Source<\/strong>: {{ product.metafields.specs.backup_power_source }}<\/li>{% endif %} \n        {% if product.metafields.product.package_contents %}<li><strong>Package Contents<\/strong>: {{ product.metafields.product.package_contents }}<\/li>{% endif %}\n        {% if product.metafields.specs.us_patent_1 %}<li><strong>US Patent(s) <\/strong>: {{ product.metafields.specs.us_patent_1 }}{% if product.metafields.specs.us_patent_2 %} and {{ product.metafields.specs.us_patent_2 }}{% endif %}<\/li>{% endif %}           \n        {% if product.metafields.product.warranty %}<li><strong>Warranty<\/strong>: {{ product.metafields.product.warranty }}<\/li>{% endif %}\n    <\/ul>",
+            "subtitle_2": "Dimensions",
+            "code_block_2": "<ul class=\"product-specifications\">\n        {% if product.metafields.dimensions.length %}<li><strong>Length<\/strong>: {{ product.metafields.dimensions.length }}<\/li>{% endif %} \n        {% if product.metafields.dimensions.width %}<li><strong>Width<\/strong>: {{ product.metafields.dimensions.width }}<\/li>{% endif %} \n        {% if product.metafields.dimensions.depth %}<li><strong>Depth<\/strong>: {{ product.metafields.dimensions.depth }}<\/li>{% endif %} \n        {% if product.metafields.dimensions.weight %}<li><strong>Weight<\/strong>: {{ product.metafields.dimensions.weight }}<\/li>{% endif %}         \n        {% if product.metafields.dimensions.diameter %}<li><strong>Diameter<\/strong>: {{ product.metafields.dimensions.diameter }}<\/li>{% endif %} \n        {% if product.metafields.dimensions.handle_diameter %}<li><strong>Handle Diameter<\/strong>: {{ product.metafields.dimensions.handle_diameter }}<\/li>{% endif %}         \n        {% if product.metafields.dimensions.head_diameter %}<li><strong>Head Diameter<\/strong>: {{ product.metafields.dimensions.head_diameter }}<\/li>{% endif %}         \n        \n    <\/ul><br>",
+            "test_field": "{{ product.metafields.specs.upc.value }}"
+          }
+        },
+        "tab_liquid_RbUHkE": {
+          "type": "tab_liquid",
+          "settings": {
+            "title": "Downloads",
+            "subtitle_1": "",
+            "code_block_1": "{% assign global_downloads = product.metafields.custom.downloads.value %}\n {%  if global_downloads %}\n        <ul class=\"product-downloads\">\n            {%  for download in global_downloads %}\n                {% assign url = download | split:'|' | last %}\n                {% assign title = download | split:'|' | first %}         \n                  <li><a href=\"{{ url | replace: 'www.baycoproducts','docs.baycoproducts' }}\" style=\"color:#1e99d5\" target=\"_blank\" class=\"pdf\">{% render 'ywm-icon-pdf' %} <strong>{{ title }}<\/strong><\/a><\/li>\n            {%  endfor %}\n        <\/ul>\n{% endif %}",
+            "subtitle_2": "",
+            "code_block_2": "",
+            "test_field": "{{ product.metafields.custom.downloads | metafield_text }}"
+          }
+        },
+        "tab_liquid_3DE7zf": {
+          "type": "tab_liquid",
+          "settings": {
+            "title": "Holsters",
+            "subtitle_1": "",
+            "code_block_1": "{% assign global_hosters = product.metafields.custom.holsters.value %}\n\n{%  if global_hosters %}\n        <ul class=\"product-holsters\">\n            {%  for holster in global_hosters %}\n                {% assign url = holster | split:'|' | last %}\n                {% assign company = holster | split:'|' | first %}          \n                  <li><a href=\"{{ url }}\" target=\"_blank\">{{  company }}<\/a><\/li>\n            {%  endfor %}\n        <\/ul>\n    {% endif %}",
+            "subtitle_2": "",
+            "code_block_2": "",
+            "test_field": "{{ product.metafields.custom.holsters | metafield_text }}"
+          }
+        },
+        "tab_liquid_JBgqW9": {
+          "type": "tab_liquid",
+          "settings": {
+            "title": "Certifications",
+            "subtitle_1": "Approval Lab Product Rating",
+            "code_block_1": "<ul class=\"product-certs\">    \n          {% if product.metafields.certs.class_i_div_1 %}<li><span>CLASS I DIV 1:<\/span> {{ product.metafields.certs.class_i_div_1 | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}\n          {% if product.metafields.certs.class_i_div_2 %}<li><span>CLASS I DIV 2:<\/span> {{ product.metafields.certs.class_i_div_2 | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}\n          {% if product.metafields.certs.class_ii_iii_div_1 %}<li><span>CLASS II & III DIV 1:<\/span> {{ product.metafields.certs.class_ii_iii_div_1 | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}\n          {% if product.metafields.certs.class_ii_iii_div_2 %}<li><span>CLASS II & III DIV 2:<\/span> {{ product.metafields.certs.class_ii_iii_div_2 | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}\n          {% if product.metafields.certs.class_i_zone_0 %}<li><span>CLASS I ZONE 0:<\/span> {{ product.metafields.certs.class_i_zone_0 | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}\n          {% if product.metafields.certs.class_i_zone_2 %}<li><span>CLASS I ZONE 2:<\/span> {{ product.metafields.certs.class_i_zone_2 | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}\n          {% if product.metafields.certs.class_ii_zone_20 %}<li><span>CLASS II ZONE 20:<\/span> {{ product.metafields.certs.class_ii_zone_20 | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}\n          {% if product.metafields.certs.atex_certification %}<li><span>ATEX Certification:<\/span> {{ product.metafields.certs.atex_certification | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}\n          {% if product.metafields.certs.iecex_certification %}<li><span>IECEx Certification:<\/span> {{ product.metafields.certs.iecex_certification | replace: \",\",\"<br\/>\" }}<\/li>{% endif %}       \n        <\/ul>\n\n          <ul class=\"product-seals\">  \n        \t{% if product.metafields.certs.img_cetlus %}<li><img src=\"{{ 'cetlus.jpg' | asset_img_url: '75x'  }}\" alt=\"cETLus\" \/><\/li>{% endif %}   \n        \t{% if product.metafields.certs.img_etlus %}<li><img src=\"{{ 'etlus.jpg' | asset_img_url: '75x'  }}\" alt=\"ETLus\" \/><\/li>{% endif %} \n        \t{% if product.metafields.certs.img_culus %}<li><img src=\"{{ 'culus.jpg' | asset_img_url: '75x'  }}\" alt=\"cULus\" \/><\/li>{% endif %} \n        \t{% if product.metafields.certs.img_atex %}<li><img src=\"{{ 'atex.jpg' | asset_img_url: '75x'  }}\" alt=\"ATEX\" \/><\/li>{% endif %} \n        \t{% if product.metafields.certs.img_iecex %}<li><img src=\"{{ 'iecex_75x.jpg' | asset_img_url: '75x'  }}\" alt=\"IECEx\" \/><\/li>{% endif %} \n        \t{% if product.metafields.certs.img_msha %}<li><img src=\"{{ 'msha.jpg' | asset_img_url: '75x'  }}\" alt=\"MSHA\" \/><\/li>{% endif %}   \n        \t{% if product.metafields.certs.img_ce %}<li><img src=\"{{ 'ce.jpg' | asset_img_url: '75x'  }}\" alt=\"CE Certification\" \/><\/li>{% endif %}  \n        \t{% if product.metafields.certs.img_inmetro %}<li><img src=\"{{ 'inmetro.png' | asset_img_url: '75x'  }}\" alt=\"INMETRO\" \/><\/li>{% endif %} \n        \t{% if product.metafields.certs.img_nfpa %}<li><img src=\"{{ 'nfpa.jpg' | asset_img_url: '75x'  }}\" alt=\"NFPA\" \/><\/li>{% endif %} \n        \t{% if product.metafields.certs.img_cec_bc %}<li><img src=\"{{ 'cec_bc.jpg' | asset_img_url: '75x'  }}\" alt=\"CEC (BC)\" \/><\/li>{% endif %} \n        \t{% if product.metafields.certs.img_etl_verified %}<li><img src=\"{{ 'etl_verified.jpg' | asset_img_url: '75x'  }}\" alt=\"ETL Verified EP5016598\" \/><\/li>{% endif %} \n        \t{% if product.metafields.certs.img_pa_dep %}<li><img src=\"{{ 'pa_dep.jpg' | asset_img_url: '75x'  }}\" alt=\"PA DEP\" \/><\/li>{% endif %}   \n        \t{% if product.metafields.certs.img_bis_india %}<li><img src=\"{{ 'bis.jpg' | asset_img_url: '75x'  }}\" alt=\"BIS (India) R-41140147\" \/><\/li>{% endif %}\n            {% if product.metafields.certs.img_bis_india2 %}<li><img src=\"{{ 'bis2.jpg' | asset_img_url: '56x'  }}\" alt=\"BIS (India) R-41133329\" \/><\/li>{% endif %}\n        \t{% if product.metafields.certs.img_ukca %}<li><img src=\"{{ 'ukca.jpg' | asset_img_url: '75x'  }}\" alt=\"UK Conformity\" \/><\/li>{% endif %}\n            {% if product.metafields.certs.img_ukca0359 %}<li><img src=\"{{ 'ukca_0359.png' | asset_img_url: '75x'  }}\" alt=\"UK Conformity\" \/><\/li>{% endif %}\n            {% if product.metafields.certs.img_fcc %}<li><img src=\"{{ 'fcc.jpg' | asset_img_url: '75x'  }}\" alt=\"FCC\" \/><\/li>{% endif %}\n            {% if product.metafields.certs.img_rcm %}<li><img src=\"{{ 'rcm_au.jpg' | asset_img_url: '75x'  }}\" alt=\"RCM Mark\" \/><\/li>{% endif %}\n            {% if product.metafields.certs.img_kosha %}<li><img src=\"{{ 'kosha.png' | asset_img_url: '75x'  }}\" alt=\"KOSHA\" \/><\/li>{% endif %}\n            \n\n    <\/ul>",
+            "subtitle_2": "",
+            "code_block_2": "",
+            "test_field": "{{ product.metafields.specs.upc.value }}"
+          }
+        },
+        "tab_related_VBgGYB": {
+          "type": "tab_related",
+          "settings": {
+            "title": "Related Items",
+            "test_field": "{{ product.metafields.product.related.value }}",
+            "limit": 50
+          }
+        },
+        "tab_accessories_r9NhK7": {
+          "type": "tab_accessories",
+          "settings": {
+            "title": "Accessories",
+            "test_field": "{{ product.metafields.product.accessories.value }}",
+            "limit": 50
+          }
+        },
+        "tab_replacement_cFTGYX": {
+          "type": "tab_replacement",
+          "settings": {
+            "title": "Replacement Parts",
+            "test_field": "{{ product.metafields.product.replacement_parts.value }}",
+            "limit": 50
+          }
+        }
+      },
+      "block_order": [
+        "tab_9ceM4A",
+        "tab_liquid_LWzEmg",
+        "tab_liquid_RbUHkE",
+        "tab_liquid_3DE7zf",
+        "tab_liquid_JBgqW9",
+        "tab_related_VBgGYB",
+        "tab_accessories_r9NhK7",
+        "tab_replacement_cFTGYX"
+      ],
+      "custom_css": [
+        ".rte a:not(.rte__image):not(.btn) {border-bottom: none !important;}"
+      ],
+      "settings": {
+        "max_width": true
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "product_recommendations_heading": "You may also like",
+        "related_count": 6,
+        "products_per_row": 3
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "disabled": true,
+      "settings": {
+        "recent_count": 5
+      }
+    },
+    "fd39bf8a-d89b-48da-b5f9-784b669ea6e6": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_zyU9kC": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_zyU9kC"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    },
+    "collection-return": {
+      "type": "collection-return",
+      "settings": {}
+    }
+  },
+  "order": [
+    "background_image_text_aRchzT",
+    "main",
+    "sub",
+    "product-recommendations",
+    "recently-viewed",
+    "fd39bf8a-d89b-48da-b5f9-784b669ea6e6",
+    "collection-return"
+  ]
+}

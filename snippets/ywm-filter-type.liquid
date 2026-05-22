@@ -1,0 +1,12 @@
+{%- assign range_list = 'max-lumens, runtime-hr, beam-distance-m,high-runtime-h' -%}
+{%- assign tag_list = 'features' -%}
+{%- assign filter_id = filter.label | handleize -%}
+{%- assign values = filter.values | join: ',' -%}
+{%- assign contains_number = false -%}
+{%- for char_num in (0..9) -%}
+{%- assign num_string = char_num | append: '' -%}
+{%- if values contains num_string -%}
+{%- assign contains_number = true -%}
+{%- break -%}
+{%- endif -%}
+{%- endfor %}{%- if contains_number == true -%}ywm_range{%- elsif range_list contains filter_id -%}ywm_range{%- else -%}{{ filter.type }}{%- endif -%}

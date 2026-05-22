@@ -1,0 +1,81 @@
+{%- assign list_collection_meta = 'View our collection of professional lighting products including flashlights, headlamps and Intrinsically Safe lighting.' -%}
+{%- assign all_products_meta = 'Professional lighting products including flashlights, headlamps and Intrinsically Safe lighting solutions that exceed the industry standards in performance, quality, user-safety and value.' -%}
+{%- assign extra_blurb = 'Professional lighting products to meet all of your needs.' -%}
+{%- assign meta_description = all_products_meta -%}
+{%- assign short_shop = 'Nightstick' -%}
+{%- assign short_words = 'Lights and Flashlights' -%}
+{%- assign max_length = 400 -%}
+
+{%- if current_page != 1 -%}
+{%- capture page_append -%} &ndash; {{- 'general.meta.page' | t: page: current_page -}}{%- endcapture -%} 
+{%- else -%}
+{%- assign page_append = '' -%}
+{%- endif -%}
+
+{%- capture current_lang -%}{{ request.locale.iso_code }}-{{ localization.country.iso_code}}{%- endcapture -%}
+{%- if current_lang == 'en-US' -%}{%- assign lang_append = '' -%}
+  {%- else -%}{%- assign lang_append = ' - ' | append: localization.country -%}
+{%- endif -%}
+
+{%- if request.page_type == 'search' and search.terms != blank -%}
+  {% assign terms = search.terms | split: ' AND ' | last | split: 'product_type:' | last | upcase %}
+    {%- assign meta_description = 'Search for ' | append: terms | append:' within the ' | append: extra_blurb %}
+{%- elsif request.page_type == 'search' and search.terms == blank -%}    
+    {%- assign meta_description = list_collection_meta | replace:"View ","Search "  -%}      
+{%- elsif page_description -%}
+    {%- assign meta_description = page_description | escape -%}
+{%- elsif request.page_type contains 'index' -%}
+    {%- assign meta_description = shop.description | escape | rstrip -%}
+{%- elsif request.path == 'collections/all' and template != 'list-collections' -%}
+    {%- assign meta_description = all_products_meta | escape  -%}  
+{%- elsif request.path == 'search' -%}
+    {%- assign meta_description = list_collection_meta | replace:"View ","Search "  -%}      
+{%- elsif template == 'list-collections' -%}
+  {%- assign meta_description =  list_collection_meta | escape  -%}    
+{%- elsif request.page_type == 'collection' and collection.description == blank and page_description == blank -%}
+   {%- capture meta_description -%}{{ collection.title }} {{ extra_blurb }}{%- endcapture -%}
+{%- elsif request.page_type == 'collection' and collection.description.size == 0 -%}
+  {%- assign meta_description = "View our " | append: collection.title | append: ". " | append: all_products_meta -%}  
+{%- elsif request.page_type == 'collection' -%}
+   {%- capture meta_description -%}{{ shop.name }}{%- if current_tags -%} tagged {{ current_tags | join: ', ' }}{%- endif -%} {{ collection.title }}{%- endcapture -%}    
+{%- elsif request.page_type contains 'policy' -%}
+   {%- assign meta_description = "View our " | append: request.path | remove: "/policies/" | replace: "-", " " | append:" to answer your questions." -%}
+{%- elsif request.path contains 'account' -%}
+    {%- assign meta_description = page_title | escape | append: "- Log in to view or update your account" -%}
+{%- elsif template contains 'article.recipe-kit' -%}
+   {%- assign meta_description = page_title | escape | append: " Recipe" -%}
+{%- elsif request.page_type == 'article' -%}
+   {%- capture meta_description -%}{{ article.title }}{%- if current_tags -%} tagged {{ current_tags | join: ', ' }}{%- endif -%}{%- endcapture -%}  
+{%- elsif request.page_type == 'blog' -%}
+   {%- capture meta_description -%}{{ shop.name }} {{ blog.title }}{%- if current_tags -%} tagged {{ current_tags | join: ', ' }}{%- endif -%}{%- endcapture -%}
+{%- elsif template == 'cart' -%}
+  {%- assign meta_description =  'View your Shopping Cart from ' | append: short_shop  -%}   
+{%- elsif template == 'page' -%}
+  {%- assign meta_description =   page_title | append: ' ' | append: short_words  -%}     
+{%- else -%}
+    {%- assign meta_description = page_description | escape -%}
+{%- endif -%} 
+
+{%- if current_tags -%}
+  {%- assign tag_append = '' -%}
+    {%- unless meta_description contains 'tagged' -%}
+      {%- assign tags = current_tags | join: ', ' -%}
+      {%- assign tag_append = ' tagged ' | append: tags -%}    
+    {%- endunless -%}
+{%- endif -%}
+
+{%- assign meta_description = meta_description | append: tag_append | append: page_append -%}
+{%- assign meta_room = max_length | minus: meta_description.size -%}
+
+
+{%- if meta_description.size > max_length -%}
+  {%- assign meta_description = meta_description | truncate: max_length -%}
+{%- elsif meta_room > shop.name.size -%}
+    {%- if meta_description contains shop.name or meta_description -%}
+      {%- assign meta_description = meta_description -%}
+    {%- else -%}
+      {%- assign meta_description = meta_description | append: ' — ' | append: shop.name -%}    
+    {%- endif -%}
+{%- endif -%}
+
+<meta name="description" content="{{ meta_description | lstrip | remove: tag_append }}" />

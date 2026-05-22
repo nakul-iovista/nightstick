@@ -1,0 +1,332 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show-title": true,
+        "show-content": true
+      }
+    },
+    "slideshow_atqFWY": {
+      "type": "slideshow",
+      "blocks": {
+        "image_3yxHxG": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "COMPACT NARROW RAIL \nWEAPON LIGHTS",
+            "title_size": 75,
+            "heading_h1": true,
+            "subheading": "Nightstick TCM-365\/5B weapon lights feature powerful LEDs and intuitive switches that fit select narrow-rail EDC handguns",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify:\/\/shop_images\/twmbanner2-1664996286799.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_3yxHxG"
+      ],
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false
+      }
+    },
+    "rich_text_Kqpx3L": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_GDrERG": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Rich text"
+          }
+        },
+        "text_eiirWf": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Nightstick's compact narrow rail weapon lights provide up to 650 lumens of output for threat identification and confirmation in low light situations. Featuring either dual ambidextrous single motion switches or our patented dual-independent toggle switches, Nightstick has a lighting solution for your defensive platform.<\/p>"
+          }
+        },
+        "heading_Di6bmT": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "TCM-365 & TCM-5B for Narrow Rail Handguns"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GDrERG",
+        "text_eiirWf",
+        "heading_Di6bmT"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_columns_4nTUM6": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_RmwR8J": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TCM-365-Left_02802a34-2744-4e6e-8766-73095ab5033a.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "SUBCOMPACT WEAPON-MOUNTED LIGHTFOR SIG SAUER® P365-SERIES",
+            "text": "<h3><strong>TCM-365<\/strong><\/h3><p>650 LUMENS<\/p><p>Designed specifically for the unique side slots on the P365 model pistols, including the X, XL, SAS, 380, and XL Spectre Comp.<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TCM-365-Subcompact-Handgun-Compatible\/dp\/B0C4TYDTFZ?maas=maas_adg_8140C849A04263BFECB00740A24B9482_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_LJHRLN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TCM-5B-Left_837c4f5b-f9e5-4706-aa13-9ef01fc3add6.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Precision Engineered Reflector",
+            "text": "<h3><strong>TCM-5B<\/strong><\/h3><p>650 LUMENS<\/p><p>Fits the following models: Glock® G43X MOS, Glock 48 MOS, Glock 43X RAIL, Glock 48 RAIL, Sig Sauer® P365 X-Macro, Heckler & Koch® HK45 Compact, Ruger® Security 9C and 380C, SCCY® CPX1\/CPX2, Shadow Systems CR920, Smith & Wesson® M&P M2.0 Subcompact, M&P 5.7, M&P 380 Shield EZ, M&P Shield 9 EZ, M&P 30 Super Carry, Equalizer, Beretta® PX4 Storm Subcompact, Springfield Armory® XD-E & XD-S, KelTec® P15, Walther® CCP & P22, Springfield Armory Hellcat, Stoeger® STR-9MC, Taurus® Millennium G2, TX-22 Compact, Walther® P22 as well as 1913 Short Railed Subcompact handguns.<\/p>",
+            "button_label": "Shop Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TCM-5B-Subcompact-Handgun-Narrow\/dp\/B0C4TY2PKZ?maas=maas_adg_926C6817E352DA8B7715127859867DF9_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_7bpT36": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/850xl_switches-1664995657148.jpg",
+            "image_mask": "none",
+            "image_width": 360,
+            "title": "Patented Dual-Independent Toggle Switches",
+            "text": "<p>The TWM-350 and TWM-850XL both feature Nightstick's patented dual, independent toggle switches.<br\/><br\/>Engineered to eliminate the \"see-saw\" action of a traditional toggle switch and the required training for opposite-hand transitions, each switch operates the same (Down for Momentary or UP for On). As an added benefit of this interlocked design, the light can be turn the light off from either toggle as well.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_RmwR8J",
+        "text_block_LJHRLN",
+        "text_block_7bpT36"
+      ],
+      "custom_css": [
+        ".btn {background-color: #009ddb; color: #ffffff;}"
+      ],
+      "settings": {
+        "title": "TCM-365 & TCM-5B for Narrow Rail Handguns",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "rich_text_UpGQQ3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_TidXjn": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<h3>FULL SIZE LIGHTS (2 CR123)<\/h3>"
+          }
+        },
+        "heading_6KwK7i": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "TWM-SERIES"
+          }
+        }
+      },
+      "block_order": [
+        "text_TidXjn",
+        "heading_6KwK7i"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".index-section {margin: 0;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_columns_fnYbPR": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_rBMqmH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/1500x1500_TWM-350_HighAngleRight_Gen2.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TWM-350",
+            "text": "<p>350 LUMENS<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TWM-350-Tactical-Weapon-Mounted-Light\/dp\/B073R4RRN7?maas=maas_adg_E3E7880B5DEDF43ECE439E79CA58F909_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_fynyiF": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TWM-850XL_HighAngleRight_Gen2.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TWM-850XL",
+            "text": "<p>850 LUMENS<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TWM-850XL-Xtreme-Tactical-Weapon-Mounted\/dp\/B073R4146G?maas=maas_adg_1663876946DC91E47BB6A41A7CB4B395_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_ggkVUb": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TWM-30T-DTB-TURBO-F-R.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TWM-30",
+            "text": "<p>1200 LUMENS | BLACK<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TWM-30-Tactical-Mounted-Light\/dp\/B09GS9F98D?maas=maas_adg_416FCFC76F7AA982801F5413FEF38A85_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_rBMqmH",
+        "text_block_fynyiF",
+        "text_block_ggkVUb"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "TWM-SERIES",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "rich_text_YJyrTT": {
+      "type": "rich-text",
+      "blocks": {
+        "text_tF9CCr": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<h3>COMPACT LIGHTS (1 CR123)<\/h3>"
+          }
+        },
+        "heading_z9iRe8": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "TWM-SERIES"
+          }
+        }
+      },
+      "block_order": [
+        "text_tF9CCr",
+        "heading_z9iRe8"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".index-section {margin: 0;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_columns_GwxUC4": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_QQnQzL": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TCM-550XL_Low.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TCM-550XL",
+            "text": "<p>550 LUMENS<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TCM-550XL-Compact-Tactical-Weapon\/dp\/B07P61NPS7?maas=maas_adg_2F9BCD7942B4E7036CD10DCACCBAF6C6_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_7p6wLT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/1500x1500_TCM-550XLS.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TCM-550XLS",
+            "text": "<p>550 LUMENS W\/ STROBE<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TCM-550XLS-Compact-Tactical-Weapon\/dp\/B07PKRZ3LG?maas=maas_adg_0CA4F4B44DA3499288903713D653428C_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_dD4zAh": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/550_gl-1665006455587-1.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TCM-550XL-GL",
+            "text": "<p>550 LUMENS W\/ GREEN LASER<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TCM-550XL-GL-Metal-Compact-Weapon-Mounted\/dp\/B08KY7YH4K?maas=maas_adg_25B991D5B26E1580A277CED66C4D30AB_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_QQnQzL",
+        "text_block_7p6wLT",
+        "text_block_dD4zAh"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "TCM-SERIES",
+        "align_text": "center",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_atqFWY",
+    "rich_text_Kqpx3L",
+    "text_columns_4nTUM6",
+    "rich_text_UpGQQ3",
+    "text_columns_fnYbPR",
+    "rich_text_YJyrTT",
+    "text_columns_GwxUC4"
+  ]
+}

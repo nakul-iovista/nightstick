@@ -1,0 +1,65 @@
+{%- capture bc_layout -%}
+{%- case layout -%}
+
+{%- when 'productGridItemHtml' -%}
+<div class="grid__item small--one-half medium-up--one-fifth [[itemType]] flex-block"> 
+    <a href="[[itemUrl]]" class="product-card"> 
+        <div class="product-card__image-container"> 
+            <div class="product-card__image-wrapper"> 
+            [[itemImages]] 
+            <noscript><img src="[[itemThumbUrl]]" alt="[[itemTitle]]" class="product-card__image"></noscript> 
+            </div> 
+            </div> 
+        <div class="product-card__info"> 
+                [[itemVendor]] 
+                <h3 class="product-card__sku h4">[[itemSku]]</h3> 
+                <h2 class="product-card__name h6 small">[[itemTitle]] - title</h2> 
+      	  <div class="product-grid-insert-[[itemSku]]"></div>
+
+                  <div class="lumens filter"><svg enable-background="new 0 0 64 64" id="Layer_1" version="1.1" viewBox="0 0 64 64" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="  M21,41.8c-0.6-1.4-1-3.1-1-4.7c0-6.6,5.4-12,12-12s12,5.4,12,12c0,1.7-0.3,3.3-1,4.7" fill="none" stroke="#2C3E50" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></path><line fill="none" stroke="#2C3E50" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" x1="32" x2="32" y1="22" y2="17"></line><line fill="none" stroke="#2C3E50" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" x1="17" x2="12" y1="37" y2="37"></line><line fill="none" stroke="#2C3E50" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" x1="47" x2="52" y1="37" y2="37"></line><line fill="none" stroke="#2C3E50" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" x1="21.3" x2="17.9" y1="26.3" y2="22.9"></line><line fill="none" stroke="#2C3E50" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" x1="42.8" x2="46.2" y1="26.3" y2="22.9"></line><line fill="none" stroke="#2C3E50" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" x1="12" x2="52" y1="46" y2="46"></line></svg>[[itemLumens]]</div>
+            <div class="product-card__price">[[itemPrice]]</div> 
+            [[itemSoldOutLabel]] 
+            </div> 
+            [[itemSaleLabel]] 
+            <div class="product-card__overlay"> 
+            <span class="btn product-card__overlay-btn">  {{ 'products.product.view' | t }}  </span> 
+        </div> 
+    </a> 
+</div>
+
+{%- when 'vendorHtml' -%}
+	<div class="produc-card__brand">[[itemVendorLabel]]</div>
+
+{%- when 'saleLabelHtml' -%}
+	<div class="product-tag product-tag--absolute" aria-hidden="true"> {{ 'products.product.on_sale' | t }} </div>
+
+{%- when 'soldOutLabelHtml' -%}
+	<div class="product-card__availability"> {{ 'products.product.sold_out' | t }} </div>
+
+{%- when 'previousHtml' -%}
+	<span class="prev"><a href="[[itemUrl]]">&larr;</a></span>
+
+{%- when 'nextHtml' -%}
+	<span class="next"><a href="[[itemUrl]]">&rarr;</a></span>
+
+{%- when 'pageItemHtml' -%}
+	<span class="page"><a href="[[itemUrl]]">[[itemTitle]]</a></span>
+
+{%- when 'pageItemSelectedHtml' -%}
+	<span class="page current">[[itemTitle]]</span>
+
+{%- when 'pageItemRemainHtml' -%}
+	<span>[[itemTitle]]</span>
+
+{%- when 'paginateHtml' -%}
+	<div class="pagination filter-pagination">[[previous]][[pageItems]][[next]]</div>
+
+{%- when 'sortingHtml' -%}
+	{% comment %}<label for="boost-pfs-filter-top-sorting-select" class="collection-sort__label"> {%- assign temp = 'collections.sorting.title' | t  -%} {%- unless temp contains 'translation missing'  -%} {{ temp }} {%- else -%} Sorting {%- endunless -%} </label>
+	<select class="boost-pfs-filter-top-sorting-select" id="boost-pfs-filter-top-sorting-select" class="collection-sort__input">[[sortingItems]]</select>{% endcomment %}
+
+{%- endcase -%}
+
+{%-  endcapture -%}
+{%- assign str = "}}" -%}
+{{- bc_layout | json | replace: "[[", "{{" | replace: "]]", str -}}

@@ -1,0 +1,339 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show-title": true,
+        "show-content": true
+      }
+    },
+    "slideshow_rVYYcT": {
+      "type": "slideshow",
+      "blocks": {
+        "image_fmYNaT": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Holster Partners",
+            "title_size": 80,
+            "heading_h1": false,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify:\/\/shop_images\/Gun_Tac_In_Holster.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_fmYNaT"
+      ],
+      "settings": {
+        "section_height": "450px",
+        "mobile_height": "250px",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false
+      }
+    },
+    "text_and_image_d8d8XL": {
+      "type": "text-and-image",
+      "custom_css": [],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/ns-safariland.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "text": "<h2>Safariland<\/h2>",
+        "button_label": "Shop Safariland",
+        "button_link": "https:\/\/safariland.com\/",
+        "button_style": "secondary",
+        "align_text": "left",
+        "image_width": "33",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": false,
+        "lazyload_images": true
+      }
+    },
+    "text_columns_DpYqdt": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_McC6Hx": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TWM-30-DTB-F-R_0988534a-3999-42eb-ac6d-505b2a49cd21.jpg",
+            "image_mask": "none",
+            "image_width": 300,
+            "title": "",
+            "text": "<h4>TWM-30<br\/>TWM-30F<br\/>TWM-30FD<br\/>TWM-850XL<br\/>TWM-350<br\/><\/h4><h4><\/h4><h3>EVERYDAY CARRY HOLSTERS<\/h3><p><a href=\"https:\/\/safariland.com\/collections\/owb-holsters\/products\/model-7367rds-e2-80-93-7ts-als-sls-concealment-belt-slide-holster-model_7367rds\" target=\"_blank\">7376RDS - 7TS™ ALS®\/SLS™<\/a> Concealment Belt Slide Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/owb-holsters\/products\/model-7367rds-e2-80-93-7ts-als-sls-concealment-belt-slide-holster-model_7367rds\" target=\"_blank\">7367RDS - 7TS™ ALS®\/SLS™<\/a> Concealment Belt Slide Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/owb-holsters\/products\/model-6378rds-als-concealment-paddle-holster-model_6378rds\" target=\"_blank\">6378RDS - ALS®<\/a> Concealment Paddle Holster<br\/><a href=\"https:\/\/safariland.com\/products\/model-557-open-top-belt-slide-concealment-holster-model_557\" target=\"_blank\">557 Open-Top<\/a> Belt Slide Concealment Holster<\/p><p><\/p><h3>DUTY\/RETENTION HOLSTERS<\/h3><p><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6390rds-als-mid-ride-level-i-retention-duty-holster-model_6390rds\">6390RDS - ALS®<\/a>Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6395rds-als-low-ride-level-i-retention-duty-holster-model_6395rds\">6395RDS - ALS™<\/a>Low-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7390rds-als-mid-ride-level-i-retention-duty-holster-model_7390rds\">7390RDS - 7TS™ ALS®<\/a>Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6392rds-als-hi-ride-level-i-retention-duty-holster-model_6392rds\">7392RDS - 7TS™ ALS®<\/a>Hi-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7395rds-als-low-ride-level-i-retention-duty-holster-model_7395rds\">7395RDS - 7TS™ ALS®<\/a>Low-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/6390rdso-als-mid-ride-level-i-retention-duty-holster\">6390RDSO - ALS®<\/a>Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/safarivault-holster\">SAFARIVAULT™<\/a>Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6360rds-als-sls-mid-ride-level-iii-retention-duty-holster-model_6360rds\">6360RDS - ALS®\/SLS<\/a>Mid-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6365rds-als-sls-low-ride-level-iii-retention-duty-holster-model_6365rds\">6365RDS ALS®\/SLS<\/a>Low-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7360rds-7ts-als-sls-mid-ride-duty-holster-model_7360rds\">7360RDS - 7TS™ ALS®\/SLS™<\/a>Mid-Ride Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7365rds-e2-80-93-7ts-als-sls-low-ride-duty-holster-model_7365rds\">7365RDS - 7TS™ ALS®\/SLS™<\/a>Low-Ride Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6362rds-als-sls-hi-ride-level-iii-retention-duty-holster-model_6362rds\">6362RDS ALS®\/SLS<\/a>Hi-Ride Level III Retention™ Duty Holster<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_9LTME6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/1500x1500_TCM-550XLS.jpg",
+            "image_mask": "none",
+            "image_width": 300,
+            "title": "",
+            "text": "<h4><br\/>TCM-10<br\/>TCM-550XL<br\/>TCM-550XLS<br\/><br\/><\/h4><h3>EVERYDAY CARRY HOLSTERS<\/h3><p><a href=\"https:\/\/safariland.com\/collections\/owb-holsters\/products\/model-7367rds-e2-80-93-7ts-als-sls-concealment-belt-slide-holster-model_7367rds\" target=\"_blank\">7376RDS - 7TS™ ALS®\/SLS™<\/a> Concealment Belt Slide Holster<br\/><a href=\"https:\/\/safariland.com\/products\/model-557-open-top-belt-slide-concealment-holster-model_557\" target=\"_blank\">557 Open-Top<\/a> Belt Slide Concealment Holster<\/p><h3>DUTY\/RETENTION HOLSTERS<\/h3><p><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6390rds-als-mid-ride-level-i-retention-duty-holster-model_6390rds\">6390RDS - ALS®<\/a> Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6395rds-als-low-ride-level-i-retention-duty-holster-model_6395rds\">6395RDS - ALS™<\/a> Low-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7390rds-als-mid-ride-level-i-retention-duty-holster-model_7390rds\">7390RDS - 7TS™ ALS®<\/a> Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6392rds-als-hi-ride-level-i-retention-duty-holster-model_6392rds\">7392RDS - 7TS™ ALS®<\/a> Hi-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7395rds-als-low-ride-level-i-retention-duty-holster-model_7395rds\">7395RDS - 7TS™ ALS®<\/a> Low-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/6390rdso-als-mid-ride-level-i-retention-duty-holster\">6390RDSO - ALS®<\/a> Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/safarivault-holster\">SAFARIVAULT™<\/a> Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6360rds-als-sls-mid-ride-level-iii-retention-duty-holster-model_6360rds\">6360RDS - ALS®\/SLS<\/a> Mid-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6365rds-als-sls-low-ride-level-iii-retention-duty-holster-model_6365rds\">6365RDS ALS®\/SLS<\/a> Low-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7360rds-7ts-als-sls-mid-ride-duty-holster-model_7360rds\">7360RDS - 7TS™ ALS®\/SLS™<\/a> Mid-Ride Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7365rds-e2-80-93-7ts-als-sls-low-ride-duty-holster-model_7365rds\">7365RDS - 7TS™ ALS®\/SLS™<\/a> Low-Ride Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6362rds-als-sls-hi-ride-level-iii-retention-duty-holster-model_6362rds\">6362RDS ALS®\/SLS<\/a> Hi-Ride Level III Retention™ Duty Holster<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_3gKA4N": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/550_gl-1665006455587-1.jpg",
+            "image_mask": "none",
+            "image_width": 300,
+            "title": "",
+            "text": "<h4><br\/>TCM-550XL-GL<br\/>TCM-10-GL<br\/><br\/><br\/><\/h4><h3>EVERYDAY CARRY HOLSTERS<\/h3><p><a href=\"https:\/\/safariland.com\/products\/model-6304rds-als-sls-drop-rig-tactical-holster-model_6304rds\" target=\"_blank\">6340RDS ALS\/SLS®<\/a> Drop-Rig Tactical Holster<br\/><a href=\"https:\/\/safariland.com\/products\/model-6354rds-als-tactical-holster-model_6354rds\" target=\"_blank\">6354RDS ALS®<\/a> Tactical Holster<br\/><a href=\"https:\/\/safariland.com\/products\/model-6384rds-als-omv-tactical-holster-model_6384rds\" target=\"_blank\">6384RDS ALS®<\/a> OMV Tactical Holster<\/p><h3>DUTY\/RETENTION HOLSTERS<\/h3><p><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6360rds-als-sls-mid-ride-level-iii-retention-duty-holster-model_6360rds\" target=\"_blank\">6360RDS - ALS®\/SLS<\/a> Mid-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6365rds-als-sls-low-ride-level-iii-retention-duty-holster-model_6365rds\" target=\"_blank\">6365RDS ALS®\/SLS<\/a> Low-Ride Level III Retention™ Duty Holster UBL, Level III Retention Duty Holster<br\/><a href=\"https:\/\/safariland.com\/products\/model-6390rds-als-mid-ride-level-i-retention-duty-holster-model_6390rds\" target=\"_blank\">6390RDS - ALS®<\/a> Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/products\/model-6395rds-als-low-ride-level-i-retention-duty-holster-model_6395rds\" target=\"_blank\">6395RDS - ALS®<\/a> Low-Ride Level I Retention™ Duty Holster<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_McC6Hx",
+        "text_block_9LTME6",
+        "text_block_3gKA4N"
+      ],
+      "custom_css": [
+        "a {color: #1e99d5; border-bottom: none;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "text_and_image_JUTAN7": {
+      "type": "text-and-image",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/tcm550xl-1665006309357.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "text": "<h3>TCM-10<br\/>TCM-550XL<br\/>TCM-550XLS<\/h3>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "33",
+        "layout": "left",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false,
+        "lazyload_images": true
+      }
+    },
+    "text_columns_9kCHGz": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_Ut9wUw": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "EVERYDAY CARRY HOLSTERS",
+            "text": "<p><a href=\"https:\/\/safariland.com\/collections\/owb-holsters\/products\/model-7367rds-e2-80-93-7ts-als-sls-concealment-belt-slide-holster-model_7367rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/owb-holsters\/products\/model-7367rds-e2-80-93-7ts-als-sls-concealment-belt-slide-holster-model_7367rds\">7376RDS - 7TS™ ALS®\/SLS™<\/a> Concealment Belt Slide Holster<br\/><a href=\"https:\/\/safariland.com\/products\/model-557-open-top-belt-slide-concealment-holster-model_557\" target=\"_blank\" title=\"https:\/\/safariland.com\/products\/model-557-open-top-belt-slide-concealment-holster-model_557\">557 Open-Top<\/a> Belt Slide Concealment Holster<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_YWGmkK": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "DUTY\/RETENTION HOLSTERS",
+            "text": "<p><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6390rds-als-mid-ride-level-i-retention-duty-holster-model_6390rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6390rds-als-mid-ride-level-i-retention-duty-holster-model_6390rds\">6390RDS - ALS®<\/a> Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6395rds-als-low-ride-level-i-retention-duty-holster-model_6395rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6395rds-als-low-ride-level-i-retention-duty-holster-model_6395rds\">6395RDS - ALS™<\/a> Low-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7390rds-als-mid-ride-level-i-retention-duty-holster-model_7390rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7390rds-als-mid-ride-level-i-retention-duty-holster-model_7390rds\">7390RDS - 7TS™ ALS®<\/a> Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6392rds-als-hi-ride-level-i-retention-duty-holster-model_6392rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6392rds-als-hi-ride-level-i-retention-duty-holster-model_6392rds\">7392RDS - 7TS™ ALS®<\/a> Hi-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7395rds-als-low-ride-level-i-retention-duty-holster-model_7395rds\" target=\"_blank\">7395RDS - 7TS™ ALS® <\/a>Low-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/safarivault-holster\" target=\"_blank\">SAFARIVAULT™<\/a>Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6360rds-als-sls-mid-ride-level-iii-retention-duty-holster-model_6360rds\" target=\"_blank\">6360RDS - ALS®\/SLS<\/a>Mid-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6365rds-als-sls-low-ride-level-iii-retention-duty-holster-model_6365rds\" target=\"_blank\">6365RDS ALS®\/SLS<\/a>Low-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7360rds-7ts-als-sls-mid-ride-duty-holster-model_7360rds\" target=\"_blank\">7360RDS - 7TS™ ALS®\/SLS™<\/a>Mid-Ride Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7365rds-e2-80-93-7ts-als-sls-low-ride-duty-holster-model_7365rds\" target=\"_blank\">7365RDS - 7TS™ ALS®\/SLS™<\/a>Low-Ride Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6362rds-als-sls-hi-ride-level-iii-retention-duty-holster-model_6362rds\" target=\"_blank\">6362RDS ALS®\/SLS™<\/a>Hi-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7362-7ts-als-sls-hi-ride-ubl-level-iii-retention-duty-holster-model_7362\" target=\"_blank\">7362 7TS™ ALS®\/SLS<\/a>Hi-Ride UBL, Level III Retention Duty Holster<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_Ut9wUw",
+        "text_block_YWGmkK"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "a {color: #1e99d5; border-bottom: none;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "text_and_image_N3fgdp": {
+      "type": "text-and-image",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/tcm550xl-1665006309357.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "",
+        "text": "<h3>TCM-10<br\/>TCM-550XL<br\/>TCM-550XLS<\/h3>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "33",
+        "layout": "left",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false,
+        "lazyload_images": true
+      }
+    },
+    "text_columns_anEPBV": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_RgdTmF": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "EVERYDAY CARRY HOLSTERS",
+            "text": "<p><a href=\"https:\/\/safariland.com\/collections\/owb-holsters\/products\/model-7367rds-e2-80-93-7ts-als-sls-concealment-belt-slide-holster-model_7367rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/owb-holsters\/products\/model-7367rds-e2-80-93-7ts-als-sls-concealment-belt-slide-holster-model_7367rds\">7376RDS - 7TS™ ALS®\/SLS™<\/a> Concealment Belt Slide Holster<br\/><a href=\"https:\/\/safariland.com\/products\/model-557-open-top-belt-slide-concealment-holster-model_557\" target=\"_blank\" title=\"https:\/\/safariland.com\/products\/model-557-open-top-belt-slide-concealment-holster-model_557\">557 Open-Top<\/a> Belt Slide Concealment Holster<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_c6D4BT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "DUTY\/RETENTION HOLSTERS",
+            "text": "<p><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6390rds-als-mid-ride-level-i-retention-duty-holster-model_6390rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6390rds-als-mid-ride-level-i-retention-duty-holster-model_6390rds\">6390RDS - ALS®<\/a> Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6395rds-als-low-ride-level-i-retention-duty-holster-model_6395rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6395rds-als-low-ride-level-i-retention-duty-holster-model_6395rds\">6395RDS - ALS™<\/a> Low-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7390rds-als-mid-ride-level-i-retention-duty-holster-model_7390rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7390rds-als-mid-ride-level-i-retention-duty-holster-model_7390rds\">7390RDS - 7TS™ ALS®<\/a> Mid-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6392rds-als-hi-ride-level-i-retention-duty-holster-model_6392rds\" target=\"_blank\" title=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-6392rds-als-hi-ride-level-i-retention-duty-holster-model_6392rds\">7392RDS - 7TS™ ALS®<\/a> Hi-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/model-7ts-7395rds-als-low-ride-level-i-retention-duty-holster-model_7395rds\" target=\"_blank\">7395RDS - 7TS™ ALS® <\/a>Low-Ride Level I Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-1-retention-holsters\/products\/safarivault-holster\" target=\"_blank\">SAFARIVAULT™<\/a>Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6360rds-als-sls-mid-ride-level-iii-retention-duty-holster-model_6360rds\" target=\"_blank\">6360RDS - ALS®\/SLS<\/a>Mid-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6365rds-als-sls-low-ride-level-iii-retention-duty-holster-model_6365rds\" target=\"_blank\">6365RDS ALS®\/SLS<\/a>Low-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7360rds-7ts-als-sls-mid-ride-duty-holster-model_7360rds\" target=\"_blank\">7360RDS - 7TS™ ALS®\/SLS™<\/a>Mid-Ride Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7365rds-e2-80-93-7ts-als-sls-low-ride-duty-holster-model_7365rds\" target=\"_blank\">7365RDS - 7TS™ ALS®\/SLS™<\/a>Low-Ride Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-6362rds-als-sls-hi-ride-level-iii-retention-duty-holster-model_6362rds\" target=\"_blank\">6362RDS ALS®\/SLS™<\/a>Hi-Ride Level III Retention™ Duty Holster<br\/><a href=\"https:\/\/safariland.com\/collections\/level-3-retention-holsters\/products\/model-7362-7ts-als-sls-hi-ride-ubl-level-iii-retention-duty-holster-model_7362\" target=\"_blank\">7362 7TS™ ALS®\/SLS<\/a>Hi-Ride UBL, Level III Retention Duty Holster<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_RgdTmF",
+        "text_block_c6D4BT"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "text_and_image_bzcpUF": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/ns-alien.jpg",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Alien Gear Holsters",
+        "text": "",
+        "button_label": "Shop Alien Gear",
+        "button_link": "https:\/\/aliengearholsters.com\/",
+        "button_style": "secondary",
+        "align_text": "left",
+        "image_width": "33",
+        "layout": "left",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false,
+        "lazyload_images": true
+      }
+    },
+    "text_columns_Pq7P94": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_KfKdxq": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/TWM-30-DTB-F-R_0988534a-3999-42eb-ac6d-505b2a49cd21.jpg",
+            "image_mask": "none",
+            "image_width": 300,
+            "title": "",
+            "text": "<h4>TWM-30<br\/>TWM-30F<br\/>TWM-30FD<br\/>TWM-850XL<br\/>TWM-350<br\/><\/h4><h4><\/h4><h3>EVERYDAY CARRY HOLSTERS<\/h3><p><\/p><h3>DUTY\/RETENTION HOLSTERS<\/h3><p><\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_kh6CfN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/1500x1500_TCM-550XLS.jpg",
+            "image_mask": "none",
+            "image_width": 300,
+            "title": "",
+            "text": "<h4><br\/>TCM-10<br\/>TCM-550XL<br\/>TCM-550XLS<br\/><br\/><\/h4><h3>EVERYDAY CARRY HOLSTERS<br\/><\/h3><h3>DUTY\/RETENTION HOLSTERS<\/h3><p><\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_Xk3itB": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/550_gl-1665006455587-1.jpg",
+            "image_mask": "none",
+            "image_width": 300,
+            "title": "",
+            "text": "<h4><br\/>TCM-550XL-GL<br\/>TCM-10-GL<br\/><br\/><br\/><\/h4><h3>EVERYDAY CARRY HOLSTERS<\/h3><p><\/p><h3>DUTY\/RETENTION HOLSTERS<\/h3><p><\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_KfKdxq",
+        "text_block_kh6CfN",
+        "text_block_Xk3itB"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_rVYYcT",
+    "text_and_image_d8d8XL",
+    "text_columns_DpYqdt",
+    "text_and_image_JUTAN7",
+    "text_columns_9kCHGz",
+    "text_and_image_N3fgdp",
+    "text_columns_anEPBV",
+    "text_and_image_bzcpUF",
+    "text_columns_Pq7P94"
+  ]
+}

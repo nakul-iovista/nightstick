@@ -1,0 +1,358 @@
+{
+  "sections": {
+    "ywm-video-slideshow": {
+      "type": "ywm-video-slideshow",
+      "blocks": {
+        "image_KBDhe7": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "40 years of Growth",
+            "title_size": 80,
+            "subheading": "",
+            "link": "shopify:\/\/collections\/all-products",
+            "link_text": "Our History",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#1e99d5",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/Corp_Video_NS_1.jpg",
+            "video_url": "https:\/\/youtu.be\/zHTjJh7N68s",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        },
+        "image_rHWp7d": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Handgun Lights",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "View all products",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#1e99d5",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/TWM-30FD_20ef0e77-7178-4316-b38b-0bb74be9a6d1.jpg",
+            "video_url": "",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        },
+        "image_kgMNdB": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Handheld Lights",
+            "title_size": 80,
+            "subheading": "",
+            "link": "shopify:\/\/collections\/handheld-lights",
+            "link_text": "View All products",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#1e99d5",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/handheld_1944x_0c53bae6-a5b7-4db6-912a-37017aed37d1.jpg",
+            "video_url": "",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        },
+        "image_FGKTVG": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Long Gun Lights",
+            "title_size": 80,
+            "subheading": "",
+            "link": "shopify:\/\/collections\/rifle-carbine-lights",
+            "link_text": "View All Products",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#1e99d5",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/LGL-150_59a10300-f5a7-4c94-bc29-45d7b06bc610.jpg",
+            "video_url": "",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        },
+        "image_eARQVT": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Fire & Rescue Lights",
+            "title_size": 80,
+            "subheading": "",
+            "link": "shopify:\/\/collections\/fire",
+            "link_text": "View All products",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#1e99d5",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/V6_Axe_Vignette_10.9.23.jpg",
+            "video_url": "",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        },
+        "image_wthH4B": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Headlamps",
+            "title_size": 80,
+            "subheading": "",
+            "link": "shopify:\/\/collections\/headlamps",
+            "link_text": "View All Products",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#1e99d5",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/headlamps_1944x_2a4947b9-c39c-4505-90ae-51887fe230ac.jpg",
+            "video_url": "",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        },
+        "image_XYfVQy": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Area Lights",
+            "title_size": 80,
+            "subheading": "",
+            "link": "shopify:\/\/collections\/area-lights",
+            "link_text": "View All products",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "#1e99d5",
+            "text_align": "vertical-bottom horizontal-left",
+            "image": "shopify:\/\/shop_images\/area_1944x_43fce76c-8de8-4538-a01d-50d128c30539.jpg",
+            "video_url": "",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_KBDhe7",
+        "image_rHWp7d",
+        "image_kgMNdB",
+        "image_FGKTVG",
+        "image_eARQVT",
+        "image_wthH4B",
+        "image_XYfVQy"
+      ],
+      "settings": {
+        "section_height": "550px",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "lazyload_images": false
+      }
+    },
+    "text_columns_BjN9LJ": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_HQxkeV": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/weapon-lights.jpg",
+            "image_mask": "none",
+            "image_width": 320,
+            "title": "Weapon Lights",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/weapon-lights"
+          }
+        },
+        "text_block_7egm4f": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/handheld_93f5dc72-9b0a-46c3-9c1e-6ee4b0cb941f.jpg",
+            "image_mask": "none",
+            "image_width": 320,
+            "title": "Handheld Lights",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/handheld-lights"
+          }
+        },
+        "text_block_8A8cth": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/area_e0db7ff7-e729-4aea-b220-c1e77293e7d5.jpg",
+            "image_mask": "none",
+            "image_width": 320,
+            "title": "Area Lights",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/area-lights"
+          }
+        },
+        "text_block_Q7xXTn": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/headlamp.jpg",
+            "image_mask": "none",
+            "image_width": 320,
+            "title": "Headlamps",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/headlamps"
+          }
+        },
+        "text_block_KWzebK": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/lanterns.jpg",
+            "image_mask": "none",
+            "image_width": 320,
+            "title": "Lanterns & Work Lights",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/lanterns-work-lights"
+          }
+        },
+        "text_block_D4nQtp": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/new-products.jpg",
+            "image_mask": "none",
+            "image_width": 320,
+            "title": "Newest Products",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify:\/\/collections\/newest-products"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_HQxkeV",
+        "text_block_7egm4f",
+        "text_block_8A8cth",
+        "text_block_Q7xXTn",
+        "text_block_KWzebK",
+        "text_block_D4nQtp"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "featured-collections-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "law-enforcement",
+            "title": "",
+            "focal_point": "center center"
+          }
+        },
+        "featured-collections-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "fire",
+            "title": "",
+            "focal_point": "center center"
+          }
+        },
+        "featured-collections-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "hazardous-environment",
+            "title": "",
+            "focal_point": "center center"
+          }
+        },
+        "featured-collections-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "outdoors",
+            "title": "",
+            "focal_point": "center center"
+          }
+        },
+        "collection_QVDABL": {
+          "type": "collection",
+          "settings": {
+            "collection": "automotive",
+            "title": "",
+            "focal_point": "center center"
+          }
+        }
+      },
+      "block_order": [
+        "featured-collections-1",
+        "featured-collections-0",
+        "featured-collections-2",
+        "featured-collections-3",
+        "collection_QVDABL"
+      ],
+      "settings": {
+        "title": "",
+        "divider": false,
+        "per_row": 5,
+        "enable_gutter": true
+      }
+    },
+    "featured-collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "{{ section.settings.home_featured_products.title }}",
+        "home_featured_products": "newest-products",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "featured_collection_Jp9xqB": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "{{ section.settings.home_featured_products.title }}",
+        "home_featured_products": "intrinsically-safe-flashlights",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "featured_collection_ht3Dch": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "{{ section.settings.home_featured_products.title }}",
+        "home_featured_products": "fire",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "ywm-video-slideshow",
+    "text_columns_BjN9LJ",
+    "featured-collections",
+    "featured-collection",
+    "featured_collection_Jp9xqB",
+    "featured_collection_ht3Dch"
+  ]
+}

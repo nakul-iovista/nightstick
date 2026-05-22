@@ -1,0 +1,227 @@
+{{ 'ywm-responsive-tables.css' | asset_url | stylesheet_tag: preload: true }}
+
+{% style %}
+  .hidden {display:none;}
+.popup-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5); z-index: 1000; }
+.popup-content { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background-color: #fff; padding: 20px; border-radius: 5px; z-index: 1001; max-width: 80%; max-height: 80%; overflow: auto; }
+{% endstyle %}
+{% assign inserts = collection.metafields.custom.handgun_insert_json.value %}  
+{% assign current_model = current_tags %}
+{% assign model_lower = current_model | downcase %}
+{% comment %} <div style="display:none;" class="meh-current-model">{{ model_lower }}</div> {% endcomment %}
+{% assign insert_val = '' %}
+ {% for insert in inserts  %}
+   {% assign loop_model = insert.Model %}
+   {% assign loop_model = loop_model | downcase %}   
+                {% if current_model contains 'Ruger-Security 9C' %}</div>{% assign current_model = 'Ruger-Security-9C' %}{% endif %}
+     {%  if loop_model != '' and model_lower contains loop_model %}
+      {% comment %} <div style="display:none;" class="meh-loop-model">{{model_lower}}--{{ loop_model }}</div> {% endcomment %}
+          {% assign info = insert %}
+          {% comment %} <div style="display:none;" class="meh-loop-model">{{ insert }}--{{ info }}</div>  {% endcomment %}
+     {%  elsif loop_model contains 'G43' %}
+          {% comment %} <div style="display:none;" class="meh-info">{{ loop_model }}--{{ current_model }}</div>{% endcomment %}
+     {% endif %}
+   {% endfor %}
+
+{% if section.settings.hidden %}
+  <div class="hidden">
+   <div class="handgun-insert" id="open">
+{% endif %}
+                               
+  <div
+  id="CollectionSection-{{ section.id }}"
+  data-section-id="{{ section.id }}"
+  data-section-type="collection-compare">
+    
+    <div class="page-width">
+      <div class="section-header{% if section.settings.view_all %} section-header--with-link{% endif %}">
+        {% if section.settings.show_heading %}
+          <h2 class="section-header__title">{% if current_tags %}Handgun Inserts for {{ current_tags }}{% else %}{{ collection.title }}{% endif %}</h2>
+          {% endif %}
+        {%- if section.settings.view_all -%}
+          <a href="{{ collection.url }}" class="btn btn--secondary btn--small section-header__link">View All {{ collection.title }}</a>
+        {%- endif -%}
+      </div>
+       {% if section.settings.top_content %}
+         <div class="grid grid--uniform {% if section.settings.view_all %} section-header--with-link{% endif %}"><p>{{ section.settings.top_content }}</p><p></p></div>
+       {% endif %}
+    </div>
+    
+ 
+
+  <div class="page-width{% if section.settings.mobile_scrollable %} page-width--flush-small{% endif %}">
+    <p></p>
+    <div{% if section.settings.mobile_scrollable %} class="grid-overflow-wrapper"{% endif %}>
+      <div class="grid grid--uniform"{% if section.settings.mobile_scrollable %} data-aos="overflow__animation"{% endif %}>
+
+        <ul class="rt-table cols-12">
+          	<li class="rt-head">
+          		<ul>
+          			<li class="col-4"><span class="col-heading">PRODUCT</span></li>
+                    <li class="col-2"><span class="col-heading">INSERT FOR {{ current_model }}</span></li>       
+          		</ul>
+          	</li>      
+                     {%- for product in collection.products -%}
+                       {%  assign model = product.title | split: ": " | first | strip %}
+                      {%  assign model_search = model |append: '"=>"' %}
+                        <li class="rt-row">  
+                          {% assign insert_item = info | split: model %}
+                            {%  assign col1_name = section.settings.col1 | split:'.' | first %}
+                            {%  assign col1_key = section.settings.col1 | split:'.' | last %}                          
+                              {% assign col1 =  product.metafields[col1_name][col1_key] | metafield_text %}   
+                            {%  assign col2_name = section.settings.col2 | split:'.' | first %}
+                            {%  assign col2_key = section.settings.col2 | split:'.' | last %}
+                              {% assign col2 =  product.metafields[col2_name][col2_key] | metafield_text %}   
+                            {%  assign col3_name = section.settings.col3 | split:'.' | first %}
+                            {%  assign col3_key = section.settings.col3 | split:'.' | last %}                          
+                              {% assign col3 =  product.metafields[col3_name][col3_key] | metafield_text %}   
+                            {%  assign col4_name = section.settings.col4 | split:'.' | first %}
+                            {%  assign col4_key = section.settings.col4 | split:'.' | last %}
+                              {% assign col4 =  product.metafields[col4_name][col4_key] | metafield_text %}    
+                            {%  assign col5_name = section.settings.col5 | split:'.' | first %}
+                            {%  assign col5_key = section.settings.col5 | split:'.' | last %}
+                              {% assign col5 =  product.metafields[col5_name][col5_key] | metafield_text %}                               
+                    
+
+                           <dl class="col-4">
+                              <dt>Product</dt>
+                              <dd>{% if section.settings.product_link %}<a href="{{  product.url }}" title="{{ product.title }}">{% endif %}{{ model }}{% if section.settings.product_link %}</a>{% endif %}</dd>
+                          </dl>
+{% comment %} <div style="display:none;" class="meh-info">{{ info }}</div> {% endcomment %}
+{% if info %}
+<dl class="col-2">
+  <dt>Insert</dt>
+  <dd class="ll">
+    {% if info %}
+      {% assign insert_found = false %}
+      {% for item in info %}
+        {% if item.first == model %}
+          {% assign insert_found = true %}
+          {% assign insert_val = item.last %}
+          {% if insert_val == blank %}
+            &mdash;
+          {% else %}
+            {{ insert_val }}<br/>
+            {% render 'ywm-product-insert', model: model, value: insert_val %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+      {% unless insert_found %}&mdash;{% endunless %}
+    {% else %}
+      &mdash;
+    {% endif %}
+  </dd>
+</dl>
+{% endif %}
+</li>
+{%- endfor -%}
+
+      </ul>      
+      </div>
+    </div>
+  </div>
+
+  </div>
+{% if section.settings.hidden %}
+  </div>
+  </div>
+{% endif %}
+  
+{%- if section.settings.divider -%}<div class="section--divider">{%- endif -%}
+
+   <div class="popup-overlay">
+    <div class="popup-content">
+      </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const openPopupButton = document.querySelector(".classic-button2");
+      const popupOverlay = document.querySelector(".popup-overlay");
+      const popupContent = document.querySelector(".popup-content");
+
+      if(openPopupButton){
+              const hiddenContent = document.querySelector(openPopupButton.dataset.src); // Use data-src
+              openPopupButton.addEventListener("click", function (event) {
+                event.preventDefault(); // Prevent default link behavior
+        
+                // Clear existing content
+                popupContent.innerHTML = "";
+        
+                // Clone the content and append it to the popup
+                const clonedContent = hiddenContent.cloneNode(true);
+                popupContent.appendChild(clonedContent);
+        
+                popupOverlay.style.display = "block"; // Show the overlay
+              });
+        
+              popupOverlay.addEventListener("click", function (event) {
+                if (event.target === popupOverlay) {
+                  // Close the popup if the overlay is clicked
+                  popupOverlay.style.display = "none";
+                }
+              });
+      }
+    });
+
+    // use setTimeout() to execute
+    // setTimeout(changeValues, 1000);
+  </script>
+
+
+
+{% schema %}
+{
+  "name": "Handgun Insert Col Table",
+  "class": "index-section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "hidden",
+      "label": "Hide section on load",
+      "default": true
+    },    
+    {
+      "type": "checkbox",
+      "id": "show_heading",
+      "label": "Show collection name",
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "top_content",
+      "label": "Content Above Chart"    
+    },
+    {
+      "type": "checkbox",
+      "id": "view_all",
+      "label": "View Collection button",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Table Data",
+     "info": "Cannot use mapping tool.  Paste in metafield namespace and key. <br/>Key of product.metafields.custom.field_name is custom.field_name"      
+    },      
+    {
+      "type": "checkbox",
+      "id": "product_link",
+      "label": "Link to Product",
+      "default": true
+    },      
+    {
+      "type": "checkbox",
+      "id": "divider",
+      "label": "t:sections.featured-collection.settings.divider.label",
+      "default": false
+    }
+  ],
+  "presets": [
+    {
+      "name": "YWM Handgun Insert",
+      "blocks": [
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,3 @@
+{% assign skip_tag = 'Discontinued' %}
+{% assign all_tags = item.tags | join:',' %}
+{% if all_tags contains skip_tag %}true{% else %}false{% endif %}

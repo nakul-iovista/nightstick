@@ -1,0 +1,32 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show-title": true,
+        "show-content": true
+      }
+    },
+    "ywm_sitemap_xdjxmN": {
+      "type": "ywm-sitemap",
+      "settings": {
+        "title_enable": true,
+        "title": "Sitemap Section",
+        "section_intro": "",
+        "columns": 1,
+        "collection_enable": true,
+        "product_enable": false,
+        "vendor_enable": false,
+        "page_enable": false,
+        "section_outro": "",
+        "new_window": false,
+        "css_class": "* {margin-top:0;}"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ywm_sitemap_xdjxmN"
+  ]
+}

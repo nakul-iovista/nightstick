@@ -1,0 +1,77 @@
+{% assign short_cert = 'atex,cl1div1,cl1div2,iecex,inmetro,kosha,msha,nfpa,ukca,zone0' %}
+{% assign collection_handles = 'all-products, area-lights, fire, focus-beam-flashlights, full-size-duty-lights, handgun-lights, handheld-lights, hazardous-industrial, headlamps, helmet-lights, automotive, frontpage, intrinsically-safe-angle-lights, intrinsically-safe-cap-lamps, intrinsically-safe-flashlights, intrinsically-safe-headlamps, intrinsically-safe-lanterns, law-enforcement, lightfinder, long-gun-lights, mini-tac-flashlights, multi-purpose-flashlights, multi-purpose-work-lights, new-products, parts-accessories, personal-size-duty-lights, safety-lights, standalone-products, tactical-flashlights, traffic-wands, weapon-light-finder, weapon-lights' %}
+{% assign specific_collections = 'all-products, area-lights, focus-beam-flashlights, full-size-duty-lights, handgun-lights, handheld-lights, hazardous-industrial, headlamps, helmet-lights, automotive, frontpage, intrinsically-safe-angle-lights, intrinsically-safe-cap-lamps, intrinsically-safe-flashlights, intrinsically-safe-headlamps, intrinsically-safe-lanterns, law-enforcement, lightfinder, long-gun-lights, mini-tac-flashlights, multi-purpose-flashlights, multi-purpose-work-lights, new-products, parts-accessories, personal-size-duty-lights, safety-lights, standalone-products, tactical-flashlights, traffic-wands, weapon-light-finder, weapon-lights' %}
+
+{% assign long_cert_list = 'ATEX,Class I Division 1,Class I Division 2,IECEx,InMETRO-NCC,KOSHA,MSHA,NFPA Compliant,UKCA,Zone 0' %}
+{% assign collection_titles = 'All Products, Area Lights, FIRE SAFETY & RESCUE, Focus Beam Flashlights, Full Size Duty Lights, Handgun Lights, Handheld Lights, HAZARDOUS INDUSTRIAL, Headlamps, Helmet Lights, HOME & OUTDOORS, Home page, Intrinsically Safe Angle Lights, Intrinsically Safe Cap Lamps, Intrinsically Safe Flashlights, Intrinsically Safe Headlamps, Intrinsically Safe Lanterns, LAW ENFORCEMENT, Lightfinder, Long Gun Lights, Mini-TAC Flashlights, Multi-Purpose Flashlights, Multi-Purpose Work Lights, New Products, Parts & Accessories, Personal Size Duty Lights, Safety Lights, Standalone Products, Tactical Flashlights, Traffic Wands, Weapon Light Finder, Weapon Lights' %}
+
+
+{% assign certs = long_cert_list | split: "," %}
+
+{% assign all_cats = collections | sort: 'title' %}
+
+ <div data-section-id="{{ section.id }}" data-section-type="collection-filters" id="is-filters">
+	  <div  class="desktop-float">
+      	<h3>LIGHT FINDER<sup>®</sup></h3>
+  		<p>Select your required safety certification level</p>
+    </div>   
+   <div class="collection-sort-is">
+      <label for="SortTags" class="collection-sort__label">Certification: </label>
+      <select name="SortTags" id="certTag" aria-describedby="a11y-refresh-page-message a11y-selection-message" class="collection-sort__input">
+        <option value="{{ collection.url }}">Select Certification</option>
+        {%- for cert in certs -%}
+          {%- assign new_url = tag | link_to_tag: tag | split: 'href="' | last | split: '"' | first -%}
+        		<option value="{{ cert | downcase | handleize }}"{% if current_tags contains cert %} selected{% endif %} class="{{ current_tags }}--{{ cert }}">{{ cert | replace: "-","/" }}</option>
+        {%- endfor -%}
+      </select>
+   </div>
+   <div id="current-category" style="display:none;">{{ collection.url}}</div>
+</div>
+<script>
+(function() {
+  var filterByElement = document.getElementById('certTag');
+  var tag = '';
+  var certChoice = '';
+  var catLink = '';
+  var collectionElement = document.getElementById('current-category');
+  var collection = collectionElement ? collectionElement.textContent : '';
+  var subManufacturerSelect = document.querySelector('.sub-manufacturer select');
+
+  if (!filterByElement) { return; }
+
+  // Strip Shopify filter params since they are collection-specific;
+  // preserve anything else (e.g. sort_by)
+  var urlParams = new URLSearchParams(window.location.search);
+  var cleanParams = new URLSearchParams();
+  urlParams.forEach(function(value, key) {
+    if (!key.startsWith('filter.')) {
+      cleanParams.append(key, value);
+    }
+  });
+
+  function navigate(path) {
+    var qs = cleanParams.toString();
+    window.location.href = qs ? path + '?' + qs : path;
+  }
+
+  filterByElement.addEventListener('change', function() {
+    certChoice = this.value;
+    console.log(certChoice);
+    console.log(collection);
+    tag = collection + '/' + certChoice;
+    console.log(tag);
+    navigate(tag);
+  });
+
+  if (subManufacturerSelect) {
+    subManufacturerSelect.addEventListener('change', function() {
+      console.log('sub changed');
+      catLink = this.value;
+      tag = collection + '/' + certChoice;
+      console.log(tag);
+      navigate(tag);
+    });
+  }
+
+})();
+</script>

@@ -1,0 +1,33 @@
+{% comment %}<div class="ldt-cp-r ldt-cp-product-grid-add-to-compare-container two">
+  <div class="ldt-atc-wrapper">
+    <label for="ldt-cp-grid-{{ product.id }}" class="ldt-cp-flex ldt-cp-text-xs sm:ldt-cp-text-sm ldt-cp-gap-1 sm:ldt-cp-gap-2 ldt-cp-items-center ldt-cp-justify-center ldt-cp-p-1 ldt-cp-rounded hover:ldt-cp-opacity-[0.9] ldt-cp-border ldt-cp-shadow-sm ldt-cp-cursor-pointer ldt-cp-bg-[var(--ldt-cp-c-atc-bg-color)] ldt-cp-text-[var(--ldt-cp-c-atc-text-color)] ldt-cp-border-[var(--ldt-cp-c-atc-border-color)] ldt-cp-product-grid-add-to-compare-button">
+        <label class="ldt-cp-m-0 ldt-cp-text-center ldt-cp-p-0 ldt-cp-checkbox">
+          <input id="ldt-cp-grid-{{ product.id }}" type="checkbox" class="ldt-cp-hidden">
+          <div class="ldt-cp-cursor-pointer ldt-cp-border hover:ldt-cp-border-gray-600 ldt-cp-rounded ldt-cp-w-4 ldt-cp-h-4 ldt-cp-flex ldt-cp-flex-shrink-0 ldt-cp-justify-center ldt-cp-items-center ldt-cp-border-gray-400 ldt-cp-bg-white">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="ldt-cp-fill-current ldt-cp-text-white ldt-cp-w-3.5 ldt-cp-h-3.5 ldt-cp-pointer-events-none ldt-cp-hidden">
+              <path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd"></path>
+            </svg>
+          </div>
+        </label>
+        <span class="ldt-cp-flex ldt-cp-items-center ldt-cp-atc-text">Add to compare</span>
+    </label>
+  </div>
+</div>
+
+{% endcomment %}
+<script>
+
+window.ComparederModalCallback = function(eventType, processCompleted){
+if(eventType === 'open' && processCompleted === true){
+
+const comparableDifference =
+document.querySelector('[name="comparable-difference"][value="difference"]');
+console.log('comparableDifference', comparableDifference);
+if(!comparableDifference)
+return false;
+comparableDifference.checked = true;
+}
+return false;
+};
+
+</script>

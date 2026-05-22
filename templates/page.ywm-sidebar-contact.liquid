@@ -1,0 +1,29 @@
+{% style %}
+    .contact-grid .grid {display:flex;display: -webkit-flex;}
+  @media only screen and (min-width: 769px){
+    .contact-grid .contact-content {flex:1 0 70%;}
+    .contact-grid .contact-sidebar {flex:0 0 300px;}
+    .contact-grid .grid {flex-flow:row nowrap;}
+  }
+  @media only screen and (max-width: 769px){
+    .contact-grid .grid {flex-flow:column-reverse nowrap;}
+  }  
+  {% endstyle %}
+
+<div class="page-width page-content">
+  <header class="section-header"> 
+    <h1 class="section-header__title">{{ page.title }}</h1>
+  </header> 
+  <div class="content-block contact-grid">
+    <div class="grid">
+       <div class="contact-content">
+      {{ page.content }}
+      </div>
+      <div class="contact-sidebar">
+      {% section 'ywm-sidebar-contact' %} 
+      </div>
+    </div>
+
+
+  </div>
+</div>

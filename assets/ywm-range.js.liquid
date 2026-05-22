@@ -1,0 +1,200 @@
+// Enhanced UI Slider implementation that queries on both drag and click
+// This assumes you're using a library like noUiSlider or similar
+
+// Method 1: Using noUiSlider (most common uislider implementation)
+function initializeEnhancedSlider(sliderElement, options = {}) {
+    // Initialize the slider with your existing options
+    noUiSlider.create(sliderElement, {
+        start: options.start || [20, 80],
+        connect: true,
+        range: options.range || {
+            'min': 0,
+            'max': 100
+        },
+        // Your existing slider options
+        ...options
+    });
+    
+
+    // Function to trigger your query/filter
+    function triggerQuery(values) {
+        // Replace this with your actual query function
+        console.log('Triggering query with values:', values);
+        
+        // Example: Update filters and refresh products
+        updateFilters(values);
+        queryProducts();
+    }
+
+    // Existing drag/slide event handler
+    sliderElement.noUiSlider.on('update', function (values, handle) {
+        triggerQuery(values);
+    });
+
+    // NEW: Add click event listener to the slider base
+    const sliderBase = sliderElement.querySelector('.noUi-base');
+    if (sliderBase) {
+        sliderBase.addEventListener('click', function(event) {
+            // Prevent if clicking on handles or existing interactive elements
+            if (event.target.classList.contains('noUi-handle') || 
+                event.target.closest('.noUi-handle')) {
+                return;
+            }
+
+            // Calculate the clicked position as a percentage
+            const rect = sliderBase.getBoundingClientRect();
+            const clickPosition = (event.clientX - rect.left) / rect.width;
+            
+            // Get current slider values
+            const currentValues = sliderElement.noUiSlider.get();
+            const range = sliderElement.noUiSlider.options.range;
+            const min = range.min;
+            const max = range.max;
+            
+            // Calculate the new value based on click position
+            const newValue = min + (clickPosition * (max - min));
+            
+            // Determine which handle to move (closest one)
+            const value1 = parseFloat(currentValues[0]);
+            const value2 = parseFloat(currentValues[1]);
+            
+            const distanceToHandle1 = Math.abs(newValue - value1);
+            const distanceToHandle2 = Math.abs(newValue - value2);
+            
+            // Update the closest handle
+            if (distanceToHandle1 < distanceToHandle2) {
+                sliderElement.noUiSlider.setHandle(0, newValue);
+            } else {
+                sliderElement.noUiSlider.setHandle(1, newValue);
+            }
+            
+            // The 'update' event will automatically trigger the query
+        });
+    }
+}
+
+// Method 2: Generic solution for any slider library
+function addClickToSlider(sliderContainer, queryCallback) {
+    const sliderTrack = sliderContainer.querySelector('.slider-track, .ui-slider-range, .noUi-base');
+    
+    if (sliderTrack) {
+        sliderTrack.addEventListener('click', function(event) {
+            // Skip if clicking on handles
+            if (event.target.classList.contains('ui-slider-handle') || 
+                event.target.classList.contains('noUi-handle') ||
+                event.target.closest('.ui-slider-handle, .noUi-handle')) {
+                return;
+            }
+
+            // Calculate click position
+            const rect = sliderTrack.getBoundingClientRect();
+            const clickPercent = (event.clientX - rect.left) / rect.width;
+            
+            // Trigger your callback with the click percentage
+            if (typeof queryCallback === 'function') {
+                queryCallback(clickPercent, event);
+            }
+        });
+    }
+}
+
+// Method 3: Specific implementation for your Nightstick filters
+function enhanceNightstickFilters() {
+    // Find all range sliders on the page
+    const rangeSliders = document.querySelectorAll('[data-range-slider]');
+    
+    rangeSliders.forEach(slider => {
+        const sliderType = slider.getAttribute('data-range-slider');
+        
+        // Add click enhancement
+        addClickToSlider(slider, function(clickPercent, event) {
+            // Get the slider's min/max values
+            const min = parseFloat(slider.getAttribute('data-min')) || 0;
+            const max = parseFloat(slider.getAttribute('data-max')) || 100;
+            
+            // Calculate new value
+            const newValue = min + (clickPercent * (max - min));
+            
+            // Update the appropriate handle and trigger filter
+            updateSliderValue(slider, newValue, sliderType);
+        });
+    });
+}
+
+// Helper function to update slider value and trigger query
+function updateSliderValue(slider, newValue, filterType) {
+    // This depends on your specific slider implementation
+    // Example for noUiSlider:
+    if (slider.noUiSlider) {
+        const currentValues = slider.noUiSlider.get();
+        const value1 = parseFloat(currentValues[0]);
+        const value2 = parseFloat(currentValues[1]);
+        
+        // Move the closest handle
+        if (Math.abs(newValue - value1) < Math.abs(newValue - value2)) {
+            slider.noUiSlider.setHandle(0, newValue);
+        } else {
+            slider.noUiSlider.setHandle(1, newValue);
+        }
+    }
+    
+    // Trigger your filter query
+    triggerFilterQuery(filterType, slider.noUiSlider.get());
+}
+
+// Your existing filter query function (replace with actual implementation)
+function triggerFilterQuery(filterType, values) {
+    console.log(`Filtering ${filterType} with values:`, values);
+    
+    // Example implementation:
+    const params = new URLSearchParams(window.location.search);
+    params.set(filterType + '_min', values[0]);
+    params.set(filterType + '_max', values[1]);
+    
+    // Update URL and reload/query products
+    const newUrl = window.location.pathname + '?' + params.toString();
+    window.history.pushState({}, '', newUrl);
+    
+    // Trigger your product query/filter here
+    queryProducts();
+}
+
+// Initialize when DOM is loaded
+document.addEventListener('DOMContentLoaded', function() {
+    enhanceNightstickFilters();
+});
+
+// Alternative: If you need to initialize after your existing slider code
+function initAfterExistingSliders() {
+    // Wait a bit for existing sliders to initialize
+    setTimeout(() => {
+        enhanceNightstickFilters();
+    }, 100);
+}
+
+// Example usage for specific sliders:
+/*
+// For Max Lumens slider
+const lumensSlider = document.querySelector('#lumens-slider');
+if (lumensSlider) {
+    initializeEnhancedSlider(lumensSlider, {
+        start: [0, 500],
+        range: {
+            'min': 0,
+            'max': 500
+        }
+    });
+}
+
+// For Runtime slider
+const runtimeSlider = document.querySelector('#runtime-slider');
+if (runtimeSlider) {
+    initializeEnhancedSlider(runtimeSlider, {
+        start: [0, 24],
+        range: {
+            'min': 0,
+            'max': 24
+        }
+    });
+}
+*/

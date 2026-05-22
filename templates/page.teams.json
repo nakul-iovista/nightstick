@@ -1,0 +1,126 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "* {padding-bottom: 0;}"
+      ],
+      "settings": {
+        "show-title": true,
+        "show-content": false
+      }
+    },
+    "ywm_text_columns_a9H6Uq": {
+      "type": "ywm-text-columns",
+      "blocks": {
+        "text_block_QzJL7T": {
+          "type": "text_block",
+          "settings": {
+            "enable_image1": true,
+            "image1": "shopify:\/\/shop_images\/DefTech.jpg",
+            "image_mask1": "none",
+            "image_width1": 200,
+            "enable_image2": true,
+            "image2": "shopify:\/\/shop_images\/DallasPD_Range_4510M_315px.jpg",
+            "image_mask2": "none",
+            "image_width2": 300,
+            "title": "",
+            "text": "<p>Defense Technology® is an official Nightstick Law Enforcement training partner of low Light firearms training techniques and light deployment tactics. DT courses are designed to enhance a student’s abilities to create, present and conduct safe and relevant firearms training for personnel in their departments.<\/p>",
+            "button_label": "",
+            "button_link": "",
+            "cta_phrase": "Stay up to date with what we are doing",
+            "youtube": "",
+            "instagram": "https:\/\/www.instagram.com\/defensetechnologyacademy\/",
+            "website": "https:\/\/defense-technology.policeoneacademy.com\/",
+            "facebook": ""
+          }
+        },
+        "text_block_qFm6aB": {
+          "type": "text_block",
+          "settings": {
+            "enable_image1": true,
+            "image1": "shopify:\/\/shop_images\/ns_air.jpg",
+            "image_mask1": "none",
+            "image_width1": 200,
+            "enable_image2": true,
+            "image2": "shopify:\/\/shop_images\/Landingpage2.jpg",
+            "image_mask2": "none",
+            "image_width2": 350,
+            "title": "",
+            "text": "<p>Our in-house wingsuit and skydiving team has seven members who compete around the United States and includes some of the most well know wingsuiters around. Our very own senior mechanical engineer leads the team.<\/p>",
+            "button_label": "",
+            "button_link": "",
+            "cta_phrase": "Stay up to date with what we are doing",
+            "youtube": "https:\/\/www.youtube.com\/@NightstickAirSquad",
+            "instagram": "https:\/\/www.instagram.com\/nightstick_air_squad\/",
+            "website": "\/",
+            "facebook": "https:\/\/www.facebook.com\/NightstickAirSquad"
+          }
+        },
+        "text_block_KVkgyY": {
+          "type": "text_block",
+          "settings": {
+            "enable_image1": true,
+            "image1": "shopify:\/\/shop_images\/ns_over.jpg",
+            "image_mask1": "none",
+            "image_width1": 200,
+            "enable_image2": true,
+            "image2": "shopify:\/\/shop_images\/TeamLineUp.jpg",
+            "image_mask2": "none",
+            "image_width2": 350,
+            "title": "",
+            "text": "<p>Our in-house field testing and product evaluation team. With over 50 vehicles in our test fleet, we constantly push our products to the limits for water and dustproofing, vibration, impact, and chemical resistance.<\/p>",
+            "button_label": "",
+            "button_link": "",
+            "cta_phrase": "Stay up to date with what we are doing",
+            "youtube": "https:\/\/www.youtube.com\/@nightstickoverlanding",
+            "instagram": "https:\/\/www.instagram.com\/lonestaroverland\/",
+            "website": "\/",
+            "facebook": "https:\/\/www.facebook.com\/LoneStarOverland"
+          }
+        },
+        "text_block_fFFUbb": {
+          "type": "text_block",
+          "settings": {
+            "enable_image1": true,
+            "image1": "shopify:\/\/shop_images\/ns_rufus.jpg",
+            "image_mask1": "none",
+            "image_width1": 200,
+            "enable_image2": true,
+            "image2": "shopify:\/\/shop_images\/MADAirMain.jpg",
+            "image_mask2": "none",
+            "image_width2": 350,
+            "title": "",
+            "text": "<p>Our sponsored Ultra-4 racing team. The team boasts 4 vehicles in the 4400 class and 3 in the 4900 class. Rufus Racing finished 19th and 35th in the prestigious 2021 King of Hammers race. To follow their racing schedule check below.<\/p>",
+            "button_label": "",
+            "button_link": "",
+            "cta_phrase": "Stay up to date with what we are doing",
+            "youtube": "https:\/\/www.youtube.com\/channel\/UCIF7HoQce6LaXttdEdM1ecw",
+            "instagram": "https:\/\/www.instagram.com\/rufusracingtx\/",
+            "website": "\/",
+            "facebook": "https:\/\/www.facebook.com\/RufusRacingTX"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_QzJL7T",
+        "text_block_qFm6aB",
+        "text_block_KVkgyY",
+        "text_block_fFFUbb"
+      ],
+      "custom_css": [
+        ".ywm-globe svg {height: 25px; width: auto; transform: translateY(8px);}",
+        "#icon-cta {text-transform: uppercase;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ywm_text_columns_a9H6Uq"
+  ]
+}

@@ -1,0 +1,43 @@
+{% assign logo = 'logo.png' | asset_img_url: '300x' %}
+{% assign banner = 'banner.jpg' | asset_img_url: '1200x' %}
+{% assign facebook_handle = 'NightstickByBayco' %}
+{% assign instagram_handle = 'nightsticklighting' %}
+{% assign linkedin_handle = 'nightstick' %}
+{% assign twitter_handle = 'nightstick' %}
+{% assign youtube_handle = 'videosfrombayco' %}
+
+{% if facebook_handle == '' and instagram_handle == '' and linkedin_handle == '' and twitter_handle == '' and youtube_handle == '' %}
+{% assign social = '' %}
+{% else %}
+{% capture social %}
+{% unless facebook_handle == '' %}"https://www.facebook.com/{{ facebook_handle}}",{% endunless %}
+{% unless instagram_handle == '' %}"https://www.instagram.com/{{ instagram_handle}}",{% endunless %}
+{% unless linkedin_handle == '' %}"https://www.linkedin.com/company/{{ linkedin_handle}}",{% endunless %}
+{% unless twitter_handle == '' %}"https://twitter.com/{{ twitter_handle}}",{% endunless %}
+{% unless youtube_handle == '' %}"https://www.youtube.com/{{ youtube_handle}}",{% endunless %},
+{% endcapture %}
+{% endif %}
+<div>
+<script type="application/ld+json">
+{
+"@context": "http://schema.org",
+"@type": "Organization",
+"name": "{{ shop.name }}",
+"url": "{{ shop.url }}",
+"description": "{{ shop.description | escape}}",
+"sameAs": [{{ social | remove: ",," }}],
+"address": {
+"@type": "PostalAddress",
+"addressRegion": "{{ shop.address.province }}",
+"postalCode": "{{ shop.address.zip }}",
+"addressCountry": "{{ shop.address.country }}",
+"addressLocality": "{{ shop.address.city }}",
+"streetAddress": "{{ shop.address.street }}"
+},
+"email": "{{ shop.email }}",
+"image": "{{ banner }}",
+"logo": "{{ logo }}",
+"telephone": "{{ shop.phone }}"
+}
+</script>
+</div>

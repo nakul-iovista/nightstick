@@ -1,0 +1,100 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "* {padding-bottom: 0;}"
+      ],
+      "settings": {
+        "show-title": true,
+        "show-content": false
+      }
+    },
+    "ywm_text_columns_html_aAYB9J": {
+      "type": "ywm-text-columns-html",
+      "blocks": {
+        "text_block_JbiRfT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/weapon_lights.jpg",
+            "image_mask": "none",
+            "image_width": 150,
+            "title": "",
+            "section_html": "<div class=\"catalog-box\" style=\"text-align: center;\">\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-us\"><\/span>\n<a title=\"Weapon Light Catalog - English\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-WLMAP-Web.pdf?v=1697832723\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">English<\/span> <\/a>\n<\/div>\n<\/div>",
+            "button_label": "",
+            "button_link": "https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-WLMAP-Web.pdf?v=1697832723"
+          }
+        },
+        "text_block_cxmAWW": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/intrinsically_safe.jpg",
+            "image_mask": "none",
+            "image_width": 150,
+            "title": "",
+            "section_html": "<div class=\"catalog-box flag-row\">\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-us\"><\/span> <a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-Web.pdf?v=1716325497\" title=\"Intrinsically Safe Catalog - English\" target=\"_blank\"> <span class=\"tooltiptext tooltip-bottom\">English<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-kr\"><\/span> <a title=\"Intrinsically Safe Catalog - Korean\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-Web_KO.pdf?v=1717426996\" target=\"_blank\"> <span class=\"tooltiptext tooltip-bottom\">한국어<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-de\"><\/span> <a title=\"Intrinsically Safe Catalog - German\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-Web_GE.pdf?v=1697833769\" target=\"_blank\"> <span class=\"tooltiptext tooltip-bottom\">Deutsch<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\"><a title=\"Intrinsically Safe Catalog - Norwegian\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-Web_PO.pdf?v=1697833925\" target=\"_blank\"> <span class=\"tooltiptext tooltip-bottom\">Norsk<\/span> <\/a><\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-br\"><\/span> <a title=\"Intrinsically Safe Catalog - Portuguese\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-Web_PO.pdf?v=1697833925\" target=\"_blank\"> <span class=\"tooltiptext tooltip-bottom\">Português<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-pl\"><\/span> <a title=\"Intrinsically Safe Catalog - Polish\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-Web_PL.pdf?v=1697833965\" target=\"_blank\"> <span class=\"tooltiptext tooltip-bottom\">Polskie<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-mx\"><\/span> <a title=\"Intrinsically Safe Catalog - Spanish\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-Web_SP.pdf?v=1697833944\" target=\"_blank\"> <span class=\"tooltiptext tooltip-bottom\">Español<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-cn\"><\/span><a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-WEB_SC.pdf?v=1718740149\" title=\"Intrinsically Safe Catalog - Chinese\"> <span class=\"tooltiptext tooltip-bottom\">普通话<\/span> <\/a>\n<\/div>\n<\/div>",
+            "button_label": "",
+            "button_link": "https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-ISMAP-Web.pdf?v=1716325497"
+          }
+        },
+        "text_block_kNncXR": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/FLY_FIREMAP_26_COVER.png",
+            "image_mask": "none",
+            "image_width": 150,
+            "title": "",
+            "section_html": "<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-us\"><\/span><a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY_FIREMAP-WEB.pdf?v=1715191315\" title=\"Nightstick Fire Safety Lighting Catalog\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">English<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-fr\"><\/span><a title=\"Fire Lighting Catalog - French\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-FIREMAP-Web_FR_1f92ec0c-7fdd-4dcd-9ea7-1dc8f681a282.pdf?v=1716480474\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">Français<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-de\"><\/span><a title=\"Fire Lighting Catalog - Germany\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-FIREMAP-Web_GE_d81f7127-8d97-44ec-ade0-420c54adc169.pdf?v=1716480476\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">Deutch<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-no\"><\/span><a title=\"Fire Lighting Catalog - Norsk\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-FIREMAP-Web_NO_6dbcfc87-c646-4fe5-874f-2e4ad5d7ca82.pdf?v=1716480476\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">Norsk<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-br\"><\/span><a title=\"Fire Lighting Catalog - Portuguese\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-FIREMAP-Web_PO_d92dd2ef-fc53-4605-9ef8-2f15316ea261.pdf?v=1716480476\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">Português<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\"><a title=\"Fire Lighting Catalog - Spanish\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-FIREMAP-Web_SP_1ab51085-fd01-4f0e-a967-faf40493ab53.pdf?v=1716480476\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">Español<\/span> <\/a><\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-pl\"><\/span><a title=\"Fire Lighting Catalog - Polish\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-FIREMAP-Web_PL_91e151e7-01d1-4476-b0af-5778122f52c4.pdf?v=1716480476\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">Polskie<\/span> <\/a>\n<\/div>\n<div class=\"flag-tooltip\"><span class=\"tooltiptext tooltip-bottom\"><\/span><\/div>\n<!-- <div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-it\"><\/span><a data-sanitized-target=\"_blank\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY_FIREMAP-WEB.pdf?v=1715191315\" title=\"Fire Lighting Catalog - Italian\"><span class=\"tooltiptext tooltip-bottom\">Italiano<\/span> <\/a>\n<\/div> -->",
+            "button_label": "",
+            "button_link": "https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY_FIREMAP_26_WEB.pdf?v=1765818119"
+          }
+        },
+        "text_block_VVpQWh": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/FLY-NSLEMAP-Thumb.jpg",
+            "image_mask": "none",
+            "image_width": 150,
+            "title": "",
+            "section_html": "<div class=\"catalog-box\" style=\"text-align: center;\">\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-us\"><\/span><a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-NSLEMAP-Web.pdf?v=1727101993\" title=\"Law Enforcement Catalog - English\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">English<\/span><\/a><a title=\"Law Enforcement Catalog - English\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-NSLEMAP-Web_f8641328-2dcc-4603-86a1-c2c140f9f18d.pdf?v=1698069368\" target=\"_blank\"> <\/a>\n<\/div>\n<\/div>",
+            "button_label": "",
+            "button_link": "https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-NSLEMAP-Web.pdf?v=1727101993"
+          }
+        },
+        "text_block_MXkwW7": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/FLY-NSMAP-Thumb.jpg",
+            "image_mask": "none",
+            "image_width": 150,
+            "title": "",
+            "section_html": "<div class=\"catalog-box\" style=\"text-align: center;\">\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-us\"><\/span><a href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-NSMAP-Web.pdf?v=1727100835\" title=\"Professional LED Lighting - English\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">English<\/span><\/a><a title=\"Professional LED Lighting - English\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-NSMAP-Web_5c2eb177-8721-40df-bed2-4a90f593454e.pdf?v=1698069614\" target=\"_blank\"> <\/a>\n<\/div>\n<div class=\"flag-tooltip\">\n<span class=\"flag-icon flag-icon-mx\"><\/span><a title=\"Professional LED Lighting - Spanish\" href=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-NSMAP-Web_ES_7d115785-7c77-4ac3-a457-34556c7c17e1.pdf?v=1698069728\" target=\"_blank\"><span class=\"tooltiptext tooltip-bottom\">Español<\/span> <\/a>\n<\/div>\n<\/div>",
+            "button_label": "",
+            "button_link": "https:\/\/cdn.shopify.com\/s\/files\/1\/0520\/8562\/0905\/files\/FLY-NSMAP-Web.pdf?v=1727100835"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_JbiRfT",
+        "text_block_cxmAWW",
+        "text_block_kNncXR",
+        "text_block_VVpQWh",
+        "text_block_MXkwW7"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ywm_text_columns_html_aAYB9J"
+  ]
+}

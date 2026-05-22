@@ -1,0 +1,260 @@
+{% comment %} SNIPPET: ywm-content-block.liquid {% endcomment %}
+{% comment %} https://github.com/yellowwebmonkey/shopify-features/blob/e7d867b7e368542c516b95041f85b151d9bf9fb0/Snippets/ywm-content-block.liquid {% endcomment %}
+{% comment %} LAST UPDATED: 20240924 {% endcomment %}
+
+{% assign image_width = block.settings.image_width %}
+    {% assign overlap_images = true %}
+   {%  if block.settings.image == blank or block.settings.image2 == blank %}
+      {% assign overlap_images = false %}
+    {% endif %}
+  
+    {% if block.settings.image == blank and block.settings.image2 == blank %}
+      {% assign overlap_images = true %}
+      {% assign placeholder_images = true %}
+    {% endif %}
+            
+    {% assign content_block = true %}
+    {% if block.settings.label1 == blank and block.settings.text1 == blank and block.settings.label2 == blank and block.settings.text2 == blank  %}
+        {% assign content_block = false %}
+    {% else %}
+        {% assign overlap_images = true %}
+    {% endif   %}
+            
+            <div
+              {{ block.shopify_attributes }}
+              class="slideshow__slide slideshow__slide--{{ block.id }} carousel-cell"
+              data-index="{{ index }}"
+              data-id="{{ block.id }}">
+
+              {%- style -%}
+                .slideshow__slide--{{ block.id }} .hero__title, .slideshow__slide--{{ block.id }} h2.h1  {
+                  font-size: {{ block.settings.title_size }}rem;
+                }
+                .slideshow__slide--{{ block.id }} .hero__title, .slideshow__slide--{{ block.id }} h2.h1 a {color:{{ section.settings.font_color}};cursor:pointer;z-index:999;position:relative;}
+
+                @media only screen and (min-width: 769px) {
+                  .slideshow__slide--{{ block.id }} .hero__title, .slideshow__slide--{{ block.id }} h2.h1  {
+                    font-size: {{ block.settings.title_size | times: 0.8 }}rem;
+                  }
+                }
+
+                {%- assign button_alpha = block.settings.color_accent | color_extract: 'alpha' -%}
+                {% unless button_alpha == 0.0 %}
+                  .slideshow__slide--{{ block.id }} .btn {
+                    background: {{ block.settings.color_accent }} !important;
+                    border: none;
+
+                    {%- assign accent_brightness = block.settings.color_accent | color_extract: 'lightness' -%}
+
+                    {% if accent_brightness > 40 %}
+                      color: #000 !important;
+                    {% endif %}
+                  }
+
+                  {% if settings.button_style == 'angled' %}
+                    .slideshow__slide--{{ block.id }} .btn:before,
+                    .slideshow__slide--{{ block.id }} .btn:after {
+                      background: {{ block.settings.color_accent }} !important;
+                      border: none;
+                    }
+                  {% endif %}
+                {% endunless %}
+
+                {% if block.settings.overlay_opacity > 0 %}
+                  .slideshow__slide--{{ block.id }} .hero__image-wrapper:after {
+                    content: '';
+                    position: absolute;
+                    left: 0;
+                    right: 0;
+                    top: 0;
+                    bottom: 0;
+                    z-index: 3;
+                    background-color: #000;
+                    opacity: {{ block.settings.overlay_opacity | divided_by: 100.0 }};
+                  }
+                {% endif %}
+
+                {% if content_block == true %}
+                  .feature-row {align-items: stretch;align-content:flex-end;}
+                  .feature-row__item.feature-row__text {align-self:center;}
+                  .feature-row__second-image {height: 100%;border: 1px solid #ccc;align-content: flex-end;justify-content:center;text-align:center;margin:0 auto;padding: 1rem;}
+                  .feature-row__second-image .blocklabel {text-transform:uppercase;margin: 1rem auto 0px;}
+                {% endif %}
+
+                
+              {%- endstyle -%}
+
+              {%- liquid
+                assign hero_text = false
+                assign link_slide = false
+                if block.settings.top_subheading != blank or block.settings.title != blank or block.settings.subheading != blank or block.settings.link_text != blank
+                  assign hero_text = true
+                endif
+                if block.settings.link != blank and block.settings.link_2 == blank
+                  assign link_slide = true
+                endif
+
+                assign has_mobile_image = false
+                if block.settings.image_mobile != blank
+                  assign has_mobile_image = true
+                endif
+              -%}
+
+          <div class="hero__image-wrapper{% unless hero_text %} hero__image-wrapper--no-overlay{% endunless %}">
+
+
+              
+          <div class="page-width feature-row-wrapper feature-row--{{ image_width }}">
+
+
+
+            
+            {%- capture image_layout -%}
+              <div class="feature-row__item feature-row__images{% if overlap_images %} feature-row__item--overlap-images{% endif %} {% if placeholder_images %}feature-row__item--placeholder-images{% endif %}" data-aos>
+                  {%- if block.settings.image != blank -%}
+                    <div class="feature-row__first-image aspect-{{ block.settings.image.aspect_ratio }}">
+                        <div class="image-wrap {% if block.settings.image_mask != 'none' %}svg-mask svg-mask--{{ block.settings.image_mask }}{% endif %}" style="height: 0; padding-bottom: {{ 100 | divided_by: block.settings.image.aspect_ratio }}%;">
+                                                {%- if  block.settings.button_link != blank -%}<a href="{{ block.settings.button_link }}" class="ywm-content-link" title="{{ block.settings.title }}">{%- endif -%}
+                          {%- liquid
+                            if block.settings.image2 == blank
+                              assign sizeVariable = block.settings.image_width | append: 'vw'
+                              assign fallback = '100vw'
+                            else
+                              assign sizeVariable = 'calc(0.4 * 50vw)'
+                              assign fallback = '40vw'
+                            endif
+        
+                            assign imageWidth = block.settings.image_width | times: 1
+                            if imageWidth >= 50
+                              assign loading = block.settings.lazyload_images
+                            else
+                              assign loading = true
+                            endif
+                          -%}
+                          {%- render 'image-element',
+                            img: block.settings.image,
+                            widths: '180, 360, 540, 750, 900, 1080',
+                            loading: loading,
+                            sizeVariable: sizeVariable,
+                            fallback: fallback,
+                            classes: 'feature-row__image',
+                          -%}
+                                                  {%- if block.settings.button_link != blank -%}</a>{%- endif -%}
+                        </div>
+ 
+                    </div>
+                  {%- endif -%}
+                
+                  {%- if block.settings.image2 != blank -%}
+                    <div class="feature-row__second-image">
+                        <div class="image-wrap {% if block.settings.image2_mask != 'none' %}svg-mask svg-mask--{{ block.settings.image2_mask }}{% endif %}" style="height: 0; padding-bottom: {{ 100 | divided_by: block.settings.image2.aspect_ratio }}%;">
+                      {%- if block.settings.button_link != blank -%}<a href="{{ block.settings.button_link }}" class="ywm-content-link" title="{{ block.settings.title }}">{%- endif -%}
+                          {%- liquid
+                            if block.settings.image == blank
+                              assign sizeVariable = block.settings.image_width | append: 'vw'
+                              assign fallback = '100vw'
+                            else
+                              assign sizeVariable = 'calc(0.6 * 50vw)'
+                              assign fallback = '60vw'
+                            endif
+                          -%}
+                          {%- render 'image-element',
+                            img: block.settings.image2,
+                            widths: '180, 360, 540, 750, 900, 1080',
+                            sizeVariable: sizeVariable,
+                            fallback: fallback,
+                            classes: 'feature-row__image',
+                          -%}
+                                              {%- if block.settings.button_link != blank -%}</a>{%- endif -%}
+                        </div>
+ 
+                    </div>
+                  {%- endif -%}
+        
+                    {%- if content_block == true -%}
+                    <div class="feature-row__second-image">
+                          <h4 class="blocklabel">{{ block.settings.label1 }}</h4>
+                          <div class="blocktext">{{ block.settings.text1 }}</div>    
+                          <h4 class="blocklabel">{{ block.settings.label2 }}</h4>
+                          <div class="blocktext">{{ block.settings.text2 }}</div>                  
+                    </div>
+                  {%- endif -%}
+        
+                  {%- if block.settings.image == blank and block.settings.image2 == blank -%}
+                    <div class="placeholder-image-wrap">
+                      <div class="image-wrap">
+                        {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                      </div>
+                    </div>
+                    <div class="placeholder-image-wrap">
+                      <div class="image-wrap">
+                        {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                      </div>
+                    </div>
+                  {%- endif -%}
+              </div>
+            {%- endcapture -%}
+
+ 
+
+
+
+{%- if block.settings.layout == 'left' or block.settings.layout == 'right'  -%}            
+            <div class="feature-row">
+              {%- if block.settings.layout == 'left' -%}
+                {{ image_layout }}
+              {%- endif -%}
+        
+              <div class="feature-row__item feature-row__text feature-row__text--{{ block.settings.layout }} text-{{ block.settings.align_text }}" data-aos>
+                {%- if block.settings.subtitle != blank -%}
+                  <div class="subheading appear-delay{% cycle '','-1','-2','-3','-4' %}">{{ block.settings.subtitle }}</div>
+                {%- endif -%}
+                {%- if block.settings.title != blank -%}
+                  <h2 class="h1 appear-delay{% cycle '','-1','-2','-3','-4' %}">{% if block.settings.button_link %}<a href="{{ block.settings.button_link }}">{% endif %}{{ block.settings.title | escape }}{% if block.settings.button_link %}</a>{% endif %}</h2>
+                {%- endif -%}
+                {%- if block.settings.text != blank -%}
+                  <div class="rte appear-delay{% cycle '','-1','-2','-3','-4' %}">{{ block.settings.text }}</div>
+                {%- endif -%}
+                {%- if block.settings.button_label != blank -%}
+                  <div class="appear-delay{% cycle '','-1','-2','-3','-4' %}">
+                    <a href="{{ block.settings.button_link }}" class="btn{% if block.settings.button_style == 'secondary' %} btn--tertiary{% endif %}">
+                      {{ block.settings.button_label }}
+                    </a>
+                  </div>
+                {%- endif -%}
+              </div>
+        
+              {%- if block.settings.layout == 'right' -%}
+                {{ image_layout }}
+              {%- endif -%}
+            </div>
+{%- elsif block.settings.layout == 'top' %}  
+  {% style %}.feature-row__item {flex:1;}.feature-row__images img {object-fit:contain !important;}{% endstyle %}
+              <div class="feature-row">
+                
+                {{ image_layout }}
+              </div>
+                <div class="feature-row">
+                  <div class="feature-row__item2 feature-row__text2 feature-row__text--{{ block.settings.layout }} text-{{ block.settings.align_text }}" data-aos>
+                        {%- if block.settings.subtitle != blank -%}
+                          <div class="subheading appear-delay{% cycle '','-1','-2','-3','-4' %}">{{ block.settings.subtitle }}</div>
+                        {%- endif -%}
+                        {%- if block.settings.title != blank -%}
+                          <h2 class="h1 appear-delay{% cycle '','-1','-2','-3','-4' %}">{% if block.settings.button_link %}<a href="{{ block.settings.button_link }}">{% endif %}{{ block.settings.title | escape }}{% if block.settings.button_link %}</a>{% endif %}</h2>
+                        {%- endif -%}
+                        {%- if block.settings.text != blank -%}
+                          <div class="rte appear-delay{% cycle '','-1','-2','-3','-4' %}">{{ block.settings.text }}</div>
+                        {%- endif -%}
+                        {%- if block.settings.button_label != blank -%}
+                            <div class="appear-delay{% cycle '','-1','-2','-3','-4' %}">
+                              <a href="{{ block.settings.button_link }}" class="btn{% if block.settings.button_style == 'secondary' %} btn--secondary{% endif %}">
+                                {{ block.settings.button_label }}
+                              </a>
+                            </div>
+                        {%- endif -%}
+                  </div>
+            </div>
+{% endif %}
+  
+          </div></div>
+            </div>

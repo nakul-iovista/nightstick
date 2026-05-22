@@ -1,0 +1,493 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show-title": true,
+        "show-content": true
+      }
+    },
+    "slideshow_atqFWY": {
+      "type": "slideshow",
+      "blocks": {
+        "image_3yxHxG": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Tactical Flashlights",
+            "title_size": 75,
+            "heading_h1": true,
+            "subheading": "Personal\/Full-Size Duty & USB-Rechargeable EDC",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify:\/\/shop_images\/usbbanner-1668712717134.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_3yxHxG"
+      ],
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false
+      }
+    },
+    "rich_text_Kqpx3L": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_GDrERG": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Rich text"
+          }
+        },
+        "text_eiirWf": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Nightstick's tactical flashlights are engineered and built to perform reliably under the most punishing military operations and law enforcement conditions. When<em>life depends on light,<\/em>depend on Nightstick.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GDrERG",
+        "text_eiirWf"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_columns_4nTUM6": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_RmwR8J": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/reflectors-1669129806810.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Precision Engineered Reflectors",
+            "text": "<p>Combined with some of the highest output LEDs available, creates a tight, bright white beam with defined center spotlight and soft secondary halo. Designed to provide a beam shaped for close up scanning as well as longer distance area illumination.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_LJHRLN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/usb558xlpolicevest-1669129213321.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Momentary\/ON Switches",
+            "text": "<p>Tactile tail caps and body switches feature a definitive wall with firm, consistent resistance for momentary operation and a solid click action for constant-on use. Dual-Light™ equipped lights feature dual switches for both spotlight and floodlight, or simultaneous use.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_7bpT36": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/dual_light-1669129489281.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Dual-Light™ Flashlight and Floodlight",
+            "text": "<p>Nightstick's Dual-Light technology provides both penetrating spotlight beams and soft, even flood light, depending on the job at hand. Simultaneous operation also increases safety and awareness of slips, trips and falls when walking.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_RmwR8J",
+        "text_block_LJHRLN",
+        "text_block_7bpT36"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_fnYbPR": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_rBMqmH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/960x960_USB-578XL.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-578XL",
+            "text": "<p>USB Dual-Light™ Rechargeable Flashlight<br\/>900L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Bayco-USB578XL-Tactical-Flashlight-Black\/dp\/B08CRZCYB4?maas=maas_adg_A557B759ECFC0963EB19A95D5E4EA006_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_fynyiF": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/USB-558XL_HighAngle.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-558XL",
+            "text": "<p>USB Rechargeable Tactical Flashlight<br\/>1100L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-USB-Rechargeable-Tactical-Flashlight\/dp\/B07B5HB2G5?maas=maas_adg_B1CF05C6D9587DFD7EFF030E7832B0C9_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_TGBAk6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/USB-320_HighAngle.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-320",
+            "text": "<p>USB Rechargeable EDC Flashlight<br\/>320L<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-USB-Rechargeable-EDC-Flashlight\/dp\/B07B5F7861?maas=maas_adg_7AA842EF61B355F99512BED551862A25_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_d8Rbcb": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/USB-558XL-G_HighAngle.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-558XL-G",
+            "text": "<p>USB Rechargeable Tactical Flashlight - GREEN<br\/>900L<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-USB-558XL-G-Rechargeable-Tactical-Flashlight\/dp\/B09GS6Z3CC?maas=maas_adg_56FF94A316022B086B94BAB72FCC7A9C_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_URt6gb": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/USB-558XL-BL_HighAngle.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-558XL-BL",
+            "text": "<p>USB Rechargeable Tactical Flashlight - BLUE<br\/>900L<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/USB-558XL-BL-Rechargeable-Tactical-Flashlight-Holster\/dp\/B09GS9T2BG?maas=maas_adg_C70A7C8C0404B93BCD5EB489E3D3E61D_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_FX8DaN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/USB-558XL-R_HighAngle.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-558XL-R",
+            "text": "<p>USB Rechargeable Tactical Flashlight - RED<br\/>900L<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-USB-558XL-R-Rechargeable-Tactical-Flashlight\/dp\/B09GS7SRG2?maas=maas_adg_362BCC93D18792F00DBE703A859B6AE0_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_PAcjUt": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/960x960_USB-578XL-R_2.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-578XL-R",
+            "text": "<p>USB Rechargeable Tactical Flashlight - RED<br\/>900L<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Bayco-USB-578XL-R-Red-Tactical-Flashlight\/dp\/B08CS147BQ?maas=maas_adg_98F84FA5711C132C9A26F8FAF098B139_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_gMNTdR": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/960x960_USB-578XL-BL_2.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-578XL-BL",
+            "text": "<p>USB Rechargeable Tactical Flashlight - BLUE<br\/>900L<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Bayco-USB-578XL-BL-Blue-Tactical-Flashlight\/dp\/B08CRZGWHP?maas=maas_adg_70E4D90787B6E561A1D83C56FF6B3F82_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_WKcYMA": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/960x960_USB-578XL-G_2.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "USB-578XL-G",
+            "text": "<p>USB Rechargeable Tactical Flashlight - GREEN<br\/>900L<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Bayco-USB-578XL-G-Tactical-Flashlight-Green\/dp\/B08CRYXPQ5?maas=maas_adg_FACB035F492C79DDAB10A6EB88D97533_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_rBMqmH",
+        "text_block_fynyiF",
+        "text_block_TGBAk6",
+        "text_block_d8Rbcb",
+        "text_block_URt6gb",
+        "text_block_FX8DaN",
+        "text_block_PAcjUt",
+        "text_block_gMNTdR",
+        "text_block_WKcYMA"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "USB RECHARGEABLE Tactical FLASHLIGHTS",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_GwxUC4": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_QQnQzL": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tac460xl-1669217904892.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TAC-460XL-K01",
+            "text": "<p>TACTICAL FLASHLIGHT & LONG GUN KIT<br\/>800L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TAC-460XL-K01-Xtreme-Lumens-Tactical\/dp\/B00O4CMVJI?maas=maas_adg_27ED8C46583D3D5E2FB998778F8B633D_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_7p6wLT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/tac300b-1669217904885.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "TAC-300B-K01",
+            "text": "<p>TACTICAL FLASHLIGHT & LONG GUN KIT<br\/>180L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-TAC-300B-K01-Long-Light-Black\/dp\/B00J39NWT0?maas=maas_adg_6207485B4B4E717C19B2608583E27C91_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_QQnQzL",
+        "text_block_7p6wLT"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "DUTY\/PERSONAL TACTICAL FLASHLIGHTS",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_8U7Rm8": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_ga3DVi": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/NSR-9614XL_lrb.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9614XL",
+            "text": "<p>Duty\/Personal Metal Rechargeable Tactical Flashlight <br\/>850L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9614B-Rechargeable-Personal-Size-Flashlight\/dp\/B00A6YCFOO?maas=maas_adg_532869A37ACD53F502D57F2BA916E98B_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_BzQxTW": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/NSR-9920XL_alone2_170ec59a-427e-4304-a752-b5fb77380eb3.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9920XL",
+            "text": "<p>Duty\/Personal Polymer Rechargeable Dual-Light™ Flashlight - SAFETY RED<br\/>650L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9920XL-Duty-Personal-Size-Flashlights\/dp\/B00N3HID1U?maas=maas_adg_287BE3434E0AB5C092C103ECA1CEF6D0_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_nTnPJR": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/960x960_NSR-9924XL_11de35cc-a336-445e-80b4-8813b9edbc58.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9924XL",
+            "text": "<p>Duty\/Personal Polymer Rechargeable Dual-Light™ Flashlight<br\/>650L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9924XL-Flashlight-Personal-Size-Black\/dp\/B00MH98X8I?maas=maas_adg_07D7FC9A11B8AAB0E74875FDBCF08AE3_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_dCCEft": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/960x960_NSR-9940XL.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9940XL",
+            "text": "<p>Metal Duty\/Personal Dual-Light™ Rechargeable Flashlight w\/ Magnet<br\/>650L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9940XL-Multi-Function-Personal-Size-Rechargeable\/dp\/B0163AQW2U?maas=maas_adg_F2979E2C7CFABD5C8910C0018878C0E4_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_CJTAWU": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/NSR-9944XL.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9944XL",
+            "text": "<p>Metal Duty\/Personal Dual-Light™ Rechargeable Flashlight<br\/>650L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9944XL-Flashlight-Personal-Size-Black\/dp\/B00N3HIGHQ?maas=maas_adg_7529F70A90EE2668415CB86B7005D82E_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_GCHBcr": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/960x960_NSR-9514XL_4c6a4867-acbe-4749-b9d4-50b1f812610f.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9514XL",
+            "text": "<p>Duty\/Personal Polymer Rechargeable Flashlight<br\/>650L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9514XL-Rechargeable-Personal-Size-Flashlight\/dp\/B00CQL5QRS?maas=maas_adg_B74E571E596B8EF7AA573AA0FD5AAE04_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_MWxQmz": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/nsr9940xlbl-1669218276578.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9940XL-BL",
+            "text": "<p>Metal Duty\/Personal Dual-Light™ Rechargeable Flashlight w\/Magnet - BLUE<br\/>650L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9940XL-BL-Dual-Light-Rechargeable-Flashlight\/dp\/B09BN8KN1P?maas=maas_adg_E86A09D5085AE37F56470C99DEB7E981_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_xcyYdt": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/nsr9940xlr-1669218276587.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9940XL-R",
+            "text": "<p>Metal Duty\/Personal Dual-Light™ Rechargeable Flashlight w\/Magnet - RED<br\/>650L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/NSR-9940XL-R-Dual-LightTM-Rechargeable-Flashlight-Magnet\/dp\/B09GS8FMGS?maas=maas_adg_F525499466D8AD912BB8E0AB8DCA8EF2_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_LBdELC": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/nsr9940xlg-1669218276583.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9940XL-G",
+            "text": "<p>Metal Duty\/Personal Dual-Light™ Rechargeable Flashlight w\/Magnet - GREEN<br\/>650L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/NSR-9940XL-R-Dual-LightTM-Rechargeable-Flashlight-Magnet\/dp\/B09GS8FMGS?maas=maas_adg_F525499466D8AD912BB8E0AB8DCA8EF2_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_9dqx4r": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/960x960_NSR-9746XL_Left_2124c236-b02c-418e-a69f-de6bc2c87924.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9746XL",
+            "text": "<p>Metal Full-Size Rechargeable Duty Light<br\/>900L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9746XL-Multi-Function-Rechargeable-Flashlight\/dp\/B00C5R5FOC?maas=maas_adg_FEB607157A9BEA224E8938C3D3FEBAE3_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_63KWkj": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/NSR-9744XL.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "NSR-9744XL",
+            "text": "<p>Metal Full-Size Rechargeable Dual-Light™ Duty Light<br\/>900L<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-NSR-9744XL-Multi-Function-Dual-Light-Rechargeable\/dp\/B00NEUE1PI?maas=maas_adg_CECEC98A8AA3819754B577FBA9A73EC7_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_ga3DVi",
+        "text_block_BzQxTW",
+        "text_block_nTnPJR",
+        "text_block_dCCEft",
+        "text_block_CJTAWU",
+        "text_block_GCHBcr",
+        "text_block_MWxQmz",
+        "text_block_xcyYdt",
+        "text_block_LBdELC",
+        "text_block_9dqx4r",
+        "text_block_63KWkj"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_atqFWY",
+    "rich_text_Kqpx3L",
+    "text_columns_4nTUM6",
+    "text_columns_fnYbPR",
+    "text_columns_GwxUC4",
+    "text_columns_8U7Rm8"
+  ]
+}

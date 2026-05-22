@@ -1,0 +1,9 @@
+{% if string %}
+{% assign first = string | split: split_character | first  %}
+{% assign last = string | split: split_character | last  %}
+    {% if piece == 'last' %}
+        {{ last | lstrip }}
+    {% elsif piece == 'first' %}
+        {{ first | lstrip }}
+    {% endif %}
+{% endif %}

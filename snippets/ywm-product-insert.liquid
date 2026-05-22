@@ -1,0 +1,24 @@
+{% assign inserts = collection.metafields.custom.handgun_insert_json.value %}  
+{% assign current_model = current_tags %}
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function() {
+  function changeValues() {
+    console.log('{{ value }}');
+    var selector = '{{ model }}';
+    var data = '{{ value }}';
+    console.log(selector);
+    var wrapper = document.querySelector('.product-grid-insert-' + selector);
+    if (data && wrapper) { // Check if wrapper exists
+      wrapper.textContent = 'Requires ' + data + ' insert';
+    }
+    // console.log(data);
+    // console.log('loop');
+  }
+
+  // Use setTimeout() to execute
+  setTimeout(changeValues, 500);
+});
+
+</script>

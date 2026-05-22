@@ -1,0 +1,322 @@
+{% assign manufacturers = 'Alpha Foxtrot,Beretta,Browning,Canik,CARACAL,Colt,CZ,Daniel Defense,Dickinson,EAA,Ed Brown,FN,Girsan,Glock,HK,IWI,Kahr Magnum Research,KelTec,Kimber,Live Free Armory,Lone Wolf,MAC,Mossberg,Nighthawk,Palmetto State Armory,Polymer 80,Remington,Rock Island Armory,Rock River Arms,Rost Martin,Ruger,SAR,Savage Arms,SCCY,Shadow Systems,SIG Sauer,Smith and Wesson,Sphinx,Springfield Armory,Staccato,Steyr,Stoeger,Taurus,Tisas,Walther' | split: "," %}
+{% comment %}   {% assign americantactical = 'GSG Firefly,Sig Mosquito,G5G9,ATI Moxie 1911 Series' | split: "," %}
+      {% assign anderson = 'Kiger 9C,Kiger 9C Pro,Kiger 9CL' | split: "," %}
+      {% assign arsenal = 'Strike One Series,Strike One Compact' | split: "," %} {% endcomment %}
+      {% assign alphafox = 'Romulus 4.25",Romulus 5",Romulus 5" Comp,Romulus 4.25" Ported,Romulus 3.5",Romulus 3.5" Ported,Romulus 3.5" Comp,C15,S15,AF1911' | split: "," %}
+      {% assign berettas = '80X Cheetah,92A1,92X,92XI,96A1,APX Full Size,APX Centurian,APX Compact,APX A1,M9A1,M9A3,92 GTS Full Size,92 GTS Centurion,PX4 Compact,PX4 Full Size,PX4 Storm Subcompact' | split: "," %}
+      {% assign brownings = '1911-22,1911-380' | split: "," %}
+      {% assign caniks = 'TP9 Elite Combat,TP9 Elite Combat Executive,TP9 Elite SC,TP9SA,TP9SF,TP9SF Elite,TP9SF Elite-S,TP9SFx,MC9l,MC9LS,METE,METE MC9,RIVAL,RIVAL S' | split: "," %}
+      {% assign caracals = 'All Models' | split: "," %}
+      {% assign colts = 'O1070CCU,O1070CQB,O1070M45,O1070RG,O1070CCURG,O1072CCURG,O1072CCU,O1980RG,O2020RG' | split: "," %}
+      {% assign czs = 'Dan Wesson 1911,Dan Wesson DWX,P-01,P-07,P-09,P-09 Nocturne,P-10,P-10C,P-13,Shadow 2,SP-01,Specialist,TCP' | split: "," %}
+      {% assign danieldefense = 'Daniel-H9' | split: "," %}
+      {% assign dickinson = 'Ranger RA9' | split: "," %}
+      {% assign eaas = 'EA Poly,EA Poly L,EA Witness,MC1911 Commander,MC28,Regard,MC9,P35 w/rail,1911' | split: "," %}
+      {% assign edbrown = 'Fueled MP1' | split: "," %}
+      {% assign fns = 'FN 509 Full Size,FN 509 Mid Size,FN 509 Compact,FN Five-seveN,FNX 45,FNX 9,509 LS Edge,502 Tactical,FN 545,FN 510' | split: "," %}
+      {% assign girsan = 'MC9,MC9 Extreme,MC9s,MC9T,MC28,MC28v2,MC28Sv2,1911,P35,Witness 2311 9mm,Witness 2311 S45,Witness 2311 SC45,Witness 2311 Hunter 10MM' | split: "," %}
+      {% assign glocks = 'G17 (Gen 3/4),G17 (Gen 5),G17 MOS (Gen 4),G17 MOS (Gen 5),G17L,G19 (Gen 3/4),G19 (Gen 5),G19 MOS (Gen 4),G19 MOS (Gen 5),G19X (Gen 5),G20,G20 SF,G21,G21 SF,G22,G22 (Gen 5),G22 MOS (Gen 5),G23,G23 (Gen 5),G23 MOS (Gen 5),G24,G26,G27,G29,G30,G31,G32,G33 (45GAP),G34 (Gen 3/4),G34 (Gen 5),G34 MOS (Gen 4),G34 MOS (Gen 5),G35 (Gen 3/4),G35 MOS (Gen 4),G36,G37,G38,G39 (45ACP),G40,G40 MOS (Gen 4),G41,G41 MOS (Gen 4),G42,G43 (no rail),G43X (no rail),G43X MOS (w/rail),G44,G45 (Gen 5),G45 MOS (Gen 5),G48,G48 MOS' | split: "," %}
+      {% assign hks = '45 Full Size,45 Tactical,P2000,P30,P30L,P30SK,VP9SK,VP40,VP9,VP9L Optics Ready,VP9 Match,HK45C,HK45C Tactical,HKCC9' | split: "," %}
+      {% assign israel = 'Jericho J941F9 / J941FS9 / J941FS45,Jericho J941PL9-2,Masada M9ORP17' | split: "," %}
+      {% assign kakrs = 'DE1911GR,Baby Desert Eagle .40 - 3.93,Baby Desert Eagle .40 - 4.52,Baby Desert Eagle .45 - 3.93,Baby Desert Eagle 9mm - 4.52,Desert Eagle Mark XIX - 6",ST9093,Baby Eagle III,TP-9-2,P-9-2' | split: "," %}
+      {% assign keltecs = 'PMR30,P17,P15' | split: "," %}
+      {% assign kimbers = 'Custom Rail Warrior,Custom TLE Rail,Pro TLE Rail,Carbon Compact,R7 Mako,CDS9,CDS9c,2K11' | split: "," %}
+      {% assign livefreearmory = 'Apollo 11 FS,Apollo II Compact,Falcon 9X' | split: "," %}
+ {% comment %}     {% assign lionheartindustries = 'Vulcan 9 Series' | split: "," %} {% endcomment %}
+      {% assign lonewolf = 'Dusk 19,Timberwolf 17' | split: "," %}
+      {% assign mac = '9 DS,Duty 9 DS,9 DS Comp,Duty 9 DS Comp,B9R Carry,B9R Duty' | split: "," %}
+      {% assign mossberg = 'MC2c,Bantam 12ga,Retrograde Field 12ga,Retrograde 18.5" 12ga,Retrograde 18.5" Blued 12ga,Retrograde 20" Ghost-ring sights 12ga,Retrograde 20" Bead sight 12ga,Shockwave, Shockwave SPX,ATI Tactical Grey 12ga,ATI Tactical FDE 12ga,590 FLEX Tactical 12ga,590 Thunder Ranch 12ga,590 SPX 12ga,590 Magpul - 9 Shot 12ga,590 Mariner 12ga,590 M-Lok 12ga,590 9-Shot 12ga,590 7-Shot 12ga,590S Optic-Ready 18.5" 12ga,590S Optic-Ready 20" 12ga,590S 20" 12ga,590A1 - 9-Shot Collapsible stock 12ga,590A1 - 9-Shot Fixed stock w/RDS Rail 12ga,590A1 - 9 Shot Speed-feed stock 12ga,590A1 - 9 Shot Ghost-ring sights 12ga,590A1 - 9 Shot Bead sight 12ga,590A1 - 7-Shot Nickel 12ga,590A1 - 7-Shot Black 12ga,590A1 - 7-Shot Ghost-ring sights 12ga,590A1 SPX - 9 Shot 12ga,590A1 Class III Pump Action 6-Shot 14" 12ga,590M,500 Turkey 12ga,500 Combo Turkey/Deer 12ga,500 Combo Field/Security 12ga,500 Field/Deer 12ga,500 Hunting All Purpose Field 12ga,FLEX 500 All-Purpose 12ga,Combo Field/Deer 12ga,Turkey 12ga' | split: "," %}
+	  {% assign nighthawk = 'All railed models' | split: "," %}
+{% comment %}{% assign oraclearms = 'OA 2311 Full Size,OA 2311 Compact,OA 2311 Compact Pro' | split: "," %} {% endcomment %}
+      {% assign palmetto = 'Dagger Micro' | split: "," %}
+      {% assign polymer = 'PFC9,PFS9,PFSC9,PF940CV1,PF940V2' | split: "," %}
+      {% assign remington = 'RP45,RP9,TAC-14,870,870 Police Magnum' | split: "," %}
+      {% comment %}{% assign rockislands = 'CS TAC ULTRA 9 / 40 / 45 / 10 and 22TCM,FS TAC ULTRA 9 / 40 / 45 / 10 and 22TCM,MS TAC ULTRA 9 / 40 / 45 / 10 and 22TCM,FS MAPP 9,MS MAPP 22TCM9R' | split: "," %}{% endcomment %}
+      {% assign rockislands = 'CS TAC ULTRA 9 / 40 / 45 / 10 and 22TCM,FS TAC ULTRA 9 / 40 / 45 / 10 and 22TCM,MS TAC ULTRA 9 / 40 / 45 / 10 and 22TCM,FS MAPP 9,MS MAPP 22TCM9R,STK 100,R/A 5.0' | split: "," %}
+	  {% assign rockrivers = '1911 Tactical,STK100' | split: "," %}
+      {% assign rostmartin = 'RM1C' | split: "," %}
+      {% assign rugers = '5.7,American Compact,American Full Size,SR22,Security 9,Security 9C,Security 380,RXM' | split: "," %}
+      {% assign sarsilmaz = 'K2 45,K2 45C,ST9 45,9,9C,9T,9 Sport,9X,9 CX,CM 9' | split: "," %}
+      {% assign sccy = 'CPX1,CPX2' | split: "," %}
+      {% assign shadow = 'CR920,MR920,MR920L,DR920,DR920P,XR920,CR920P,CR920X,CR920XP,MR920P,XR920P' | split: "," %}
+      {% assign sigs = '1911R,1911 X Full,AXG P320,M17,P220,P226 / Mk25,P227,P229,M11-A1P320 Compact/Carry,P320 Full Size,P320 Pro Full Size,P320 Pro X Compact,P320 Sub Compact,P320 X Carry,P322,P322 Comp,P365,P365 SAS,P365 XL,P365 X Macro,P365 X Macro Comp,P365 FUSE,P320 X-Five' | split: "," %}
+      {% assign smiths = 'M and P 2.0 Full Size,M and P Full Size,All M and P Compact,All M and P Sub Compact 3.6,M and P 2.0 Metal,M and P 5.7,M and P 380 Shield EZ,M and P 9 Shield EZ,Equalizer,M and P Shield 9/.40,M and P Shield Plus' | split: "," %}
+      {% assign sphinxs = 'SCP Compact Series' | split: "," %}
+      {% assign springfields = '1911,XD 3 Sub Compact 9,XD 3 Sub Compact 40,XDs Mod.2 3.3,XDs Mod.2 4,XD Mod2 - 4,XD Mod2 - 5,XDM,Echelon Compact,Prodigy DS 4.25,Prodigy DS Comp 4.25",Prodigy DS Comp 5",Prodigy DS 5,Hellcat Pro,Hellcat Pro Comp,Hellcat,Hellcat RDP' | split: "," %}
+      {% assign staccato = 'R,XC,C,C2,P,XL,CS,HD 4,HD 4.5' | split: "," %}
+      {% assign steyr = 'M9-A1,A2 MF' | split: "," %}
+      {% assign stoegers = 'STR-9,STR-9C,STR-9MC,STR-9 Combat X' | split: "," %}
+      {% assign taurus = '1911,Millenium G2,G2,G2C,G2S,G3C,G3X,G3,TH 9,TH 9C,TH 40,TH 40C,TX22,TX22 Compact' | split: "," %}
+      {% assign tisas = 'B9R,B45R,SS45R,Zigana F,Zigana K,PX 9 Gen 3 Duty,PX 9 Gen 3 Tactical,PX-5.7 Raptor,B45RDG TH,1911 B9BA NSSF Comp 9mm,1911 B9BA NSSF Comp 10mm,1911 Nightstalker SF,1911 Nightstalker DS,1911 B45RDG Raider,PX-9TNSF,PX-9D,PX-9 Carry OR' | split: "," %}
+      {% assign walthers = 'CCP,PPQ SC,PPQ Series,PPQ22,PPQ45,Q5 Match SF,PDP Full Size 4,PDP Full Size 4.5,PDP Full Size 5,PDP Compact 4,PDP Compact 5,PDP Pro SD,P22' | split: "," %}
+      {% assign zastavaarmsusa = 'EZ9,EZ9 Compact' | split: "," %} 
+     
+      
+{% assign check_current = current_tags | join:" " %}
+    {% style %}
+        @media only screen and (min-width: 769px) {
+            .main-content {min-height: 300px; }
+        }
+    {% endstyle %}
+<div data-section-id="{{ section.id }}" data-section-type="collection-filters" id="weapon-filters">
+	<div  class="desktop-float">
+      	<h3>LIGHT FINDER<sup>®</sup></h3>
+  		<p>Select firearm make and model for fit confirmation</p>
+    </div>
+   <div class="collection-sort-weapon">
+      <label for="SortTags" class="collection-sort__label">Gun Manufacturer: </label>
+      <select name="SortTags" id="manufacturerTag" aria-describedby="a11y-refresh-page-message a11y-selection-message" class="collection-sort__input">
+        <option value="{{ collection.url }}">Select Brand</option>
+        {%- for manufacturer in manufacturers -%}
+          {%- assign new_url = tag | link_to_tag: tag | split: 'href="' | last | split: '"' | first -%}
+        		<option value="{{ manufacturer | downcase | handleize }}"{% if check_current contains manufacturer %} selected="selected"{% endif %}>{{ manufacturer }}</option>
+        {%- endfor -%}
+      </select> 
+   </div>
+  
+   <div class="collection-sort-weapon sub-manufacturer" style="{% unless current_tags %}display:none;{% endunless %}">
+      <label for="SortModel" class="collection-sort__label">Model: </label>
+     
+{%- for manufacturer in manufacturers -%}  
+
+      {% case manufacturer %}
+        {% when 'Alpha Foxtrot' %}
+             {% assign models = alphafox %}
+        {% when 'American Tactical' %}
+             {% assign models = americantactical %}
+          {% when 'Anderson' %}
+             {% assign models = anderson %}
+         {% when 'Arsenal' %}
+             {% assign models = arsenal %}
+        {% when 'Beretta' %}
+             {% assign models = berettas %}
+        {% when 'Browning' %}
+             {% assign models = brownings %}
+        {% when 'Canik' %}
+             {% assign models = caniks %}
+        {% when 'CARACAL' %}
+             {% assign models = caracals %}
+        {% when 'Colt' %}
+             {% assign models = colts %}
+        {% when 'CZ' %}
+             {% assign models = czs %}
+        {% when 'Daniel Defense' %}
+             {% assign models = danieldefense %}
+        {% when 'Dickinson' %}
+             {% assign models = dickinson %}
+        {% when 'EAA' %}
+             {% assign models = eaas %}
+        {% when 'Ed Brown' %}
+             {% assign models = edbrown %}
+        {% when 'FN' %}
+             {% assign models = fns %}
+        {% when 'Girsan' %}
+             {% assign models = girsan %}
+        {% when 'Glock' %}
+             {% assign models = glocks %}
+        {% when 'HK' %}
+             {% assign models = hks %} 
+        {% when 'IWI' %}
+             {% assign models = israel %} 
+        {% when 'Kahr Magnum Research' %}
+             {% assign models = kakrs %}
+        {% when 'KelTec' %}
+             {% assign models = keltecs %}
+        {% when 'Kimber' %}
+             {% assign models = kimbers %}
+        {% when 'Live Free Armory' %}
+             {% assign models = livefreearmory %}
+        {% when 'Lionheart Industries' %}
+             {% assign models = lionheartindustries %}
+        {% when 'Lone Wolf' %}
+             {% assign models = lonewolf %}
+        {% when 'MAC' %}
+             {% assign models = mac %}
+        {% when 'Mossberg' %}
+             {% assign models = mossberg %}
+        {% when 'Nighthawk' %}
+             {% assign models = nighthawk %}
+        {% when 'Oracle Arms' %}
+             {% assign models = oraclearms %}
+        {% when 'Palmetto State Armory' %}
+             {% assign models = palmetto %}
+        {% when 'Polymer 80' %}
+             {% assign models = polymer %}
+        {% when 'Remington' %}
+             {% assign models = remington %}
+        {% when 'Rock Island Armory' %}
+             {% assign models = rockislands %}
+        {% when 'Rock River Arms' %}
+             {% assign models = rockrivers %}
+        {% when 'Rost Martin' %}
+             {% assign models = rostmartin %}
+        {% when 'Ruger' %}
+             {% assign models = rugers %}
+        {% when 'SAR' %}
+             {% assign models = sarsilmaz %}
+        {% when 'Savage Arms' %}
+             {% assign models = savagearms %}
+        {% when 'SCCY' %}
+             {% assign models = sccy %}
+        {% when 'Shadow Systems' %}
+             {% assign models = shadow %}
+        {% when 'SIG Sauer' %}
+             {% assign models = sigs   %}
+        {% when 'Smith and Wesson' %}
+             {% assign models = smiths   %}
+        {% when 'Sphinx' %}
+             {% assign models = sphinxs   %}
+        {% when 'Springfield Armory' %}
+             {% assign models = springfields   %}
+        {% when 'Staccato' %}
+             {% assign models = staccato %}
+        {% when 'Steyr' %}
+             {% assign models = steyr    %}
+        {% when 'Stoeger' %}
+             {% assign models = stoegers   %}       
+        {% when 'Taurus' %}
+             {% assign models = taurus     %}
+        {% when 'Tisas' %}
+             {% assign models = tisas  %}
+        {% when 'Walther' %}
+             {% assign models = walthers  %}
+        {% when 'Zastava Arms USA' %}
+             {% assign models = zastavaarmsusa  %}
+        
+        {% else %}
+             {% assign models = berettas %}
+      {% endcase %}
+
+     {% render 'ywm-weapon-model', manufacturer:manufacturer, models: models, check_current:check_current %}
+     
+{% endfor %}
+     
+   </div>  
+
+  
+</div><script>
+(function() {
+  var filterBy = document.getElementById('manufacturerTag');
+  var tag = '';
+  var manuChoice = filterBy ? filterBy.value : '';
+  var modelChoice = '';
+
+  if (!filterBy) { return; }
+
+  var manufacturerTags = {
+    'american-tactical': 'americantacticalTag',
+    'alpha-foxtrot': 'alphafoxtrotTag',
+    'anderson': 'andersonTag',
+    'arsenal': 'arsenalTag',
+    'beretta': 'berettaTag',
+    'browning': 'browningTag',
+    'canik': 'canikTag',
+    'caracal': 'caracalTag',
+    'colt': 'coltTag',
+    'cz': 'czTag',
+    'daniel-defense': 'danieldefenseTag',
+    'dickinson': 'dickinsonTag',
+    'eaa': 'eaaTag',
+    'edbrown': 'edbrownTag',
+    'ed-brown': 'edbrownTag',
+    'fn': 'fnTag',
+    'girsan': 'girsanTag',
+    'glock': 'glockTag',
+    'hk': 'hkTag',
+    'iwi': 'iwiTag',
+    'kahr-magnum-research': 'kahrmagnumresearchTag',
+    'keltec': 'keltecTag',
+    'kimber': 'kimberTag',
+    'live-free-armory': 'livefreearmoryTag',
+    'lionheart-industries': 'lionheartindustriesTag',
+    'lone-wolf': 'lonewolfTag',
+    'mac': 'macTag',
+    'mossberg': 'mossbergTag',
+    'nighthawk': 'nighthawkTag',
+    'oracle-arms': 'oraclearmsTag',
+    'palmetto-state-armory': 'palmettostatearmoryTag',
+    'polymer': 'polymerTag',
+    'polymer-80': 'polymer80Tag',
+    'remington': 'remingtonTag',
+    'rock-island-armory': 'rockislandarmoryTag',
+    'rock-river-arms': 'rockriverarmsTag',
+    'rost-martin': 'rostmartinTag',
+    'ruger': 'rugerTag',
+    'sar': 'sarTag',
+    'savage-arms': 'savagearmsTag',
+    'sccy': 'sccyTag',
+    'shadow': 'shadowTag',
+    'shadow-systems': 'shadowsystemsTag',
+    'sig-sauer': 'sigsauerTag',
+    'smith-and-wesson': 'smithandwessonTag',
+    'sphinx': 'sphinxTag',
+    'springfield-armory': 'springfieldarmoryTag',
+    'staccato': 'staccatoTag',
+    'steyr': 'steyrTag',
+    'stoeger': 'stoegerTag',
+    'taurus': 'taurusTag',
+    'tisas': 'tisasTag',
+    'walther': 'waltherTag',
+    'zastava-arms-usa': 'zastavaarmsusaTag'
+  };
+
+  // Shared display logic — called on both change and page load init
+  function showSubManufacturer(choice) {
+    var subManufacturer = document.querySelector('.sub-manufacturer');
+    if (subManufacturer) {
+      subManufacturer.style.display = 'inline-block';
+    }
+
+    var subManufacturerSelects = document.querySelectorAll('.sub-manufacturer select');
+    subManufacturerSelects.forEach(function(select) {
+      select.style.display = 'none';
+    });
+
+    if (manufacturerTags[choice]) {
+      var tagElement = document.getElementById(manufacturerTags[choice]);
+      if (tagElement) {
+        tagElement.style.display = 'inline-block';
+        if (manufacturerTags[choice] === 'americantacticalTag') {
+          var selectElement = document.querySelector('#americantacticalTag');
+          if (selectElement) { selectElement.classList.add('arrow-select'); }
+        }
+      }
+    } else {
+      var browningTag = document.getElementById('browningTag');
+      if (browningTag) { browningTag.style.display = 'inline-block'; }
+    }
+  }
+
+  filterBy.addEventListener('change', function() {
+    manuChoice = this.value;
+    console.log(manuChoice);
+    showSubManufacturer(manuChoice);
+  });
+
+  // If manufacturer is already selected on page load (e.g. landing on a collection URL),
+  // show the correct sub-manufacturer dropdown immediately
+  if (manuChoice) {
+    showSubManufacturer(manuChoice);
+  }
+
+  // Build clean params: strip Shopify filter params since they are collection-specific
+  // and will produce empty/broken results on the destination collection
+  var urlParams = new URLSearchParams(window.location.search);
+  var cleanParams = new URLSearchParams();
+  urlParams.forEach(function(value, key) {
+    if (!key.startsWith('filter.')) {
+      cleanParams.append(key, value);
+    }
+  });
+
+  var subManufacturerSelectsAll = document.querySelectorAll('.sub-manufacturer select');
+  subManufacturerSelectsAll.forEach(function(select) {
+    select.addEventListener('change', function() {
+      modelChoice = this.value;
+      tag = '/collections/weapon-lights/' + manuChoice + '-' + modelChoice;
+      var qs = cleanParams.toString();
+      location.href = qs ? tag + '?' + qs : tag;
+    });
+  });
+})();
+</script>

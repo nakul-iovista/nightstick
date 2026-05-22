@@ -1,0 +1,115 @@
+{
+  "sections": {
+    "background_image_text_xq3EPr": {
+      "type": "background-image-text",
+      "disabled": true,
+      "settings": {
+        "subtitle": "",
+        "title": "{{ collection.title }}",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "image": "{{ collection.metafields.custom.new_hero.value }}",
+        "layout": "left",
+        "height": 450,
+        "framed": false,
+        "parallax": false,
+        "parallax_direction": "top",
+        "lazyload_images": false
+      }
+    },
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "header_image": "{{ collection.metafields.custom.new_hero.value }}",
+        "parallax": true,
+        "parallax_direction": "top",
+        "additional_info": "{{ collection.metafields.collection.catalog.value }}",
+        "enable_description": true,
+        "enable_lightfinder": false,
+        "enable_lightfinder_suggest": false,
+        "collection_image_enable": true
+      }
+    },
+    "ywm_collection_rQ6JM4": {
+      "type": "main-collection",
+      "blocks": {
+        "product_grid_tUHeAM": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 4,
+            "rows_per_page": 7,
+            "mobile_flush_grid": false
+          }
+        },
+        "collection_description_YhKW4X": {
+          "type": "collection_description",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "product_grid_tUHeAM",
+        "collection_description_YhKW4X"
+      ],
+      "custom_css": [
+        ".division-catalog a {color: #1e99d5; padding-top: 5px;}",
+        ".rte {padding-top: 10px;}"
+      ],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": false,
+        "filter_style": "sidebar",
+        "enable_price_filter": false,
+        "min_price": 0,
+        "max_price": 1000,
+        "enable_size_filter": true,
+        "enable_material_filter": true,
+        "enable_color_swatches": true,
+        "enable_swatch_labels": true,
+        "enable_sort": true,
+        "enable_metafields_filter": true,
+        "min_val": 50,
+        "max_val": 1500
+      }
+    },
+    "advanced_content_6bEeFT": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_93bJpe": {
+          "type": "liquid",
+          "settings": {
+            "code": "{% if collection.handle contains 'rifle' or collection.handle contains 'gun' or collection.handle contains 'weapon' %}\n      <div class=\"academy-logo\">\n        <a href=\"https:\/\/defense-technology.policeoneacademy.com\" title=\"Defense Technology Training Academy\">\n          <img src=\"{{ 'DT-logo.png'  | asset_img_url: '300x' }}\" alt=\"Defense Technology Training Academy\" align=\"right\" \/><\/a>\n      <\/div>  \n    {% endif %}",
+            "width": "100%",
+            "alignment": "center"
+          }
+        },
+        "liquid_wz7MUg": {
+          "type": "liquid",
+          "settings": {
+            "code": "{% if collection.metafields.collection.elfsight_video %}\n  <\/div>\n  \t\t\t<hr class=\"hr--small\"><div class=\"video-widget page-width\">{{  collection.metafields.collection.elfsight_video }}<\/div>\n\t{% endif %}",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_93bJpe",
+        "liquid_wz7MUg"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": false,
+        "lazyload_images": false
+      }
+    }
+  },
+  "order": [
+    "background_image_text_xq3EPr",
+    "collection-header",
+    "ywm_collection_rQ6JM4",
+    "advanced_content_6bEeFT"
+  ]
+}

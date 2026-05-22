@@ -1,0 +1,336 @@
+{%- liquid
+  assign current_filter_size = 0
+
+  for filter in collection.filters
+    assign current_filter_size = current_filter_size | plus: filter.active_values.size
+  endfor
+-%}
+{% render 'ywm-boost-change', grid_part:'loop' %}
+      
+{% assign intro = false %}
+{% style %}
+.ywm-collection-grid {display:flex;display: -webkit-flex;display: -moz-flexbox;display: -ms-flexbox;display: -ms-flexbox;-webkit-flex-wrap: wrap;flex-flow:row wrap;align-items: center;}
+.ywm-collection-grid .grid__item {}
+@media only screen and (min-width: 769px) {
+.ywm-collection-grid .grid__item.medium-up--one-fifth {flex:0 1 300px;transform:scale(0.8);}  
+.ywm-collection-grid .grid__item.medium-up--four-fifths {flex:1 0 70%;}
+}
+@media only screen and (max-width: 769px) {
+  .ywm-collection-grid {justify-content:center;}
+  .ywm-collection-grid .grid__item.medium-up--one-fifth {flex:1 0 90%;margin:0 auto;}  
+  .ywm-collection-grid .grid__item.medium-up--four-fifths {flex:1 0 100%;}
+  .ywm-collection-grid .rte.collection__description {margin-bottom: 20px;}
+}
+  {% endstyle %}
+
+<div
+  class="collection-content ywm-collection"
+  data-section-id="{{ section.id }}"
+  data-section-type="collection-grid"
+>
+{%- for block in section.blocks -%}
+    {% if block.type == 'collection_title' or block.type == 'collection_description' %}
+      {% assign intro = true %}
+    {% endif %}
+{% endfor %}
+  <div id="CollectionAjaxContent">
+    <div class="page-width">
+          <div class="grid ywm-collection-grid">
+            {% if intro == true %}
+                <div class="grid__item medium-up--one-fifth grid__item--sidebar">
+                    {%- for block in section.blocks -%}
+                              {%- case block.type -%}
+                              {%- when 'collection_title' -%}
+                                <h1 class="section-header__title">
+                                  {{ collection.title }}
+                                </h1>
+                            
+                              {%- when 'collection_description' -%}
+                                  {%- if collection.description != blank and current_filter_size == 0 -%}
+                                    <div class="rte collection__description">
+                                      {{ collection.description }}
+                                   </div> 
+                                  {%- endif -%}
+                              {% endcase %}
+                          {% endfor %}
+                </div>
+            {% endif %}
+            <div class="grid__item{% if intro == true %} medium-up--four-fifths{% else %} medium-up--one-whole{% endif %} grid__item--content">
+                {%- liquid
+                  for block in section.blocks
+                    case block.type
+                    when 'product_grid'
+                      assign paginate_by = block.settings.per_row | times: block.settings.rows_per_page
+                    endcase
+                  endfor
+                -%}
+                {%- paginate collection.products by paginate_by -%}
+                {%- for block in section.blocks -%}
+                    <div {{ block.shopify_attributes }} {%- if block.type == 'product-grid' -%}data-scroll-to{%- endif -%}>
+                        {%- case block.type -%}
+                             
+          
+                        {%- when 'light_finder' -%}  
+                          {% if collection.handle contains "weapon" or collection.handle contains "gun" or collection.handle contains "handgun" or collection.handle contains "law" %}
+                            {% render 'ywm-weapon-finder' %}      	
+          
+                            <div class="clear" style="clear:both;"></div>
+           
+                            {% comment %}
+                            <div class="action-links">
+                                {% if current_tags %}
+                                     <div class="insert-link">
+                                         <a data-fancybox data-src="#open" href="javascript:;" class="classic-button2">View Inserts for {{ current_tags }}</a>
+                                      </div>
+                                    
+                                      <div class="hidden">
+                                       <div class="handgun-insert" id="open">
+                                            <h3>Handgun Inserts for {{ current_tags }}</h3>
+                                            {% section 'ywm-handgun-insert' %}
+                                        </div>
+                                       </div>         
+                                {% endif %}    
+                         
+                                <div class="reset-filter"><a href="/collections/weapon-lights">Reset filters</a></div>  {% endcomment %}
+                          {% elsif collection.handle contains "atex" or collection.handle contains "hazardous" or collection.handle contains "intrinsically-safe" or collection.handle contains "lanterns" or collection.handle contains "scene" %}
+                                {% render 'ywm-is-finder' %}  
+                          {% endif %}
+                    
+                    
+                        {%- when 'subcollections' -%}
+                          {%- if paginate.current_page == 1 and current_filter_size == 0 -%}
+                            {%- render 'subcollections', per_row: block.settings.subcollections_per_row -%}
+                          {%- endif -%}
+                        {%- when 'product_grid' -%}
+                          <div data-scroll-to>
+                            {% render 'collection-grid',
+                              collection: collection,
+                              items: collection.products,
+                              enable_sidebar: section.settings.enable_sidebar,
+                              filter_style: section.settings.filter_style,
+                              enable_sort: section.settings.enable_sort,
+                              enable_collection_count: block.settings.enable_collection_count,
+                              per_row: block.settings.per_row,
+                              mobile_flush_grid: block.settings.mobile_flush_grid,
+                              quick_shop_enable: settings.quick_shop_enable
+                            %}
+                            {%- if paginate.pages > 1 -%}
+                              {%- render 'pagination', paginate: paginate -%}
+                            {%- endif -%}
+                          </div>
+                        {%- endcase -%}
+                  </div>
+              {%- endfor -%}
+                    {%- endpaginate -%}
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+</div>
+ 
+
+{%- if section.settings.enable_sidebar == false or section.settings.filter_style == 'drawer' or collection.filters.size == 0 -%}
+    {% comment %}
+      Override grid styles if sidebar is disabled
+    {% endcomment %}
+    {% style %}
+      .collection-content .grid__item--sidebar { width: 0; padding:0; }
+      .collection-content .grid__item--content { width: 100%; }
+      .grid__item--sidebar { position: static; overflow: hidden; }
+    {% endstyle %}
+{%- endif -%}
+
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "CollectionPage",
+  {% if collection.description != blank %}
+    "description": {{ collection.description | strip_html | json }},
+  {% endif %}
+  {% if page_image %}
+    {% assign image_size = page_image.width | append: 'x' %}
+    "image": {
+      "@type": "ImageObject",
+      "height": {{ page_image.height | json }},
+      "url": {{ page_image | img_url: image_size | prepend: "https:" | json }},
+      "width": {{ page_image.width | json }}
+    },
+  {% endif %}
+  "name": {{ collection.title | json }}
+}
+</script>
+
+{% schema %}
+{
+  "name": "YWM Product Grid",
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:sections.main-collection.settings.header_filtering_and_sorting"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_sidebar",
+      "label": "t:sections.main-collection.settings.enable_sidebar.label",
+      "default": false,
+      "info": "t:sections.main-collection.settings.enable_sidebar.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "collapsed",
+      "label": "t:sections.main-collection.settings.collapsed.label",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "filter_style",
+      "label": "t:sections.main-collection.settings.filter_style.label",
+      "default": "sidebar",
+      "options": [
+        {
+          "value": "sidebar",
+          "label": "t:sections.main-collection.settings.filter_style.options.sidebar.label"
+        },
+        {
+          "value": "drawer",
+          "label": "t:sections.main-collection.settings.filter_style.options.drawer.label"
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_color_swatches",
+      "label": "t:sections.main-collection.settings.enable_color_swatches.label",
+      "info": "t:sections.main-collection.settings.enable_color_swatches.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_swatch_labels",
+      "label": "t:common.enable_swatch_labels.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_sort",
+      "label": "t:sections.main-collection.settings.enable_sort.label",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Filtering metafields"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_metafields_filter",
+      "label": "Enable Metafields Filter",
+      "default": true
+    },
+    {
+      "type": "number",
+      "id": "min_val",
+      "label": "Minimum Value",
+      "default": 100,
+      "info":"It will compare to see if any values are lower"
+    },
+    {
+      "type": "number",
+      "id": "max_val",
+      "label": "Maximum Value",
+      "default": 150,
+      "info":"It will compare to see if any values are higher"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collection_title",
+      "name": "Collection Title",
+      "limit": 1
+    },    
+    {
+      "type": "collection_description",
+      "name": "Collection Description",
+      "limit": 1,
+      "settings": [
+        {
+        "type": "liquid",
+          "id": "code",
+          "label": "t:sections.advanced-content.blocks.html.settings.code.label",
+          "default": "<h2>Custom content</h2><p>Use this advanced section to build your own layouts or to add custom HTML, Liquid, or scripts.</p>",
+          "info": "t:sections.advanced-content.blocks.html.settings.code.info"
+        }
+      ]
+    },
+    {
+      "type": "light_finder",
+      "name": "Light Finder",
+      "limit": 1
+    },        
+    {
+      "type": "product_grid",
+      "name": "t:sections.main-collection.blocks.products.name",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "enable_collection_count",
+          "label": "t:sections.main-collection.blocks.products.settings.enable_collection_count.label",
+          "default": false
+        },
+        {
+          "type": "range",
+          "id": "per_row",
+          "label": "t:sections.main-collection.blocks.products.settings.per_row.label",
+          "default": 4,
+          "min": 2,
+          "max": 5,
+          "step": 1
+        },
+        {
+          "type": "range",
+          "id": "rows_per_page",
+          "label": "t:sections.main-collection.blocks.products.settings.rows_per_page.label",
+          "default": 7,
+          "min": 1,
+          "max": 20,
+          "step": 1
+        },
+        {
+          "type": "checkbox",
+          "id": "mobile_flush_grid",
+          "label": "t:sections.main-collection.blocks.products.settings.mobile_flush_grid.label",
+          "default": false
+        }
+      ],
+      "limit": 1
+    },
+    {
+      "type": "subcollections",
+      "name": "t:sections.main-collection.blocks.subcollections.name",
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "t:sections.main-collection.blocks.subcollections.settings.content"
+        },
+        {
+          "type": "range",
+          "id": "subcollections_per_row",
+          "label": "t:sections.main-collection.blocks.subcollections.settings.subcollections_per_row.label",
+          "default": 5,
+          "min": 2,
+          "max": 5,
+          "step": 1
+        }
+      ],
+      "limit": 1
+    }
+  ],
+  "presets": [
+    {
+      "name": "YWM Product Grid",
+    }
+  ],
+  "disabled_on": {
+    "groups": ["footer", "header", "custom.popups"]
+  }
+}
+{% endschema %}

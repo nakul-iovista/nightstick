@@ -1,0 +1,76 @@
+{% style %}
+  form#form-lightfinder {margin:0 auto;width:400px;text-align:center;}
+  form#form-lightfinder input {width:100%;}
+  #form-lightfinder .autocomplete-list {list-style: none;padding: 0;margin: 0;border: 1px solid #ccc;position: absolute;background-color: #fff;max-height: 200px;overflow: hidden;}
+  #form-lightfinder .autocomplete-list li {padding: 5px;cursor: pointer;text-align:left;}
+  #form-lightfinder .autocomplete-list li:hover {background-color: #f0f0f0;}
+{% endstyle %}
+
+{% capture list %}{% render 'ywm-manufacturers' %}{% endcapture %}
+<div class="page-width page-content">
+    <form id="form-lightfinder">
+      <label for="gun-input">Gun Manufacturer:</label>
+      <input type="text" id="gun-input" name="gun" placeholder="Type your weapon model here...">
+      <ul class="autocomplete-list" id="autocomplete-list"></ul> 
+    </form>
+
+</div>
+<script>
+  const inputField = document.getElementById("gun-input");
+  const autocompleteList = document.getElementById("autocomplete-list");
+  //const gunManufacturers = ["Beretta", "Glock", "Sig"];
+  const gunManufacturers = {{ list | lstrip }};
+
+  inputField.addEventListener("input", function() {
+    const inputText = this.value.toLowerCase();
+    autocompleteList.innerHTML = ""; // Clear previous suggestions
+
+    if (inputText.length > 0) {
+      const suggestions = gunManufacturers.filter(manufacturer => 
+        manufacturer.toLowerCase().includes(inputText)
+      );
+
+      suggestions.forEach(suggestion => {
+        const listItem = document.createElement("li");
+        listItem.textContent = suggestion;
+        listItem.addEventListener("click", function() {
+          inputField.value = suggestion;
+          autocompleteList.innerHTML = ""; // Hide the list after selection
+          console.log(inputField.value);
+          createLink(inputField.value);
+        });
+        autocompleteList.appendChild(listItem);
+      });
+    }
+  });
+
+  function createLink(inputString) {
+    const baseUrl = window.location.href;
+    const weaponUrl = 'https://www.nightstick.com/collections/weapon-lights/';
+  // 1. Convert to lowercase
+  let formattedString = inputString.toLowerCase();
+
+  // 2. Replace spaces with dashes
+  formattedString = formattedString.replace(/ /g, "-");
+
+  // 3. Prepend with "https:"
+  //formattedString = baseUrl + "/" + formattedString;
+    formattedString = weaponUrl + formattedString;
+console.log(formattedString);
+  return formattedString;
+}
+</script>
+
+{% schema %}
+  {
+    "name": "YWM AutoSuggest",
+    "settings": [],
+        "presets": [
+      {
+      "name": "YWM AutoSuggest",
+      "settings": {
+      }
+      }
+        ]
+  }
+{% endschema %}

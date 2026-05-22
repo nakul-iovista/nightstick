@@ -1,0 +1,9 @@
+{% assign selectID = manufacturer | downcase | append: 'Tag' | remove: " " %}
+
+	<select name="SortModel" id="{{ selectID }}" aria-describedby="a11y-refresh-page-message a11y-selection-message" class="collection-sort__input {{ check_current }} {{ manufacturer }}" style="{% unless check_current contains manufacturer %}display:none;{% endunless %}">
+        <option value="{{ collection.url }}">Select {{ manufacturer }}</option>
+        {%- for item in models -%}
+          {%- assign new_url = tag | link_to_tag: tag | split: 'href="' | last | split: '"' | first -%}
+        		<option value="{{ item  | handleize }}"{% if check_current == item %} selected="selected"{% endif %}>{{ item }}</option>
+        {%- endfor -%}
+      </select>

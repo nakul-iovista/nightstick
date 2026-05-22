@@ -1,0 +1,55 @@
+<div class="page-width">
+          {% if collection.handle contains "weapon" or collection.handle contains "gun" or collection.handle contains "handgun" or collection.handle contains "law" %}
+            {% render 'ywm-weapon-finder' %}      	
+
+            <div class="clear" style="clear:both;"></div>
+
+            {% comment %}
+            <div class="action-links">
+                {% if current_tags %}
+                     <div class="insert-link">
+                         <a data-fancybox data-src="#open" href="javascript:;" class="classic-button2">View Inserts for {{ current_tags }}</a>
+                      </div>
+                    
+                      <div class="hidden">
+                       <div class="handgun-insert" id="open">
+                            <h3>Handgun Inserts for {{ current_tags }}</h3>
+                            {% section 'ywm-handgun-insert' %}
+                        </div>
+                       </div>         
+                {% endif %}    
+         
+                <div class="reset-filter"><a href="/collections/weapon-lights">Reset filters</a></div>  {% endcomment %}
+          {% elsif collection.handle contains "atex" or collection.handle contains "hazardous" or collection.handle contains "intrinsically-safe" or collection.handle contains "lanterns" or collection.handle contains "scene" %}
+                {% render 'ywm-is-finder' %}  
+          {% endif %}
+      {% if current_tags %}
+        <div class="section-header">              
+              <h2>{% assign title_tags = current_tags | join: ', ' %}Lights Compatible with {{ title_tags }}</h2>      
+        </div>
+          {% endif %}      
+</div>
+
+
+{% schema %}
+{
+  "name": "LightFinder",
+  "class": "shopify-section finder-section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_title",
+      "label": "Show Collection Title",
+      "default": false
+    }
+  ],
+
+    "presets": [
+    {
+      "name": "YWM LightFinder",
+      "settings": {
+      }
+    }
+  ] 
+}
+{% endschema %}

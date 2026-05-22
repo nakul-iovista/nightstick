@@ -1,0 +1,17 @@
+{% if request.page_type == 'page' %}
+  {%- assign base_url = page.url | prepend: shop.url -%}
+  {%- if request.path contains '/pages/' and request.path != page.url or request.query != blank -%}
+    <!-- Non-canonical version: noindex + canonical to base -->
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="{{ base_url }}">
+  {%- else -%}
+    <!-- Canonical page -->
+    <link rel="canonical" href="{{ base_url }}">
+  {%- endif %}
+{% else %}
+  <!-- Fallback for other page types -->
+  <link rel="canonical" href="{{ canonical_url }}">
+{% endif %}
+{% comment %}
+<link rel="canonical" href="{{ canonical_url }}">
+{% endcomment %}

@@ -1,0 +1,46 @@
+{% capture description %}
+  {%- if product.empty? -%}
+    {{ 'home_page.onboarding.product_description' | t }}
+  {%- else -%}
+    {{ product.description }}
+  {%- endif -%}
+{% endcapture %}
+{%- if is_tab -%}
+  {% assign title = 'products.product.description' | t %}
+  {%- render 'tab', id: id, title: title, content: description -%}
+{%- else -%}
+  <div class="rte">
+    {%  if truncate != 0 %}
+                  <div class="product-description-short">
+                  {{ product.description | truncatewords: truncate }}<a class="readmore" href="#">Show More &#62;</a>
+                  </div>
+                  <div class="product-description-full" style="display:none;">
+                  {{ product.description }}
+                  <br><a class="readless" href="#">&#60; Show Less</a>
+                  </div>
+                  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>  
+            <script>
+            $('.readmore').click(function (event) {
+              event.preventDefault();
+              var descriptionFull = document.querySelector('.product-description-full');
+              descriptionFull.style.display = 'block';
+              var descriptionShort = document.querySelector('.product-description-short');
+              descriptionShort.style.display = 'none';
+              var descBlock = document.querySelector('.grid.product-single .grid__item.medium-up--two-fifths');  
+              descBlock.style.height = 'auto';  
+            });
+            $('.readless').click(function (event) {
+              event.preventDefault();
+              var descriptionFull = document.querySelector('.product-description-full');
+              descriptionFull.style.display = 'none';
+              var descriptionShort = document.querySelector('.product-description-short');
+              descriptionShort.style.display = 'block';
+              var descBlock = document.querySelector('.grid.product-single .grid__item.medium-up--two-fifths');  
+              descBlock.style.height = 'inherit';   
+            });  
+            </script>    
+    {% else %}
+      {{ product.description }}
+  {% endif %}     
+  </div>
+{%- endif -%}

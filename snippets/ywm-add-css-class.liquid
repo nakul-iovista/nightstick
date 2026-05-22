@@ -1,0 +1,12 @@
+{% if section and class %}
+<script>
+      function checkImage(section,className) {
+          const headerSection = document.querySelector(section);
+          if (headerSection) {
+            headerSection.classList.add(className);
+          }
+        }
+      checkImage('{{ section }}', '{{ class }}'); 
+  console.log('added {{ class }} class to {{ section }} ')
+</script>
+{% endif %}

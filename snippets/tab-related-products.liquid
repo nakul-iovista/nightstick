@@ -1,0 +1,147 @@
+{%- liquid
+  assign output_tab = true
+  if block.settings.title == blank and block.settings.test_field == blank
+    assign output_tab = false
+  endif
+  assign limit = block.settings.limit  
+-%}
+{%- if output_tab -%}
+  <div class="collapsibles-wrapper collapsibles-wrapper--border-bottom tl" id="{{ block.id}}">
+    <button type="button"
+      class="label collapsible-trigger collapsible-trigger-btn collapsible-trigger-btn--borders collapsible--auto-height{% if force_open %} is-open{% endif %}" aria-controls="Product-content-{{ id }}"
+      {% if force_open %}aria-expanded="true"{% endif %}>
+      {{ block.settings.title }}
+      {%- render 'collapsible-icons' -%}
+    </button>
+    {% style %}
+          #{{ block.id}} .collapsible-content.is-open {height: calc(100% + 100px) !important;padding-bottom:3rem;}
+    {% endstyle %}
+    <div id="Product-content-{{ id }}"
+      class="collapsible-content collapsible-content--all{% if force_open %} is-open{% endif %}"
+      {% if force_open %}style="height: calc(100% + 100px);padding-bottom:3rem;"{% endif %}>
+      <div class="collapsible-content__inner rte">
+        <h4 class="tab-heading">{{ block.settings.subtitle_1 }}</h4>
+
+            {% assign related_products = block.settings.test_field | remove: ' ' %}
+            {% assign related_products = related_products | split: ',' %}
+
+            <div class="product-related size--{{ related_products.size }}">
+            <div class="grid grid--no-gutters grid--uniform" id="related-grid-{{ id }}">
+
+            {% comment %} ======= SERVER-SIDE: all_products (up to 20 lookups) ======= {% endcomment %}
+            {% assign found_handles = '' %}
+            {%- for related_product in related_products -%}
+              {% if forloop.first %}{% assign found_count = forloop.index %}{% endif %}
+              {% assign related_handle = related_product | downcase | strip %}
+              {% if related_products.size > 14 %}{% assign per_row = 5 %}{% elsif related_product.size > 6 %}{% assign per_row = 4 %}{% else %}{% assign per_row = 3 %}{% endif %}
+                {% unless found_count > limit %}
+                  {% assign found_product = all_products[related_handle] %}
+                  {% assign parts = collections['replacement-parts'].products %}
+                  {% assign batteries = collections['batteries'].products %}
+                  {% assign chargers = collections['chargers-cables'].products %}
+                    {% if found_product and found_product.title != blank %}
+                      {%- render 'product-grid-item', product: found_product, per_row:per_row,count:found_count -%}
+                      {% assign found_count = found_count | plus:1 %}
+                      {% assign found_handles = found_handles | append: related_handle | append: ',' %}
+                    {% else %}
+                          {% assign skip = false %}
+                          {% for part in parts %}
+                            {% if part.handle == related_handle %}{%- render 'product-grid-item', product: part, per_row:per_row,count:0 -%}{% assign skip = true %}{% assign found_count = found_count | plus:1 %}{% assign found_handles = found_handles | append: related_handle | append: ',' %}{% endif %}
+                          {% endfor %}{% if skip == true %}{% continue %}{% endif %}
+                          {% for battery in batteries %}
+                            {% if battery.handle == related_handle %}{%- render 'product-grid-item', product: battery, per_row:per_row,count:0 -%}{% assign skip = true %}{% assign found_count = found_count | plus:1 %}{% assign found_handles = found_handles | append: related_handle | append: ',' %}{% endif %}
+                          {% endfor %}{% if skip == true %}{% continue %}{% endif %}
+                          {% for charger in chargers %}
+                            {% if charger.handle == related_handle %}{%- render 'product-grid-item', product: charger, per_row:per_row,count:0 -%}{% assign skip = true %}{% assign found_count = found_count | plus:1 %}{% assign found_handles = found_handles | append: related_handle | append: ',' %}{% endif %}
+                          {% endfor %}{% if skip == true %}{% continue %}{% endif %}
+                    {% endif %}
+                {% endunless %}{% assign found_product = '' %}
+            {% endfor %}
+
+
+            {% comment %} ======= CLIENT-SIDE: AJAX fallback for unfound products ======= {% endcomment %}
+            <script>
+              (function() {
+                var allHandles = {{ related_products | json }};
+                var foundHandles = '{{ found_handles }}'.split(',').filter(Boolean);
+                var limit = {{ limit | default: 999 }};
+                var foundCount = {{ found_count | default: 0 }};
+                var perRow = {{ per_row | default: 3 }};
+                var gridId = 'related-grid-{{ id }}';
+
+                var missingHandles = allHandles
+                  .map(function(h) { return h.toLowerCase().trim(); })
+                  .filter(function(h) { return foundHandles.indexOf(h) === -1; });
+
+                if (missingHandles.length === 0) return;
+
+                var grid = document.getElementById(gridId);
+                if (!grid) return;
+ 
+                if(perRow == 5){
+                 var colClass = 'grid__item grid-product medium-up--one-fifth small--one-half aos-init aos-animate product-grid-item';
+                } else if(perRow == 4){
+                 var colClass = 'grid__item grid-product medium-up--one-quarter small--one-half aos-init aos-animate product-grid-item';
+                } else {
+                 var colClass = 'grid__item grid-product medium-up--one-third small--one-half aos-init aos-animate product-grid-item';
+                }
+         
+                missingHandles.forEach(function(handle) {
+                  if (foundCount >= limit) return;
+
+                  fetch('/products/' + handle + '.js')
+                    .then(function(res) {
+                      if (!res.ok) throw new Error('Not found');
+                      return res.json();
+                    })
+                    .then(function(product) {
+                      if (foundCount >= limit) return;
+                      foundCount++;
+
+                      var img = '';
+                      if (product.featured_image) {
+                        img = product.featured_image.replace(/\.([^.]+)$/, '_360x.$1');
+                      }
+
+                      var price = (product.price / 100).toFixed(2);
+                      var comparePrice = product.compare_at_price ? (product.compare_at_price / 100).toFixed(2) : null;
+
+                      var priceHtml = '';
+                      if (comparePrice && comparePrice !== price) {
+                        priceHtml = '<s class="product-grid-item__price--compare-at">${comparePrice}</s> <span class="product-grid-item__price--sale">$' + price + '</span>';
+                      } else {
+                        priceHtml = '<span>$' + price + '</span>';
+                      }
+
+                      var card = document.createElement('div');
+                      card.className = colClass;
+                      card.innerHTML = ''
+                        + '<div class="grid-product__content">'
+                        +     '<div class="grid__item-image-wrapper">'
+                        +     '<div class="grid-product__image-mask"><div class="grid__image-ratio grid__image-ratio--square">'
+                        +       (img ? '<img src="' + img + '" alt="' + product.title.replace(/"/g, '&quot;') + '" loading="lazy" />' : '')
+                        +     '</div></div></div>'
+                        +   '<a href="/products/' + product.handle + '" class="product-grid-item__link grid-product__link">'                        
+                        +     '<div class="grid-product__meta">'
+                        +     '<div class="grid-product__sku rte">'+ product.variants[0].sku +'</div>'
+                        {% comment %} +     '<div class="grid-product__title grid-product__title--body">' + product.title + '</div>' {% endcomment %}
+                        +     '<div class="grid-product__title grid-product__title--body">' + product.title.replace(product.variants[0].sku +': ', '').replace(product.variants[0].sku, '').trim() + '</div>'                        
+                        +     '<div class="lumens--disabled"></div>'                        
+                        +     '</div>'
+                        +   '</a>'
+                        + '</div>';
+
+                      grid.appendChild(card);
+                    })
+                    .catch(function(err) {
+                      console.warn('Related product not found: ' + handle, err);
+                    });
+                });
+              })();
+            </script>
+            </div>
+            </div>
+    </div>
+  </div>
+</div>
+{%- endif -%}

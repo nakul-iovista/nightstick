@@ -1,0 +1,302 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show-title": true,
+        "show-content": true
+      }
+    },
+    "slideshow_atqFWY": {
+      "type": "slideshow",
+      "blocks": {
+        "image_3yxHxG": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Pump-Action Forend Lights",
+            "title_size": 75,
+            "heading_h1": true,
+            "subheading": "Complete forend replacements for 12GA Mossberg & Remington models",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify:\/\/shop_images\/cmghalo2022pzpr00508-1663967037208.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_3yxHxG"
+      ],
+      "settings": {
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false
+      }
+    },
+    "rich_text_Kqpx3L": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_GDrERG": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Rich text"
+          }
+        },
+        "text_eiirWf": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Nightstick's SFL-Series forend lights are a complete replacement for your 12 gauge Mossberg® or Remington® pump-action models. Built from a one-piece body of heavy-duty glass-filled nylon with an over-molded rubber grip area, all eight feature ambidextrous switches and a super-bright LED rated at 1200 lumens with an hour and a half runtime from a pair of CR123 batteries.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GDrERG",
+        "text_eiirWf"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "text_columns_4nTUM6": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_RmwR8J": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/sfl_beam2-1664375029581.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Precision Engineered Reflectors",
+            "text": "<p>Creates a tight, 1200 Lumen bright white beam with defined center spotlight and soft secondary halo. Recoil tested for consistent reliability.<br\/><br\/>Daylight-visible green laser available on specifically-equipped SFL models.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_LJHRLN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/sfl_switches-1664373993889.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Ambidextrous switches",
+            "text": "<p>Dual switches on the forend provide support hand light and laser activation options from either thumb or fingers without adjusting grip. All models include programmable Battery Safe (On\/Off) Mode to prevent accidental activation during transport or not in use saving battery life.<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_7bpT36": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/sfl_handstrap-1664374297242.jpg",
+            "image_mask": "none",
+            "image_width": 440,
+            "title": "Ergonomic Palm Swell w\/Nylon Hand Strap",
+            "text": "<p>Ergonomic palm swell and rubber over-mold improve grip for light activation and weapon manipulation under stress.- Designed to work with or without gloves.- Optional Nylon Hand Strap (included)<\/p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_RmwR8J",
+        "text_block_LJHRLN",
+        "text_block_7bpT36"
+      ],
+      "custom_css": [
+        ".btn {background-color: #009ddb; color: #ffffff;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_fnYbPR": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_rBMqmH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/SFL-11GL-DownTheBore.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "SFL-11GL",
+            "text": "<p>Shotgun Forend Light with Green Laser for Mossberg® 500\/590\/Shockwave<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-SFL-11GL-Shotgun-Forend-Light\/dp\/B0B61NQMWK?maas=maas_adg_2A066D126CB87FC419EED8774C90CBE3_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_fynyiF": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/SFL-11GL-DownTheBore_8412f2e9-d936-4a2c-8ef3-dcd39fefec88.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "SFL-11WL",
+            "text": "<p>Shotgun Forend Light for Mossberg® 500\/590\/Shockwave<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-SFL-11WL-Shotgun-Forend-Light\/dp\/B0B61TQXVD?maas=maas_adg_A6836DB1C7702B2CA7EF19B03598E5E4_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_TGBAk6": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/SFL-12GL-DownTheBore.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "SFL-12GL",
+            "text": "<p>Less-Lethal Orange Shotgun Forend Light with Green Laser for Mossberg® 500\/590 & Shockwave<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-SFL-11GL-Shotgun-Forend-Light\/dp\/B0B61T9VNQ?maas=maas_adg_C0F9883C1FE35277BCEBFF186BD80DB6_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_9DFwF3": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/SFL-12WL-DownTheBore.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "SFL-12WL",
+            "text": "<p>Less-Lethal Orange Shotgun Forend Light for Mossberg® 500\/590 & Shockwave<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-SFL-12WL-Shotgun-Forend-Light\/dp\/B0B61STM41?maas=maas_adg_7CE09E47C2E99822F6D4317A3B8F515A_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_rBMqmH",
+        "text_block_fynyiF",
+        "text_block_TGBAk6",
+        "text_block_9DFwF3"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "Mossberg 500\/590\/Shockwave",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_nypjmK": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_Ybg7bD": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/SFL-13GL_DownTheBore.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "SFL-13GL",
+            "text": "<p>Shotgun Forend Light with Green Laser for Remington® 870\/TAC-14<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-SFL-11GL-Shotgun-Forend-Light\/dp\/B0B61NQMWK?maas=maas_adg_2A066D126CB87FC419EED8774C90CBE3_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_Kgx8fj": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/SFL-13WL_DownTheBore_d879dce1-fa90-4810-8b4c-547bfeb68f69.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "SFL-13WL",
+            "text": "<p>Shotgun Forend Light for Remington® 870\/TAC-14<\/p>",
+            "button_label": "Buy Now",
+            "button_link": "https:\/\/www.amazon.com\/Nightstick-SFL-13WL-Shotgun-Forend-Light\/dp\/B0B61T88CQ?maas=maas_adg_7E644C762A8188B32F043D076D5D8F19_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_iR7GVU": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/SFL-14GL_DownTheBore.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "SFL-14GL",
+            "text": "<p>Less-Lethal Orange Shotgun Forend Light with Green Laser for Remington® 870\/TAC-14<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "http:\/\/www.amazon.com\/dp\/B0B61V4P99?maas=maas_adg_D1DA3E6AE094CC4DC7D1DCBC8C51BC91_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        },
+        "text_block_XtkihJ": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify:\/\/shop_images\/SFL-14WL_DownTheBore.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "SFL-14WL",
+            "text": "<p>Less-Lethal Orange Shotgun Forend Light for Remington® 870\/TAC-14<\/p>",
+            "button_label": "BUY NOW",
+            "button_link": "https:\/\/www.amazon.com\/dp\/B0B61STBVW?maas=maas_adg_C2FB387A7AD42B2879A156AAEE679564_afap_abs&ref_=aa_maas&tag=maas"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_Ybg7bD",
+        "text_block_Kgx8fj",
+        "text_block_iR7GVU",
+        "text_block_XtkihJ"
+      ],
+      "custom_css": [
+        ".btn {color: #fff; background-color: #1e99d5; border-color: #1e99d5;}"
+      ],
+      "settings": {
+        "title": "Remington 870\/TAC-14",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "ywm_collection_grid_with_image_QqUajJ": {
+      "type": "ywm-collection-grid-with-image",
+      "settings": {
+        "collection": "",
+        "rows": 1,
+        "collection_alternate": "Collection",
+        "title_bcolor": "#1e99d5",
+        "color": "#fff",
+        "subtext": "VIEW ALL",
+        "subtext_color": "#fff",
+        "product_button_text": "VIEW",
+        "product_button_background": "#1e99d5",
+        "product_button_color": "#fff",
+        "enable_vendor": false,
+        "enable_subtitle": false,
+        "enable_price": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_atqFWY",
+    "rich_text_Kqpx3L",
+    "text_columns_4nTUM6",
+    "text_columns_fnYbPR",
+    "text_columns_nypjmK",
+    "ywm_collection_grid_with_image_QqUajJ"
+  ]
+}
