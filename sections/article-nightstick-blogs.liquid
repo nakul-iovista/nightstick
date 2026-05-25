@@ -1,0 +1,466 @@
+{%- liquid
+  assign article_body = article.content
+
+  assign word_count = article_body | strip_html | split: ' ' | size
+  assign read_minutes = word_count | divided_by: 200.0 | ceil
+  if read_minutes < 1
+    assign read_minutes = 1
+  endif
+
+  assign category_label = section.settings.category_label
+  if category_label == blank
+    for tag in article.tags
+      if tag contains '_'
+        assign tag_first = tag | slice: 0
+        if tag_first == '_'
+          continue
+        endif
+      endif
+      assign category_label = tag
+      break
+    endfor
+  endif
+
+  assign hero_image = article.image
+  if hero_image == blank and section.settings.fallback_hero_image != blank
+    assign hero_image = section.settings.fallback_hero_image
+  endif
+
+  assign sticky_cta_label = section.settings.sticky_cta_label
+  assign sticky_cta_url = section.settings.sticky_cta_url
+
+  if article.metafields.custom.sticky_cta_label.value != blank
+    assign sticky_cta_label = article.metafields.custom.sticky_cta_label.value
+  endif
+
+  if article.metafields.custom.sticky_cta_url.value != blank
+    assign sticky_cta_url = article.metafields.custom.sticky_cta_url.value
+  endif
+
+  for tag in article.tags
+    if tag contains 'cta_label=' and article.metafields.custom.sticky_cta_label.value == blank
+      assign sticky_cta_label = tag | split: 'cta_label=' | last
+    endif
+    if tag contains 'cta_url=' and article.metafields.custom.sticky_cta_url.value == blank
+      assign sticky_cta_url = tag | split: 'cta_url=' | last
+    endif
+  endfor
+-%}
+
+{{ 'article-nightstick-blogs.css' | asset_url | stylesheet_tag }}
+
+<style>
+  #NightstickBlog-{{ section.id }} {
+    --ns-hero-height: {{ section.settings.hero_height }}px;
+    --ns-hero-height-mobile: {{ section.settings.hero_height_mobile }}px;
+    --ns-accent: {{ section.settings.accent_color }};
+    --ns-scroll-offset: {{ section.settings.toc_scroll_offset }}px;
+  }
+</style>
+
+<div class="blog-page nightstick-blog" data-nightstick-blog id="NightstickBlog-{{ section.id }}">
+  {%- if section.settings.show_reading_progress -%}
+    <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
+  {%- endif -%}
+
+  <section
+    class="blog-hero"
+    {% if hero_image %}
+      style="background-image: url({{ hero_image | image_url: width: 2400 }});"
+    {% endif %}
+  >
+    <div class="blog-hero-overlay"></div>
+
+    <div class="blog-hero-content">
+      {%- if category_label != blank -%}
+        {%- if section.settings.category_link != blank -%}
+          <a class="blog-category" href="{{ section.settings.category_link }}">{{ category_label | escape }}</a>
+        {%- else -%}
+          <span class="blog-category">{{ category_label | escape }}</span>
+        {%- endif -%}
+      {%- endif -%}
+
+      <h1>{{ article.title }}</h1>
+
+      <div class="blog-meta">
+        {%- if section.settings.show_read_time -%}
+          <span>{{ read_minutes }} Min Read</span>
+          <span aria-hidden="true">•</span>
+        {%- endif -%}
+        {%- if section.settings.show_updated_date -%}
+          <span>
+            {{ section.settings.updated_date_label | default: 'Updated' }}
+            {{ article.updated_at | default: article.published_at | date: '%B %Y' }}
+          </span>
+        {%- elsif section.settings.show_published_date -%}
+          <span>{{ article.published_at | date: '%B %d, %Y' }}</span>
+        {%- endif -%}
+        {%- if section.settings.show_author and article.author != blank -%}
+          <span aria-hidden="true">•</span>
+          <span>{{ article.author }}</span>
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+
+  <main class="blog-layout">
+    {%- if section.settings.show_toc -%}
+      <aside class="blog-toc" data-blog-toc hidden aria-label="{{ section.settings.toc_heading | escape }}">
+        <div class="blog-toc__card">
+          <div class="blog-toc__header">
+            <span class="blog-toc__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 5.5h12M4 10h12M4 14.5h8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <h3 class="blog-toc__title">{{ section.settings.toc_heading }}</h3>
+          </div>
+          <nav class="blog-toc__nav" aria-label="{{ section.settings.toc_heading | escape }}">
+            <ol class="blog-toc__list" data-toc-list></ol>
+          </nav>
+        </div>
+      </aside>
+    {%- endif -%}
+
+    <article class="blog-content rte">
+      {%- if article_body != blank -%}
+        {{ article_body }}
+      {%- endif -%}
+    </article>
+  </main>
+
+  <div class="blog-layout blog-layout--supplement">
+    <div class="blog-supplement">
+      {%- render 'article-nightstick-author-bio', article: article, section: section -%}
+    </div>
+  </div>
+
+  {%- if section.settings.show_related -%}
+    {%- liquid
+      assign related_limit = section.settings.related_limit
+      assign related_shown = 0
+      assign related_shown_ids = '|' | append: article.id | append: '|'
+    -%}
+    <section class="related-blogs blog-layout related-blogs--full">
+      <h2>{{ section.settings.related_heading }}</h2>
+      <div class="related-grid">
+        {%- if section.settings.related_by_tags -%}
+          {%- for related in blog.articles -%}
+            {%- if related_shown >= related_limit -%}
+              {%- break -%}
+            {%- endif -%}
+
+            {%- assign related_id_marker = '|' | append: related.id | append: '|' -%}
+            {%- if related_shown_ids contains related_id_marker -%}
+              {%- continue -%}
+            {%- endif -%}
+
+            {%- assign tag_match = false -%}
+            {%- for tag in article.tags -%}
+              {%- if tag contains '_' -%}
+                {%- assign tag_first = tag | slice: 0 -%}
+                {%- if tag_first == '_' -%}
+                  {%- continue -%}
+                {%- endif -%}
+              {%- endif -%}
+              {%- if related.tags contains tag -%}
+                {%- assign tag_match = true -%}
+                {%- break -%}
+              {%- endif -%}
+            {%- endfor -%}
+
+            {%- unless tag_match -%}
+              {%- continue -%}
+            {%- endunless -%}
+
+            {%- render 'article-nightstick-related-card', related: related, placeholder_image: section.settings.related_placeholder_image -%}
+            {%- assign related_shown = related_shown | plus: 1 -%}
+            {%- assign related_shown_ids = related_shown_ids | append: related.id | append: '|' -%}
+          {%- endfor -%}
+        {%- endif -%}
+
+        {%- if related_shown < related_limit -%}
+          {%- for related in blog.articles -%}
+            {%- if related_shown >= related_limit -%}
+              {%- break -%}
+            {%- endif -%}
+
+            {%- assign related_id_marker = '|' | append: related.id | append: '|' -%}
+            {%- if related_shown_ids contains related_id_marker -%}
+              {%- continue -%}
+            {%- endif -%}
+
+            {%- render 'article-nightstick-related-card', related: related, placeholder_image: section.settings.related_placeholder_image -%}
+            {%- assign related_shown = related_shown | plus: 1 -%}
+            {%- assign related_shown_ids = related_shown_ids | append: related.id | append: '|' -%}
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </section>
+  {%- endif -%}
+
+  {%- if section.settings.show_sticky_cta and sticky_cta_url != blank -%}
+    <div class="sticky-mobile-cta">
+      <a href="{{ sticky_cta_url }}">{{ sticky_cta_label }}</a>
+    </div>
+  {%- endif -%}
+</div>
+
+<script src="{{ 'article-nightstick-blogs.js' | asset_url }}" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "Article",
+  "articleBody": {{ article_body | strip_html | json }},
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": {{ shop.url | append: article.url | json }}
+  },
+  "headline": {{ article.title | json }},
+  {%- if article.excerpt != blank -%}
+  "description": {{ article.excerpt | strip_html | json }},
+  {%- endif -%}
+  {%- if article.image -%}
+  "image": [{{ article.image | image_url: width: 1200 | prepend: 'https:' | json }}],
+  {%- endif -%}
+  "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%SZ' | json }},
+  "dateModified": {{ article.updated_at | date: '%Y-%m-%dT%H:%M:%SZ' | json }},
+  "author": {
+    "@type": "Person",
+    "name": {{ article.author | json }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{ shop.name | json }}
+  }
+}
+</script>
+
+{% schema %}
+{
+  "name": "Nightstick blog article",
+  "tag": "section",
+  "class": "nightstick-blog-article-section",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Article body is only from Blog post → Content. FAQ: use an h2 with \"FAQ\" in the title, then h3 questions with answers below each (auto accordion). Or wrap manual markup in a div with class faq-section using details/summary."
+    },
+    {
+      "type": "header",
+      "content": "Hero"
+    },
+    {
+      "type": "range",
+      "id": "hero_height",
+      "label": "Hero height (desktop)",
+      "min": 300,
+      "max": 700,
+      "step": 10,
+      "unit": "px",
+      "default": 500
+    },
+    {
+      "type": "range",
+      "id": "hero_height_mobile",
+      "label": "Hero height (mobile)",
+      "min": 260,
+      "max": 560,
+      "step": 10,
+      "unit": "px",
+      "default": 420
+    },
+    {
+      "type": "image_picker",
+      "id": "fallback_hero_image",
+      "label": "Fallback hero image"
+    },
+    {
+      "type": "text",
+      "id": "category_label",
+      "label": "Category override",
+      "info": "Leave blank to use the first article tag."
+    },
+    {
+      "type": "url",
+      "id": "category_link",
+      "label": "Category link"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#0ea5e9"
+    },
+    {
+      "type": "header",
+      "content": "Meta"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_read_time",
+      "label": "Show read time",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_updated_date",
+      "label": "Show updated date",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "updated_date_label",
+      "label": "Updated date label",
+      "default": "Updated"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_published_date",
+      "label": "Show published date (when updated is off)",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_author",
+      "label": "Show author",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Table of contents"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_toc",
+      "label": "Show table of contents",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "toc_heading",
+      "label": "TOC heading",
+      "default": "In This Article"
+    },
+    {
+      "type": "range",
+      "id": "toc_scroll_offset",
+      "label": "TOC scroll offset (below header)",
+      "info": "Extra space when jumping to a section. Increase if headings hide under the sticky header.",
+      "min": 30,
+      "max": 200,
+      "step": 5,
+      "unit": "px",
+      "default": 120
+    },
+    {
+      "type": "checkbox",
+      "id": "show_reading_progress",
+      "label": "Show reading progress",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Sticky CTA"
+    },
+    {
+      "type": "paragraph",
+      "content": "Per article (pick one): Metafields custom.sticky_cta_label + custom.sticky_cta_url on each blog post, OR tags cta_label=Your label and cta_url=/your-link. Theme settings below are fallbacks only."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sticky_cta",
+      "label": "Show sticky CTA",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "sticky_cta_label",
+      "label": "Default sticky CTA label (fallback)",
+      "default": "Shop Tactical Lights"
+    },
+    {
+      "type": "url",
+      "id": "sticky_cta_url",
+      "label": "Default sticky CTA URL (fallback)"
+    },
+    {
+      "type": "header",
+      "content": "Author bio"
+    },
+    {
+      "type": "paragraph",
+      "content": "Per article metafields: custom.author_name, custom.author_bio (Rich text), custom.author_image (File). Theme settings below are fallbacks."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_author_bio",
+      "label": "Show author bio",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "author_heading",
+      "label": "Author section heading",
+      "default": "About the Author"
+    },
+    {
+      "type": "text",
+      "id": "author_name",
+      "label": "Default author name (fallback)"
+    },
+    {
+      "type": "richtext",
+      "id": "author_bio",
+      "label": "Default author bio (fallback)"
+    },
+    {
+      "type": "image_picker",
+      "id": "author_image",
+      "label": "Default author photo (fallback)"
+    },
+    {
+      "type": "header",
+      "content": "Related articles"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_related",
+      "label": "Show related articles",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "related_by_tags",
+      "label": "Prefer articles with matching tags",
+      "info": "Shows posts that share at least one tag with the current article first, then fills remaining slots with the newest posts from the same blog.",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "related_heading",
+      "label": "Related heading",
+      "default": "Related Articles"
+    },
+    {
+      "type": "image_picker",
+      "id": "related_placeholder_image",
+      "label": "Related article placeholder image",
+      "info": "Shown when a related post has no featured image. Leave blank to use the default gray placeholder."
+    },
+    {
+      "type": "range",
+      "id": "related_limit",
+      "label": "Number of related posts",
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 2
+    }
+  ],
+  "disabled_on": {
+    "groups": ["footer", "header", "custom.popups"]
+  }
+}
+{% endschema %}

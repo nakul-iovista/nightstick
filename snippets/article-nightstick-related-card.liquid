@@ -1,0 +1,28 @@
+<article class="related-card">
+  <a href="{{ related.url }}">
+    <div class="related-card__media">
+      {%- if related.image -%}
+        <img
+          src="{{ related.image | image_url: width: 800 }}"
+          alt="{{ related.image.alt | default: related.title | escape }}"
+          width="800"
+          height="{{ 800 | divided_by: related.image.aspect_ratio | round }}"
+          loading="lazy"
+        >
+      {%- elsif placeholder_image != blank -%}
+        <img
+          src="{{ placeholder_image | image_url: width: 800 }}"
+          alt="{{ related.title | escape }}"
+          width="800"
+          height="{{ 800 | divided_by: placeholder_image.aspect_ratio | round }}"
+          loading="lazy"
+        >
+      {%- else -%}
+        <div class="related-card__placeholder" aria-hidden="true">
+          {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+        </div>
+      {%- endif -%}
+    </div>
+    <h3>{{ related.title }}</h3>
+  </a>
+</article>

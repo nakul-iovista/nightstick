@@ -1,0 +1,69 @@
+{%- liquid
+  assign author_bio_field = article.metafields.custom.author_bio
+  assign author_name = article.metafields.custom.author_name.value
+  assign author_image = article.metafields.custom.author_image.value
+
+  if author_name == blank
+    assign author_name = section.settings.author_name
+  endif
+  if author_name == blank and article.author != blank
+    assign author_name = article.author
+  endif
+
+  if author_image == blank
+    assign author_image = section.settings.author_image
+  endif
+
+  assign has_metafield_bio = false
+  if author_bio_field != blank and author_bio_field.value != blank
+    assign has_metafield_bio = true
+  endif
+
+  assign has_setting_bio = false
+  if section.settings.author_bio != blank
+    assign has_setting_bio = true
+  endif
+
+  assign show_author_bio = false
+  if section.settings.show_author_bio
+    if has_metafield_bio or has_setting_bio
+      assign show_author_bio = true
+    endif
+  endif
+-%}
+
+{%- if show_author_bio -%}
+  <section class="author-bio">
+    <div class="author-bio__card">
+      {%- if author_image != blank -%}
+        <div class="author-bio__media">
+          <img
+            src="{{ author_image | image_url: width: 240 }}"
+            alt="{{ author_name | default: 'Author' | escape }}"
+            width="96"
+            height="96"
+            loading="lazy"
+          >
+        </div>
+      {%- endif -%}
+
+      <div class="author-bio__content">
+        <p class="author-bio__label">{{ section.settings.author_heading | default: 'About the Author' }}</p>
+
+        {%- if author_name != blank -%}
+          <h3 class="author-bio__name">{{ author_name }}</h3>
+        {%- endif -%}
+
+        {%- if has_metafield_bio -%}
+          <div class="author-bio__text rte">
+            {{ author_bio_field | metafield_tag }}
+          </div>
+        {%- elsif has_setting_bio -%}
+          <div class="author-bio__text rte">
+            {{ section.settings.author_bio }}
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+{%- endif -%}
